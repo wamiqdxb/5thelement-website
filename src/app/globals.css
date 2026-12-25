@@ -1,0 +1,286 @@
+@import "tailwindcss";
+
+/* ══ AETHER — tokens (docs/homepage-concept-v4-aether.md) ═══════════════
+   Colour is extracted from the 5E mark: #0194DA is the bluest pixel in the
+   artwork, #E68400 the warmest. Colour lives in MOTION — light, particles,
+   trails, hovers, focus. The page itself is white with black type.        */
+@theme {
+  --color-paper: #ffffff;
+  --color-ivory: #f7f5f0;
+  --color-ink: #0a0a0c;
+  --color-mute: #5a5a63;
+  --color-line: #e6e4de;
+
+  --color-navy: #081327;
+  --color-navy-soft: #0e1f3d;
+
+  --color-blue: #0194da;
+  --color-blue-lit: #3fb6f5;
+  --color-copper: #e68400;
+  --color-copper-deep: #c46a00;
+
+  --color-success: #1e9e6a;
+  --color-error-light: #dc2626;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-scene: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+@theme inline {
+  --font-display: var(--font-archivo);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains);
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--color-navy);
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--color-copper);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Display type — Archivo at expanded width, R/GA-scale presence */
+.display {
+  font-family: var(--font-archivo), ui-sans-serif, sans-serif;
+  font-stretch: 112%;
+  font-weight: 700;
+  line-height: 0.92;
+  letter-spacing: -0.035em;
+}
+
+.label {
+  font-family: var(--font-jetbrains), ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+
+/*
+  Simplified Chinese. The platform CJK face is used rather than a webfont:
+  Noto Sans SC ships as 101 sliced woff2 files, which is a slow first paint
+  for zh visitors and a fragile cold-build dependency. Applied on the zh page
+  wrapper, so it also wins inside .display and .label.
+*/
+.font-cjk,
+.font-cjk .display,
+.font-cjk .label {
+  font-family:
+    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei",
+    "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
+}
+
+/* ── Line-masked text reveals ── */
+.line-mask {
+  display: block;
+  overflow: hidden;
+}
+.line-mask > span {
+  display: block;
+  transform: translateY(100%);
+  animation: line-up 0.9s var(--ease-out-expo) both;
+}
+@keyframes line-up {
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.anim-up {
+  animation: fade-up 0.8s var(--ease-out-expo) both;
+}
+.d1 {
+  animation-delay: 1.75s;
+}
+.d2 {
+  animation-delay: 1.9s;
+}
+.d3 {
+  animation-delay: 2.05s;
+}
+
+/* ── Brand carousel marquee ── */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 90s linear infinite;
+}
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ── In-view reveal (shared observer, components/motion/Reveal.tsx) ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.85s var(--ease-out-expo),
+    transform 0.85s var(--ease-out-expo);
+}
+.reveal.is-revealed {
+  opacity: 1;
+  transform: none;
+}
+@media (scripting: none) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ── Aether cursor ── */
+.aether-cursor {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 400;
+  pointer-events: none;
+  display: none;
+  will-change: transform;
+}
+@media (pointer: fine) {
+  .aether-cursor {
+    display: block;
+  }
+}
+.aether-cursor .dot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: #fff;
+  mix-blend-mode: difference;
+  transition:
+    width 0.3s var(--ease-out-expo),
+    height 0.3s var(--ease-out-expo);
+}
+.aether-cursor[data-state="grow"] .dot {
+  width: 42px;
+  height: 42px;
+}
+.aether-cursor[data-state="label"] .dot {
+  width: 74px;
+  height: 74px;
+}
+.aether-cursor .ring {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 42px;
+  height: 42px;
+  margin: -21px 0 0 -21px;
+  border-radius: 999px;
+  border: 1px solid var(--color-copper);
+  opacity: 0;
+  transform: scale(0.6);
+  transition:
+    opacity 0.3s ease,
+    transform 0.4s var(--ease-out-expo);
+}
+.aether-cursor[data-state="grow"] .ring,
+.aether-cursor[data-state="label"] .ring {
+  opacity: 0.9;
+  transform: scale(1.35);
+}
+.aether-cursor .label-text {
+  font-family: var(--font-jetbrains), monospace;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #000;
+  opacity: 0;
+  white-space: nowrap;
+}
+.aether-cursor[data-state="label"] .label-text {
+  opacity: 1;
+}
+
+.cursor-media {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 390;
+  width: 210px;
+  border-radius: 6px;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+  transform: scale(0.92);
+  transition:
+    opacity 0.35s ease,
+    transform 0.45s var(--ease-out-expo);
+  will-change: transform;
+  display: none;
+  box-shadow: 0 20px 60px rgba(8, 19, 39, 0.35);
+}
+@media (pointer: fine) {
+  .cursor-media {
+    display: block;
+  }
+}
+.cursor-media.is-active {
+  opacity: 1;
+  transform: scale(1);
+}
+.cursor-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ── Reduced motion: static, readable, no cursor takeover ── */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .anim-up,
+  .line-mask > span,
+  .marquee-track {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .aether-cursor,
+  .cursor-media {
+    display: none;
+  }
+}

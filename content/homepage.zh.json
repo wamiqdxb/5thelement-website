@@ -1,0 +1,296 @@
+{
+  "hero": {
+    "label": "( 迪拜整合媒体代理商 )",
+    "headlineLines": [
+      "艺术",
+      "遇见算法"
+    ],
+    "lead": "全球媒体专长 | 卓越创意 | 技术驱动增长 | 高端执行",
+    "secondaryCta": {
+      "label": "查看案例",
+      "href": "#work"
+    }
+  },
+  "network": {
+    "label": "( 全球网络 )",
+    "heading": "一张网络，覆盖每个市场。",
+    "body": "一套体系跨越各大洲完成策略、采买、创意与衡量，让同一个品牌故事在进入的每个市场都落地一致。",
+    "stats": [
+      {
+        "value": 750,
+        "suffix": "+",
+        "label": "交付案例"
+      },
+      {
+        "value": 22,
+        "suffix": "",
+        "label": "国家"
+      },
+      {
+        "value": 70,
+        "suffix": "",
+        "label": "城市"
+      }
+    ]
+  },
+  "disciplines": {
+    "label": "( 01 · 我们的业务 )",
+    "heading": "一个生态，三大引擎。",
+    "body": "不是三个部门，而是一体化的实践。策略贯穿媒体投放，走上街头与舞台，再回到数据。",
+    "rows": [
+      {
+        "num": "01",
+        "title": "媒体产品",
+        "blurb": "覆盖每一块联网屏幕的效果引擎——以结果为导向进行规划、采买与优化，而非停留在曝光。",
+        "subs": [
+          "效果营销",
+          "DSP 程序化",
+          "YouTube 内容定向",
+          "零售媒体",
+          "CTV 联网电视"
+        ],
+        "video": "/assets/reel/media-products-v.mp4",
+        "poster": "/assets/reel/media-products-v.jpg"
+      },
+      {
+        "num": "02",
+        "title": "户外与数字户外",
+        "blurb": "这一地区的街道、大屏与天际线——从机场整体包装到程序化数字户外，以真实人流衡量效果。",
+        "subs": [
+          "媒介规划",
+          "户外广告",
+          "数字户外",
+          "效果衡量"
+        ],
+        "video": "/assets/reel/ooh-dooh-v.mp4",
+        "poster": "/assets/reel/ooh-dooh-v.jpg"
+      },
+      {
+        "num": "03",
+        "title": "品牌活动",
+        "blurb": "让人拍照、分享并记住的体验——由我们自有制作团队完成创意、搭建与执行。",
+        "subs": [
+          "活动",
+          "体验营销",
+          "产品发布",
+          "消费者互动"
+        ],
+        "video": "/assets/reel/activations-v.mp4",
+        "poster": "/assets/reel/activations-v.jpg"
+      }
+    ]
+  },
+  "system": {
+    "label": "( 02 · 运作方式 )",
+    "heading": "一套连贯的系统。",
+    "body": "我们不做部门间交接。一条路径带领你的顾客从初见走到成交——规划、执行与衡量一气呵成。",
+    "stages": [
+      {
+        "name": "洞察",
+        "body": "受众智能、市场地图与竞争定位。在花出第一笔预算之前，先由十亿级数据点决定品牌该出现在哪里。",
+        "meta": "智能 · 规划 · 定位"
+      },
+      {
+        "name": "触达",
+        "body": "创意与媒体在 CTV、社交、户外与线下体验中同步推进。每块屏幕讲同一个故事，并为它的时刻精心调校。",
+        "meta": "创意 · 媒体 · 体验",
+        "frames": [
+          "/assets/reel/icc-hd.jpg",
+          "/assets/reel/g20-hd.jpg",
+          "/assets/reel/christmas.jpg",
+          "/assets/reel/talabat.jpg"
+        ]
+      },
+      {
+        "name": "转化",
+        "body": "效果媒体、再营销与实时优化把受众变成顾客。每周衡量、汇报、迭代。",
+        "meta": "效果 · 衡量 · 增长",
+        "counters": [
+          {
+            "value": 250,
+            "suffix": "K+",
+            "label": "单次投放应用安装"
+          },
+          {
+            "value": 15,
+            "suffix": "K+",
+            "label": "一周新开账户"
+          },
+          {
+            "value": 440,
+            "suffix": "",
+            "label": "单次投放销售线索"
+          }
+        ]
+      }
+    ]
+  },
+  "work": {
+    "label": "( 03 · 精选案例 )",
+    "heading": "打动市场的作品。",
+    "countLabel": "个精选案例",
+    "items": [
+      {
+        "slug": "tumi-alpha-bravo",
+        "client": "TUMI",
+        "title": "一次发布，占据每块屏幕。",
+        "kpi": "全线覆盖",
+        "kpiLabel": "院线影片 → 零售 → 数字户外 → 社交",
+        "description": "为 Alpha Bravo 系列打造的电影级主视觉影片，延展为海湾地区的零售剧场、户外投放与社交短片。",
+        "size": "full",
+        "media": {
+          "video": "/assets/reel/tumi-xl.mp4",
+          "poster": "/assets/reel/tumi-xl.jpg"
+        },
+        "tags": [
+          "发布",
+          "影片",
+          "零售",
+          "数字户外"
+        ]
+      },
+      {
+        "slug": "al-hilal-ahlan",
+        "client": "Al Hilal Bank",
+        "title": "伊斯兰银行业务，数分钟内开户。",
+        "kpi": "250K+",
+        "kpiLabel": "应用安装 · 一周 15K+ 开户",
+        "description": "伊斯兰银行业首个同类应用——依靠精准信息流与程序化投放，超额完成全部既定目标。",
+        "size": "half",
+        "media": {
+          "poster": "/assets/features/al-hilal-zawya.jpg"
+        },
+        "tags": [
+          "效果营销",
+          "程序化",
+          "银行"
+        ]
+      },
+      {
+        "slug": "g20-summit",
+        "client": "G-20 峰会",
+        "title": "世界注视之处，由我们搭建。",
+        "kpi": "世界舞台",
+        "kpiLabel": "场景搭建与媒体制作",
+        "description": "为全球最高规格的外交舞台之一提供环境设计、搭建与影片制作——在新德里与果阿准时、完美交付。",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/g20-xl.mp4",
+          "poster": "/assets/reel/g20-xl.jpg"
+        },
+        "tags": [
+          "活动",
+          "制作",
+          "政府"
+        ]
+      },
+      {
+        "slug": "five-guys-dxb",
+        "client": "Five Guys",
+        "title": "一场机场整体包装，恰到好处。",
+        "kpi": "DXB",
+        "kpiLabel": "机场发布整体包装",
+        "description": "为 Five Guys 品牌落地迪拜国际机场的迷你整体包装——在区域最繁忙的门户机场获得高停留曝光。",
+        "size": "third",
+        "media": {
+          "video": "/assets/reel/fiveguys-xl.mp4",
+          "poster": "/assets/reel/fiveguys-xl.jpg"
+        },
+        "tags": [
+          "数字户外",
+          "发布"
+        ]
+      },
+      {
+        "slug": "talabat-motb",
+        "client": "Talabat",
+        "title": "让人排队打卡的展台。",
+        "kpi": "MOTB",
+        "kpiLabel": "概念、设计与搭建",
+        "description": "为 Talabat 在阿联酋购物中心打造的展台概念与深化设计——为互动而生的零售剧场。",
+        "size": "third",
+        "media": {
+          "video": "/assets/reel/talabat-xl.mp4",
+          "poster": "/assets/reel/talabat-xl.jpg"
+        },
+        "tags": [
+          "体验营销",
+          "零售"
+        ]
+      },
+      {
+        "slug": "icc-kris-fade",
+        "client": "ICC 赛事",
+        "title": "板球最响亮的球迷时刻。",
+        "kpi": "1.25M",
+        "kpiLabel": "百万粉丝主持 · 赛事整体运营",
+        "description": "与 Kris Fade 合作的赛事活动——内容、直播与球迷体验，服务区域最大体育时刻之一。",
+        "size": "third",
+        "media": {
+          "video": "/assets/reel/icc-xl.mp4",
+          "poster": "/assets/reel/icc-xl.jpg"
+        },
+        "tags": [
+          "活动",
+          "达人",
+          "内容"
+        ]
+      }
+    ]
+  },
+  "global": {
+    "label": "( 04 · 全球布局 )",
+    "heading": "750 个案例。22 个国家。70 座城市。",
+    "body": "我们以一张全球媒体网络运作。遍及海湾、亚洲、欧洲与非洲的团队和直采媒体关系，让品牌只需规划一次，即可在每个市场、每个行业以同一标准忠实执行。",
+    "stats": [
+      {
+        "value": 750,
+        "suffix": "+",
+        "label": "交付案例"
+      },
+      {
+        "value": 22,
+        "suffix": "",
+        "label": "国家"
+      },
+      {
+        "value": 70,
+        "suffix": "",
+        "label": "城市"
+      }
+    ]
+  },
+  "roster": {
+    "label": "( 05 · 客户名录 )",
+    "heading": "45+ 品牌，一张网络。",
+    "body": "银行、加密货币、电信、汽车、零售、快消、科技、政府。选择类别即可查看品牌。"
+  },
+  "voices": {
+    "label": "( 06 · 客户之声 )",
+    "quote": "5th Element 不只是了解这个地区，他们更懂得品牌如何在这里成长。这种一体化打法正是市场所需要的。",
+    "author": "高级品牌经理",
+    "role": "快消行业 · 阿联酋",
+    "certsLabel": "认证与背书",
+    "certs": [
+      "Google",
+      "Meta",
+      "TikTok",
+      "Snapchat",
+      "Amazon",
+      "Nielsen",
+      "Neurons"
+    ]
+  },
+  "action": {
+    "label": "( 07 · 开始 )",
+    "headingLines": [
+      "让我们",
+      "创造光芒"
+    ],
+    "body": "总部位于迪拜媒体城，业务覆盖 22 个国家。告诉我们你要发布什么、面向哪里，我们带来整个网络。",
+    "primaryCta": {
+      "label": "开启合作",
+      "href": "mailto:Enquiry@5thelementmea.com"
+    }
+  }
+}

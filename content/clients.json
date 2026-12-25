@@ -1,0 +1,465 @@
+{
+  "label": "Clients across MENA & beyond",
+  "trustedByLabel": "Trusted by",
+  "sectors": [
+    "Banking & Finance",
+    "Crypto & Trading",
+    "Telecom & Mobility",
+    "Automotive",
+    "Retail & QSR",
+    "FMCG & Beauty",
+    "Technology & Commerce",
+    "Travel, Government & Real Estate",
+    "Experiential & Events",
+    "Energy & Industry"
+  ],
+  "items": [
+    {
+      "name": "ADNOC",
+      "sector": "Energy & Industry"
+    },
+    {
+      "name": "Modon",
+      "sector": "Travel, Government & Real Estate"
+    },
+    {
+      "name": "ICT RED",
+      "sector": "Technology & Commerce"
+    },
+    {
+      "name": "LLAR",
+      "sector": "Travel, Government & Real Estate"
+    },
+    {
+      "name": "Emirates",
+      "logo": "/assets/clients/emirates.png",
+      "sector": "Travel, Government & Real Estate"
+    },
+    {
+      "name": "McDonald's",
+      "logo": "/assets/clients/mcdonalds.png",
+      "sector": "Retail & QSR"
+    },
+    {
+      "name": "Amazon",
+      "logo": "/assets/clients/amazon.png",
+      "sector": "Technology & Commerce"
+    },
+    {
+      "name": "stc",
+      "logo": "/assets/clients/stc.png",
+      "sector": "Telecom & Mobility"
+    },
+    {
+      "name": "FAB",
+      "logo": "/assets/clients/fab.png",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "Talabat",
+      "logo": "/assets/clients/talabat.png",
+      "sector": "Technology & Commerce"
+    },
+    {
+      "name": "Payoneer",
+      "logo": "/assets/clients/payoneer.png",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "RAKBANK",
+      "logo": "/assets/clients/rakbank.png",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "Sharjah Islamic Bank",
+      "logo": "/assets/clients/sharjah-islamic-bank.png",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "Bank Aljazira",
+      "logo": "/assets/clients/bank-aljazira.png",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "Binance",
+      "logo": "/assets/clients/binance.png",
+      "sector": "Crypto & Trading"
+    },
+    {
+      "name": "Crypto.com",
+      "logo": "/assets/clients/crypto-com.png",
+      "sector": "Crypto & Trading"
+    },
+    {
+      "name": "eToro",
+      "logo": "/assets/clients/etoro.png",
+      "sector": "Crypto & Trading"
+    },
+    {
+      "name": "Upstox",
+      "logo": "/assets/clients/upstox.png",
+      "sector": "Crypto & Trading"
+    },
+    {
+      "name": "BitOasis",
+      "logo": "/assets/clients/bitoasis.png",
+      "sector": "Crypto & Trading"
+    },
+    {
+      "name": "Tamara",
+      "logo": "/assets/clients/tamara.png",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "Samsonite",
+      "logo": "/assets/clients/samsonite.png",
+      "sector": "Retail & QSR"
+    },
+    {
+      "name": "Bio-Oil",
+      "logo": "/assets/clients/bio-oil.png",
+      "sector": "FMCG & Beauty"
+    },
+    {
+      "name": "Johnson's",
+      "logo": "/assets/clients/johnsons.png",
+      "sector": "FMCG & Beauty"
+    },
+    {
+      "name": "McVitie's",
+      "logo": "/assets/clients/mcvities.png",
+      "sector": "FMCG & Beauty"
+    },
+    {
+      "name": "SMINT",
+      "logo": "/assets/clients/smint.png",
+      "sector": "FMCG & Beauty"
+    },
+    {
+      "name": "Fruittella",
+      "logo": "/assets/clients/fruittella.png",
+      "sector": "FMCG & Beauty"
+    },
+    {
+      "name": "Mentos",
+      "logo": "/assets/clients/mentos.png",
+      "sector": "FMCG & Beauty"
+    },
+    {
+      "name": "Chupa Chups",
+      "logo": "/assets/clients/chupa-chups.png",
+      "sector": "FMCG & Beauty"
+    },
+    {
+      "name": "Alpenliebe",
+      "logo": "/assets/clients/alpenliebe.png",
+      "sector": "FMCG & Beauty"
+    },
+    {
+      "name": "Ülker",
+      "logo": "/assets/clients/ulker.png",
+      "sector": "FMCG & Beauty"
+    },
+    {
+      "name": "High Sierra",
+      "logo": "/assets/clients/high-sierra.png",
+      "sector": "Retail & QSR"
+    },
+    {
+      "name": "Hardee's",
+      "logo": "/assets/clients/hardees.png",
+      "sector": "Retail & QSR"
+    },
+    {
+      "name": "Pizza Hut",
+      "logo": "/assets/clients/pizza-hut.png",
+      "sector": "Retail & QSR"
+    },
+    {
+      "name": "Redington",
+      "logo": "/assets/clients/redington.png",
+      "sector": "Technology & Commerce"
+    },
+    {
+      "name": "Al Tayer / Ford",
+      "logo": "/assets/clients/al-tayer-ford.png",
+      "sector": "Automotive"
+    },
+    {
+      "name": "Al-Futtaim / Toyota",
+      "logo": "/assets/clients/al-futtaim-toyota.png",
+      "sector": "Automotive"
+    },
+    {
+      "name": "Al Jazirah Vehicles",
+      "logo": "/assets/clients/al-jazirah-vehicles.png",
+      "sector": "Automotive"
+    },
+    {
+      "name": "Abdul Latif Jameel",
+      "logo": "/assets/clients/abdul-latif-jameel.png",
+      "sector": "Automotive"
+    },
+    {
+      "name": "General Motors",
+      "logo": "/assets/clients/general-motors.png",
+      "sector": "Automotive"
+    },
+    {
+      "name": "Standard Chartered Bank",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "HSBC",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "Western Union",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "Al Hilal Bank",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "Mashreq Neo",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "ADCB",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "Samba Bank",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "Meem Bank",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "Banque Saudi Fransi",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "YAP",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "stc Bank",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "stc pay",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "Mobily Pay",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "e& Money",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "urpay",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "Tamam",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "Dubai First",
+      "sector": "Banking & Finance"
+    },
+    {
+      "name": "Amana Capital",
+      "sector": "Crypto & Trading"
+    },
+    {
+      "name": "Alvexo",
+      "sector": "Crypto & Trading"
+    },
+    {
+      "name": "CFI",
+      "sector": "Crypto & Trading"
+    },
+    {
+      "name": "Evest",
+      "sector": "Crypto & Trading"
+    },
+    {
+      "name": "Gulf Trader",
+      "sector": "Crypto & Trading"
+    },
+    {
+      "name": "Coinmena",
+      "sector": "Crypto & Trading"
+    },
+    {
+      "name": "M2",
+      "sector": "Crypto & Trading"
+    },
+    {
+      "name": "Etisalat",
+      "sector": "Telecom & Mobility"
+    },
+    {
+      "name": "Mobily",
+      "sector": "Telecom & Mobility"
+    },
+    {
+      "name": "Zain Iraq",
+      "sector": "Telecom & Mobility"
+    },
+    {
+      "name": "Swyp",
+      "sector": "Telecom & Mobility"
+    },
+    {
+      "name": "Red Bull Mobile",
+      "sector": "Telecom & Mobility"
+    },
+    {
+      "name": "Careem",
+      "sector": "Telecom & Mobility"
+    },
+    {
+      "name": "ekar",
+      "sector": "Telecom & Mobility"
+    },
+    {
+      "name": "BOLT",
+      "sector": "Telecom & Mobility"
+    },
+    {
+      "name": "Oodi",
+      "sector": "Telecom & Mobility"
+    },
+    {
+      "name": "Toyota",
+      "sector": "Automotive"
+    },
+    {
+      "name": "Honda",
+      "sector": "Automotive"
+    },
+    {
+      "name": "Audi",
+      "sector": "Automotive"
+    },
+    {
+      "name": "Jaguar Land Rover",
+      "sector": "Automotive"
+    },
+    {
+      "name": "MG",
+      "sector": "Automotive"
+    },
+    {
+      "name": "Porsche",
+      "sector": "Automotive"
+    },
+    {
+      "name": "TotalEnergies",
+      "sector": "Automotive"
+    },
+    {
+      "name": "Carrefour",
+      "sector": "Retail & QSR"
+    },
+    {
+      "name": "Sephora",
+      "sector": "Retail & QSR"
+    },
+    {
+      "name": "RedTag",
+      "sector": "Retail & QSR"
+    },
+    {
+      "name": "Kudu",
+      "sector": "Retail & QSR"
+    },
+    {
+      "name": "Five Guys",
+      "sector": "Retail & QSR"
+    },
+    {
+      "name": "TUMI",
+      "sector": "Retail & QSR"
+    },
+    {
+      "name": "Van Cleef & Arpels",
+      "sector": "Retail & QSR"
+    },
+    {
+      "name": "Sensodyne",
+      "sector": "FMCG & Beauty"
+    },
+    {
+      "name": "Otrivin",
+      "sector": "FMCG & Beauty"
+    },
+    {
+      "name": "Kinder Bueno",
+      "sector": "FMCG & Beauty"
+    },
+    {
+      "name": "Perfetti Van Melle",
+      "sector": "FMCG & Beauty"
+    },
+    {
+      "name": "Expo 2020 Dubai",
+      "sector": "Travel, Government & Real Estate"
+    },
+    {
+      "name": "G-20 Summit",
+      "sector": "Travel, Government & Real Estate"
+    },
+    {
+      "name": "Saudi Tourism Authority",
+      "sector": "Travel, Government & Real Estate"
+    },
+    {
+      "name": "Abu Dhabi DCT",
+      "sector": "Travel, Government & Real Estate"
+    },
+    {
+      "name": "RTA",
+      "sector": "Travel, Government & Real Estate"
+    },
+    {
+      "name": "Emaar",
+      "sector": "Travel, Government & Real Estate"
+    },
+    {
+      "name": "Dubai Holding Real Estate",
+      "sector": "Travel, Government & Real Estate"
+    },
+    {
+      "name": "Atlantis The Palm",
+      "sector": "Travel, Government & Real Estate"
+    },
+    {
+      "name": "Dubai Harbour",
+      "sector": "Travel, Government & Real Estate"
+    },
+    {
+      "name": "Radio Mirchi",
+      "sector": "Experiential & Events"
+    },
+    {
+      "name": "STC Play",
+      "sector": "Experiential & Events"
+    },
+    {
+      "name": "VOV Gaming",
+      "sector": "Experiential & Events"
+    },
+    {
+      "name": "Boomer",
+      "sector": "Experiential & Events"
+    }
+  ]
+}

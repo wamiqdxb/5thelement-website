@@ -1,0 +1,268 @@
+{
+  "ar": {
+    "locale": "ar-AE",
+    "dir": "rtl",
+    "name": "العربية",
+    "short": "AR",
+    "label": "( وكالة إعلام متكاملة · دبي )",
+    "headlineLines": [
+      "حيث يلتقي الفن",
+      "بالخوارزمية"
+    ],
+    "lead": "خبرة إعلامية عالمية. تميّز إبداعي. نمو مدفوع بالتقنية. تنفيذ راقٍ.",
+    "nav": ["من نحن", "أعمالنا", "عملاؤنا", "الأخبار", "تواصل معنا"],
+    "intro": "الخامس (5th Element) وكالة إعلام متكاملة مقرها مدينة دبي للإعلام. نساعد العلامات التجارية على النمو في الخليج والأسواق المجاورة عبر الاستراتيجية، وشراء الإعلام، والإعلان الخارجي، وتفعيل العلامات التجارية. نفّذنا 65 حملة موثّقة في سبع دول لأكثر من 45 علامة تجارية.",
+    "ctaLabel": "ابدأ مشروعك",
+    "sections": {
+      "why": {
+        "heading": "لماذا نحن",
+        "items": [
+          {
+            "title": "معرفة محلية",
+            "body": "حضور عميق في أسواق الخليج، وأكثر من 600 ناشر مميّز، 95% منها بشراكات مباشرة."
+          },
+          {
+            "title": "خدمة متكاملة",
+            "body": "الأداء، والشراء البرمجي، والتلفزيون المتصل، والإعلان الخارجي الرقمي، وتفعيل العلامات التجارية. فريق واحد."
+          },
+          {
+            "title": "نتائج قابلة للقياس",
+            "body": "تقارير أسبوعية وبيانات شفافة. حملة واحدة حققت أكثر من 250 ألف تحميل و15 ألف حساب جديد."
+          },
+          {
+            "title": "تنفيذ متعدد الثقافات",
+            "body": "فرق ثنائية اللغة بالعربية والإنجليزية تفهم كيف تُطلق العلامات العالمية في المنطقة."
+          }
+        ]
+      },
+      "contact": {
+        "heading": "لنتحدث",
+        "body": "راسلنا وسنعود إليك خلال يوم عمل واحد.",
+        "wechatLabel": "وي شات",
+        "emailLabel": "البريد الإلكتروني",
+        "addressLabel": "العنوان"
+      }
+    },
+    "seo": {
+      "title": "وكالة تسويق رقمي في دبي | وكالة إعلام | الخامس",
+      "description": "الخامس (5th Element) وكالة إعلام متكاملة في دبي: العلامات التجارية، والإعلان البرمجي، والإعلان الخارجي، وتفعيل العلامات التجارية في الشرق الأوسط."
+    },
+    "assistant": {
+      "button": "اسأل الذكاء الاصطناعي",
+      "title": "اسألنا أي شيء",
+      "intro": "يمكنني شرح خدماتنا في الإعلام والإعلان الخارجي وتفعيل العلامات التجارية، واقتراح الحل المناسب لعلامتك، ومشاركة نتائج حملات حقيقية، أو ترتيب اجتماع مع الفريق.",
+      "placeholder": "اسأل عن الخدمات أو النتائج أو الأسواق…",
+      "send": "إرسال",
+      "suggestions": [
+        "ماذا يمكنكم أن تقدموا لعلامة تجارية في التجزئة؟",
+        "أرني نتائج قطاع البنوك",
+        "كيف يتم قياس الإعلان الخارجي الرقمي؟",
+        "حجز اجتماع"
+      ]
+    }
+  },
+  "zh": {
+    "locale": "zh-CN",
+    "dir": "ltr",
+    "name": "中文",
+    "short": "ZH",
+    "label": "( 迪拜整合媒体代理商 )",
+    "headlineLines": [
+      "艺术",
+      "遇见算法"
+    ],
+    "lead": "全球媒体专长。卓越创意。技术驱动增长。高端执行。",
+    "nav": ["关于我们", "案例", "客户", "新闻", "联系我们"],
+    "carouselLabel": "服务 MENA 及全球客户",
+    "rosterAll": "全部",
+    "regions": {
+      "americas": "美洲",
+      "europe": "欧洲",
+      "mena": "中东与非洲",
+      "asia": "亚太地区"
+    },
+    "explorer": {
+      "all": "全部",
+      "countries": "个国家",
+      "cities": "座城市",
+      "hq": "总部"
+    },
+    "wechatCard": {
+      "scan": "扫码添加微信",
+      "idLabel": "微信号"
+    },
+    "intro": "5th Element 总部位于迪拜媒体城，为进入中东市场的品牌提供从策略、媒体投放到线下活动的一体化服务。我们已在 22 个国家、70 座城市交付 750+ 个案例，服务 45 多个品牌。",
+    "ctaLabel": "开始合作",
+    "sections": {
+      "why": {
+        "heading": "为什么选择我们",
+        "items": [
+          {
+            "title": "本地洞察",
+            "body": "深耕海湾市场，拥有 600 多家优质媒体资源，95% 为直接合作。"
+          },
+          {
+            "title": "全链路能力",
+            "body": "效果营销、程序化购买、CTV、户外与数字户外、品牌活动，一个团队完成。"
+          },
+          {
+            "title": "可衡量的结果",
+            "body": "每周汇报，数据透明。单次活动曾带来 25 万+ 应用安装与 1.5 万+ 开户。"
+          },
+          {
+            "title": "跨文化执行",
+            "body": "阿拉伯语与英语双语团队，理解中国品牌出海中东的实际需求。"
+          }
+        ]
+      },
+      "contact": {
+        "heading": "联系我们",
+        "body": "扫描二维码添加微信，或发送邮件。我们会在一个工作日内回复。",
+        "wechatLabel": "微信",
+        "emailLabel": "邮箱",
+        "addressLabel": "地址"
+      }
+    },
+    "seo": {
+      "title": "迪拜数字营销代理商 | 中东媒体投放 | 5th Element",
+      "description": "5th Element 是迪拜的整合媒体代理商，为中国品牌提供中东市场的品牌推广、程序化广告、户外媒体与品牌活动服务。"
+    },
+    "assistant": {
+      "button": "询问 AI",
+      "title": "随时提问",
+      "intro": "我可以介绍我们的媒体投放、户外广告与品牌活动服务，为你的品牌推荐方案，分享真实的案例数据，或帮你预约会议。",
+      "placeholder": "询问服务、案例或市场…",
+      "send": "发送",
+      "suggestions": [
+        "零售品牌能做什么？",
+        "展示银行业案例",
+        "户外广告如何衡量效果？",
+        "预约会议"
+      ]
+    }
+  },
+  "ru": {
+    "locale": "ru-RU",
+    "dir": "ltr",
+    "name": "Русский",
+    "short": "RU",
+    "label": "( Интегрированное медиаагентство · Дубай )",
+    "headlineLines": [
+      "Где искусство",
+      "встречает алгоритм"
+    ],
+    "lead": "Глобальная медиаэкспертиза. Креативное совершенство. Рост на технологиях. Премиальное исполнение.",
+    "nav": ["О нас", "Работы", "Клиенты", "Новости", "Контакты"],
+    "intro": "5th Element — интегрированное медиаагентство в Dubai Media City. Мы помогаем международным брендам выходить на рынки Ближнего Востока и расти на них: стратегия, медиа, наружная реклама и бренд-активации. 65 задокументированных кампаний в семи странах для более чем 45 брендов.",
+    "ctaLabel": "Начать проект",
+    "sections": {
+      "why": {
+        "heading": "Почему мы",
+        "items": [
+          {
+            "title": "Знание рынка",
+            "body": "Глубокая экспертиза в странах Залива, более 600 премиальных площадок, 95% по прямым договорам."
+          },
+          {
+            "title": "Полный цикл",
+            "body": "Performance, programmatic, CTV, наружная и цифровая наружная реклама, бренд-активации. Одна команда."
+          },
+          {
+            "title": "Измеримый результат",
+            "body": "Еженедельная отчётность и прозрачные данные. Одна кампания принесла более 250 000 установок и 15 000 открытых счетов."
+          },
+          {
+            "title": "Мультикультурное исполнение",
+            "body": "Двуязычные команды (арабский и английский), которые понимают, как запускать международные бренды в регионе."
+          }
+        ]
+      },
+      "contact": {
+        "heading": "Свяжитесь с нами",
+        "body": "Напишите нам, и мы ответим в течение одного рабочего дня.",
+        "wechatLabel": "WeChat",
+        "emailLabel": "Почта",
+        "addressLabel": "Адрес"
+      }
+    },
+    "seo": {
+      "title": "Диджитал-агентство в Дубае | Медиа на Ближнем Востоке | 5th Element",
+      "description": "5th Element — интегрированное медиаагентство в Дубае: брендинг, programmatic-реклама, наружная реклама и бренд-активации для международных брендов на Ближнем Востоке."
+    },
+    "assistant": {
+      "button": "Спросить AI",
+      "title": "Спросите нас",
+      "intro": "Я расскажу о наших медиа, наружной рекламе и бренд-активациях, предложу подход для вашего бренда, поделюсь реальными результатами кампаний или помогу назначить встречу.",
+      "placeholder": "Спросите об услугах, результатах, рынках…",
+      "send": "Отправить",
+      "suggestions": [
+        "Что вы можете сделать для ритейл-бренда?",
+        "Покажите результаты в банковской сфере",
+        "Как измеряется DOOH?",
+        "Назначить встречу"
+      ]
+    }
+  },
+  "es": {
+    "locale": "es-ES",
+    "dir": "ltr",
+    "name": "Español",
+    "short": "ES",
+    "label": "( Agencia de medios integrada · Dubái )",
+    "headlineLines": [
+      "Donde el arte",
+      "encuentra al algoritmo"
+    ],
+    "lead": "Experiencia global en medios. Excelencia creativa. Crecimiento impulsado por tecnología. Ejecución premium.",
+    "nav": ["Nosotros", "Trabajo", "Clientes", "Noticias", "Contacto"],
+    "intro": "5th Element es una agencia de medios integrada con sede en Dubai Media City. Ayudamos a marcas internacionales a entrar y crecer en Oriente Medio: estrategia, medios, exterior y activaciones de marca, con 65 campañas documentadas en siete países.",
+    "ctaLabel": "Iniciar un proyecto",
+    "sections": {
+      "why": {
+        "heading": "Por qué trabajar con nosotros",
+        "items": [
+          {
+            "title": "Conocimiento local",
+            "body": "Profundo conocimiento del Golfo, con más de 600 medios premium, el 95% mediante acuerdos directos."
+          },
+          {
+            "title": "Servicio integral",
+            "body": "Performance, programática, CTV, exterior y DOOH, y activaciones de marca. Un solo equipo."
+          },
+          {
+            "title": "Resultados medibles",
+            "body": "Informes semanales y datos transparentes. Una sola campaña generó más de 250.000 instalaciones y 15.000 cuentas."
+          },
+          {
+            "title": "Ejecución multicultural",
+            "body": "Equipos bilingües (árabe e inglés) que entienden cómo lanzar marcas internacionales en la región."
+          }
+        ]
+      },
+      "contact": {
+        "heading": "Hablemos",
+        "body": "Escríbenos y te responderemos en un día laborable.",
+        "wechatLabel": "WeChat",
+        "emailLabel": "Correo",
+        "addressLabel": "Dirección"
+      }
+    },
+    "seo": {
+      "title": "Agencia de Marketing Digital en Dubái | 5th Element",
+      "description": "5th Element es una agencia de medios integrada en Dubái: branding, programática, medios exteriores (OOH/DOOH) y activaciones de marca para marcas internacionales en Oriente Medio."
+    },
+    "assistant": {
+      "button": "Pregunta a la IA",
+      "title": "Pregúntanos lo que quieras",
+      "intro": "Puedo explicarte nuestros servicios de medios, exterior y activaciones, recomendarte un enfoque para tu marca, compartir resultados reales de campañas o agendar una reunión.",
+      "placeholder": "Pregunta por servicios, resultados o mercados…",
+      "send": "Enviar",
+      "suggestions": [
+        "¿Qué podéis hacer por una marca de retail?",
+        "Muéstrame resultados de banca",
+        "¿Cómo se mide el DOOH?",
+        "Agendar una reunión"
+      ]
+    }
+  }
+}

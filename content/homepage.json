@@ -1,0 +1,296 @@
+{
+  "hero": {
+    "label": "( Integrated media agency · Dubai )",
+    "headlineLines": [
+      "WHERE ART",
+      "MEETS ALGORITHM"
+    ],
+    "lead": "Global media expertise | Creative excellence | Technology-driven growth | Premium execution",
+    "secondaryCta": {
+      "label": "See the work",
+      "href": "#work"
+    }
+  },
+  "network": {
+    "label": "( The network )",
+    "heading": "One network. Every market.",
+    "body": "A single system that plans, buys, builds and measures across continents, so one brand story lands consistently in every market it enters.",
+    "stats": [
+      {
+        "value": 750,
+        "suffix": "+",
+        "label": "Campaigns"
+      },
+      {
+        "value": 22,
+        "suffix": "",
+        "label": "Countries"
+      },
+      {
+        "value": 70,
+        "suffix": "",
+        "label": "Cities"
+      }
+    ]
+  },
+  "disciplines": {
+    "label": "( 01 · What we do )",
+    "heading": "One ecosystem. Three forces.",
+    "body": "Not three departments, one connected practice. Strategy carries through media, into the street, onto the stage, and back into the data.",
+    "rows": [
+      {
+        "num": "01",
+        "title": "Media Products",
+        "blurb": "Performance engines across every connected screen, planned, bought and optimised against outcomes, not impressions.",
+        "subs": [
+          "Performance Marketing",
+          "DSP",
+          "YouTube Contextual",
+          "Retail Media",
+          "CTV"
+        ],
+        "video": "/assets/reel/media-products-v.mp4",
+        "poster": "/assets/reel/media-products-v.jpg"
+      },
+      {
+        "num": "02",
+        "title": "OOH / DOOH",
+        "blurb": "The region's streets, screens and skylines, from airport takeovers to programmatic digital out-of-home, measured for real footfall.",
+        "subs": [
+          "Media Planning",
+          "OOH",
+          "DOOH",
+          "Measurement"
+        ],
+        "video": "/assets/reel/ooh-dooh-v.mp4",
+        "poster": "/assets/reel/ooh-dooh-v.jpg"
+      },
+      {
+        "num": "03",
+        "title": "Brand Activations",
+        "blurb": "Experiences people photograph, share and remember, concepted, fabricated and run by our own production teams.",
+        "subs": [
+          "Events",
+          "Experiential",
+          "Product Launches",
+          "Consumer Engagement"
+        ],
+        "video": "/assets/reel/activations-v.mp4",
+        "poster": "/assets/reel/activations-v.jpg"
+      }
+    ]
+  },
+  "system": {
+    "label": "( 02 · How it works )",
+    "heading": "One connected system.",
+    "body": "We don't hand off between departments. A single path carries your customer from first sight to sale, planned, executed and measured as one.",
+    "stages": [
+      {
+        "name": "Discovery",
+        "body": "Audience intelligence, market mapping and competitive positioning. A billion data points decide where your brand shows up, before a single dirham is spent.",
+        "meta": "Intelligence · Planning · Positioning"
+      },
+      {
+        "name": "Engagement",
+        "body": "Creative and media in lockstep across CTV, social, outdoor and live experience. Every screen tells the same story, tuned to its moment.",
+        "meta": "Creative · Media · Experience",
+        "frames": [
+          "/assets/reel/icc-hd.jpg",
+          "/assets/reel/g20-hd.jpg",
+          "/assets/reel/christmas.jpg",
+          "/assets/reel/talabat.jpg"
+        ]
+      },
+      {
+        "name": "Conversion",
+        "body": "Performance media, retargeting and real-time optimisation turn audiences into customers. Measured, reported, improved, every week.",
+        "meta": "Performance · Measurement · Growth",
+        "counters": [
+          {
+            "value": 250,
+            "suffix": "K+",
+            "label": "installs, one campaign"
+          },
+          {
+            "value": 15,
+            "suffix": "K+",
+            "label": "accounts opened in a week"
+          },
+          {
+            "value": 440,
+            "suffix": "",
+            "label": "leads, one flight"
+          }
+        ]
+      }
+    ]
+  },
+  "work": {
+    "label": "( 03 · Selected work )",
+    "heading": "Work that moved.",
+    "countLabel": "case studies",
+    "items": [
+      {
+        "slug": "tumi-alpha-bravo",
+        "client": "TUMI",
+        "title": "One launch. Every screen.",
+        "kpi": "Full range",
+        "kpiLabel": "cinema film → retail → DOOH → social",
+        "description": "A cinematic hero film for the Alpha Bravo range, translated into retail theatre, out-of-home and social cutdowns across the Gulf.",
+        "size": "full",
+        "media": {
+          "video": "/assets/reel/tumi-xl.mp4",
+          "poster": "/assets/reel/tumi-xl.jpg"
+        },
+        "tags": [
+          "Launch",
+          "Film",
+          "Retail",
+          "DOOH"
+        ]
+      },
+      {
+        "slug": "al-hilal-ahlan",
+        "client": "Al Hilal Bank",
+        "title": "Islamic banking, opened in minutes.",
+        "kpi": "250K+",
+        "kpiLabel": "installs · 15K+ accounts in one week",
+        "description": "The first app of its kind in Islamic banking, driven by precision in-feed and programmatic placements that exceeded every booked target.",
+        "size": "half",
+        "media": {
+          "poster": "/assets/features/al-hilal-zawya.jpg"
+        },
+        "tags": [
+          "Performance",
+          "Programmatic",
+          "Banking"
+        ]
+      },
+      {
+        "slug": "g20-summit",
+        "client": "G-20 Summit",
+        "title": "The world watched. We built the room.",
+        "kpi": "World stage",
+        "kpiLabel": "environments & media production",
+        "description": "Environment design, fabrication and film for one of the highest-profile diplomatic stages, delivered flawlessly, on deadline, in New Delhi and Goa.",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/g20-xl.mp4",
+          "poster": "/assets/reel/g20-xl.jpg"
+        },
+        "tags": [
+          "Events",
+          "Production",
+          "Government"
+        ]
+      },
+      {
+        "slug": "five-guys-dxb",
+        "client": "Five Guys",
+        "title": "An airport takeover, well done.",
+        "kpi": "DXB",
+        "kpiLabel": "airport launch takeover",
+        "description": "A mini takeover of Dubai International Airport for the Five Guys launch, high-dwell placements at the region's busiest gateway.",
+        "size": "third",
+        "media": {
+          "video": "/assets/reel/fiveguys-xl.mp4",
+          "poster": "/assets/reel/fiveguys-xl.jpg"
+        },
+        "tags": [
+          "DOOH",
+          "Launch"
+        ]
+      },
+      {
+        "slug": "talabat-motb",
+        "client": "Talabat",
+        "title": "A stand people queued for.",
+        "kpi": "MOTB",
+        "kpiLabel": "concept, design & build",
+        "description": "Stand concept and design development for Talabat at Mall of the Emirates, retail theatre engineered for engagement.",
+        "size": "third",
+        "media": {
+          "video": "/assets/reel/talabat-xl.mp4",
+          "poster": "/assets/reel/talabat-xl.jpg"
+        },
+        "tags": [
+          "Experiential",
+          "Retail"
+        ]
+      },
+      {
+        "slug": "icc-kris-fade",
+        "client": "ICC Tournament",
+        "title": "Cricket's loudest fan moment.",
+        "kpi": "1.25M",
+        "kpiLabel": "follower host · tournament takeover",
+        "description": "Tournament activation with Kris Fade, content, live coverage and fan experience for one of the region's biggest sporting moments.",
+        "size": "third",
+        "media": {
+          "video": "/assets/reel/icc-xl.mp4",
+          "poster": "/assets/reel/icc-xl.jpg"
+        },
+        "tags": [
+          "Events",
+          "Influencer",
+          "Content"
+        ]
+      }
+    ]
+  },
+  "global": {
+    "label": "( 04 · Global presence )",
+    "heading": "750 campaigns. 22 countries. 70 cities.",
+    "body": "We operate as one global media network. Teams and direct publisher relationships across the Gulf, Asia, Europe and Africa let us plan a brand once and execute it faithfully in every market, across every industry, at the same standard.",
+    "stats": [
+      {
+        "value": 750,
+        "suffix": "+",
+        "label": "Campaigns delivered"
+      },
+      {
+        "value": 22,
+        "suffix": "",
+        "label": "Countries"
+      },
+      {
+        "value": 70,
+        "suffix": "",
+        "label": "Cities"
+      }
+    ]
+  },
+  "roster": {
+    "label": "( 05 · The roster )",
+    "heading": "45+ brands. One network.",
+    "body": "Banking, crypto, telecom, automotive, retail, FMCG, technology, government. Choose a category to reveal the brands."
+  },
+  "voices": {
+    "label": "( 06 · Voices )",
+    "quote": "5th Element doesn't just understand the region, they understand how brands grow within it. The integrated approach is exactly what the market needs.",
+    "author": "Senior Brand Manager",
+    "role": "FMCG, UAE",
+    "certsLabel": "Certified & verified by",
+    "certs": [
+      "Google",
+      "Meta",
+      "TikTok",
+      "Snapchat",
+      "Amazon",
+      "Nielsen",
+      "Neurons"
+    ]
+  },
+  "action": {
+    "label": "( 07 · Start )",
+    "headingLines": [
+      "Let's make",
+      "light"
+    ],
+    "body": "Headquartered in Dubai Media City, operating across 22 countries. Tell us what you're launching and where, and we'll bring the network.",
+    "primaryCta": {
+      "label": "Start a project",
+      "href": "mailto:Enquiry@5thelementmea.com"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "header": {
+    "links": [
+      {
+        "label": "About Us",
+        "href": "#disciplines"
+      },
+      {
+        "label": "Work",
+        "href": "#work"
+      },
+      {
+        "label": "Clients",
+        "href": "#clients"
+      },
+      {
+        "label": "News",
+        "href": "/news"
+      },
+      {
+        "label": "Contact Us",
+        "href": "#contact"
+      }
+    ]
+  },
+  "footer": {
+    "columns": [
+      {
+        "heading": "Explore",
+        "links": [
+          {
+            "label": "Disciplines",
+            "href": "#disciplines"
+          },
+          {
+            "label": "Work",
+            "href": "#work"
+          },
+          {
+            "label": "Clients",
+            "href": "#clients"
+          },
+          {
+            "label": "Contact",
+            "href": "#contact"
+          }
+        ]
+      },
+      {
+        "heading": "Company",
+        "links": [
+          {
+            "label": "About 5th Element",
+            "href": "#disciplines"
+          },
+          {
+            "label": "Global presence",
+            "href": "#work"
+          }
+        ]
+      }
+    ]
+  }
+}

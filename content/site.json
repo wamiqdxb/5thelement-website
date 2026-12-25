@@ -1,0 +1,38 @@
+{
+  "name": "5th Element",
+  "legalName": "5th Element MEA",
+  "tagline": "Innovate. Inspire. Influence.",
+  "description": "Integrated marketing built for MENA's most ambitious brands. Performance media, activations, and outdoor, one agency, one system.",
+  "url": "https://5thelementmea.com",
+  "contact": {
+    "email": "Enquiry@5thelementmea.com",
+    "address": "3rd Floor, 303, Building 6, Dubai Media City, Al Falak St. | Dubai 26764, United Arab Emirates",
+    "locations": [
+      "Dubai",
+      "Riyadh",
+      "New Delhi"
+    ],
+    "wechatId": "wxid_02tnffnf18ny12"
+  },
+  "social": {
+    "linkedin": "https://www.linkedin.com/company/5th-element-mea"
+  },
+  "footer": {
+    "blurb": "Integrated marketing built for MENA's most ambitious brands. Performance media, activations, and outdoor, one agency, one system.",
+    "copyright": "© 2026 5th Element MEA. All rights reserved.",
+    "contactHeading": "Contact"
+  },
+  "assistant": {
+    "button": "Ask AI",
+    "title": "Ask us anything",
+    "intro": "I can explain our media, OOH and activation work, recommend an approach for your brand, share real campaign results, or set up a meeting with the team.",
+    "placeholder": "Ask about services, results, markets…",
+    "send": "Send",
+    "suggestions": [
+      "What can you do for a retail brand?",
+      "Show me banking results",
+      "How does DOOH measurement work?",
+      "Book a meeting"
+    ]
+  }
+}

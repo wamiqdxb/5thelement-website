@@ -1,0 +1,156 @@
+{
+  "label": "( Newsroom )",
+  "heading": "The work, as it happens.",
+  "intro": "Launches, takeovers, world stages and record-breaking flights — dispatches from across the 5th Element network.",
+  "items": [
+    {
+      "category": "Launch",
+      "client": "TUMI",
+      "title": "Alpha Bravo opens on every screen in the Gulf",
+      "summary": "A cinematic hero film for the Alpha Bravo range, translated into retail theatre, out-of-home and social cutdowns — one launch, carried intact across every screen the region watches.",
+      "stat": "Full range",
+      "statLabel": "cinema film → retail → DOOH → social",
+      "media": {
+        "video": "/assets/reel/tumi-xl.mp4",
+        "poster": "/assets/reel/tumi-xl.jpg"
+      },
+      "link": "/work/tumi-alpha-bravo"
+    },
+    {
+      "category": "Performance",
+      "client": "Al Hilal Bank",
+      "title": "Islamic banking's fastest app launch",
+      "summary": "The first app of its kind in Islamic banking: precision in-feed and programmatic placements drove 250K+ installs and 15K+ accounts opened in a single week, exceeding every booked target.",
+      "stat": "250K+",
+      "statLabel": "installs · 15K+ accounts in one week",
+      "media": {
+        "poster": "/assets/features/al-hilal-zawya.jpg"
+      },
+      "link": "/work/al-hilal-ahlan"
+    },
+    {
+      "category": "World stage",
+      "client": "G-20 Summit",
+      "title": "The world watched. We built the room.",
+      "summary": "Environment design, fabrication and film for one of the highest-profile diplomatic stages on earth — delivered flawlessly, on deadline, in New Delhi and Goa.",
+      "stat": "World stage",
+      "statLabel": "environments & media production",
+      "media": {
+        "video": "/assets/reel/g20-xl.mp4",
+        "poster": "/assets/reel/g20-xl.jpg"
+      },
+      "link": "/work/g20-summit"
+    },
+    {
+      "category": "DOOH",
+      "client": "Five Guys",
+      "title": "An airport takeover, well done",
+      "summary": "A mini takeover of Dubai International Airport for the Five Guys launch — high-dwell placements at the region's busiest gateway.",
+      "stat": "DXB",
+      "statLabel": "airport launch takeover",
+      "media": {
+        "video": "/assets/reel/fiveguys-xl.mp4",
+        "poster": "/assets/reel/fiveguys-xl.jpg"
+      },
+      "link": "/work/five-guys-dxb"
+    },
+    {
+      "category": "Experiential",
+      "client": "Talabat",
+      "title": "A stand people queued for",
+      "summary": "Stand concept and design development for Talabat at Mall of the Emirates — retail theatre engineered for engagement.",
+      "stat": "MOTB",
+      "statLabel": "concept, design & build",
+      "media": {
+        "video": "/assets/reel/talabat-xl.mp4",
+        "poster": "/assets/reel/talabat-xl.jpg"
+      },
+      "link": "/work/talabat-motb"
+    },
+    {
+      "category": "Sport & content",
+      "client": "ICC Tournament",
+      "title": "Cricket's loudest fan moment",
+      "summary": "Tournament activation with Kris Fade — content, live coverage and fan experience for one of the region's biggest sporting moments, fronted by a 1.25M-follower host.",
+      "stat": "1.25M",
+      "statLabel": "follower host · tournament takeover",
+      "media": {
+        "video": "/assets/reel/icc-xl.mp4",
+        "poster": "/assets/reel/icc-xl.jpg"
+      },
+      "link": "/work/icc-kris-fade"
+    },
+    {
+      "category": "Launch",
+      "client": "ADNOC",
+      "title": "A launch film for the national energy stage",
+      "summary": "Launch film production for ADNOC — cut to its strongest beats, from reveal to full-scale delivery.",
+      "media": {
+        "video": "/assets/reel/adnoc-xl.mp4",
+        "poster": "/assets/reel/adnoc-xl.jpg"
+      }
+    },
+    {
+      "category": "Product film",
+      "client": "Kia",
+      "title": "Carens Clavis EV, cut for the road ahead",
+      "summary": "The 2025 Carens Clavis EV product film, re-edited to its sharpest sequences for the reel.",
+      "media": {
+        "video": "/assets/reel/kia-xl.mp4",
+        "poster": "/assets/reel/kia-xl.jpg"
+      }
+    },
+    {
+      "category": "Brand film",
+      "client": "Mastercard",
+      "title": "A brand film, cut to the beat",
+      "summary": "Brand activation film for Mastercard — the campaign's key moments in one continuous cut.",
+      "media": {
+        "video": "/assets/reel/mastercard-xl.mp4",
+        "poster": "/assets/reel/mastercard-xl.jpg"
+      }
+    },
+    {
+      "category": "Brand film",
+      "client": "Bose",
+      "title": "Sound, staged",
+      "summary": "Performance film for Bose — nine beats from the master edit, recut as one sequence.",
+      "media": {
+        "video": "/assets/reel/bose-xl.mp4",
+        "poster": "/assets/reel/bose-xl.jpg"
+      }
+    },
+    {
+      "category": "Promo",
+      "client": "Dubai FDI",
+      "title": "Selling the world on Dubai",
+      "summary": "Promotional film for Dubai FDI — the city's investment story, told at pace.",
+      "media": {
+        "video": "/assets/reel/fdi-xl.mp4",
+        "poster": "/assets/reel/fdi-xl.jpg"
+      }
+    },
+    {
+      "category": "Promo",
+      "client": "F1 · Arabic",
+      "title": "Race week, in Arabic",
+      "summary": "Formula 1 promotional film for the Arabic-speaking audience — the full sprint in twelve seconds.",
+      "media": {
+        "video": "/assets/reel/f1-xl.mp4",
+        "poster": "/assets/reel/f1-xl.jpg"
+      }
+    },
+    {
+      "category": "Network",
+      "client": "5th Element",
+      "title": "One network, now 70 cities deep",
+      "summary": "The footprint keeps widening: 750+ campaigns delivered across 22 countries and 70 cities, planned once and executed to the same standard in every market."
+    },
+    {
+      "category": "Certification",
+      "client": "5th Element",
+      "title": "Certified across the platforms that matter",
+      "summary": "Certified and verified by Google, Meta, TikTok, Snapchat, Amazon, Nielsen and Neurons — measurement and buying held to platform standard across the network."
+    }
+  ]
+}
