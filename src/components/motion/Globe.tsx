@@ -182,10 +182,11 @@ export function Globe({
             Math.max(0, ((0.5 - lat / Math.PI) * TH) | 0),
           );
           rowIdx[idx] = row * TW;
-          // sunlight + gentle limb darkening; the night side falls to a
-          // deep blue rather than black so the sphere stays readable
+          // daytime lighting: high ambient with a soft sun accent, so the
+          // whole visible face reads as daylight satellite imagery on the
+          // light page — no night side, only gentle limb shading
           const lamb = Math.max(0, X * LX + Y * LY + Z * LZ);
-          shade[idx] = (0.34 + 0.78 * lamb) * (0.62 + 0.38 * Z);
+          shade[idx] = (0.68 + 0.38 * lamb) * (0.84 + 0.16 * Z);
         }
       }
     };
@@ -293,10 +294,11 @@ export function Globe({
           let col = Ai[i] - rotCols;
           col = col - Math.floor(col / TW) * TW;
           const ti = (rowIdx[i] + (col | 0)) << 2;
-          // dark-theme tone: cool bias, night side settles into deep navy
-          let r = tex[ti] * sh * 0.88;
-          let g = tex[ti + 1] * sh * 0.92;
-          let b = tex[ti + 2] * sh + 10;
+          // daylight tone: neutral colour straight from the satellite
+          // photograph, with the faintest warm lift — no cool night bias
+          let r = tex[ti] * sh * 1.04;
+          let g = tex[ti + 1] * sh * 1.02;
+          let b = tex[ti + 2] * sh;
           if (r > 255) r = 255;
           if (g > 255) g = 255;
           if (b > 255) b = 255;
@@ -307,24 +309,23 @@ export function Globe({
         ctx.putImageData(img, 0, 0);
         ctx.restore();
       } else {
-        // texture still decoding — hold a quiet navy sphere
-        ctx.fillStyle = "#0a1c38";
+        // texture still decoding — hold a quiet daylight-blue sphere
+        ctx.fillStyle = "#cfe2f4";
         ctx.beginPath();
         ctx.arc(cx, cy, R, 0, Math.PI * 2);
         ctx.fill();
       }
 
-      // ── atmosphere ──
+      // ── atmosphere: a soft blue halo that reads on the light page ──
       ctx.save();
-      ctx.globalCompositeOperation = "lighter";
-      const atmo = ctx.createRadialGradient(cx, cy, R * 0.88, cx, cy, R * 1.16);
-      atmo.addColorStop(0, "rgba(70,140,220,0)");
-      atmo.addColorStop(0.62, "rgba(70,140,220,0.14)");
-      atmo.addColorStop(0.82, "rgba(120,180,255,0.26)");
-      atmo.addColorStop(1, "rgba(120,180,255,0)");
+      const atmo = ctx.createRadialGradient(cx, cy, R * 0.9, cx, cy, R * 1.14);
+      atmo.addColorStop(0, "rgba(1,148,218,0)");
+      atmo.addColorStop(0.7, "rgba(1,148,218,0.1)");
+      atmo.addColorStop(0.88, "rgba(1,148,218,0.16)");
+      atmo.addColorStop(1, "rgba(1,148,218,0)");
       ctx.fillStyle = atmo;
       ctx.beginPath();
-      ctx.arc(cx, cy, R * 1.16, 0, Math.PI * 2);
+      ctx.arc(cx, cy, R * 1.14, 0, Math.PI * 2);
       ctx.fill();
       ctx.restore();
 
@@ -339,7 +340,8 @@ export function Globe({
         const inRegion = id == null || p.region === id;
         const depth = 0.55 + q.z * 0.45;
         const a = (inRegion ? 1 : 0.28) * depth;
-        const rad = (p.hub ? 5.2 : 3.6) * (0.75 + q.z * 0.35);
+        // slightly finer pins — the globe is half its former size
+        const rad = (p.hub ? 4.4 : 3) * (0.75 + q.z * 0.35);
 
         if (p.hub && !reduced) {
           const pulse = (Math.sin(time * 1.8) + 1) / 2;
@@ -429,7 +431,7 @@ export function Globe({
       {/* Google-Earth-style country label, floated above the hovered pin */}
       {hover && (
         <div
-          className="pointer-events-none absolute z-10 -translate-x-1/2 -translate-y-full whitespace-nowrap rounded-full bg-white px-3.5 py-1.5 font-sans text-[13px] font-semibold text-[#0a1220] shadow-[0_10px_30px_rgba(0,0,0,0.45)]"
+          className="pointer-events-none absolute z-10 -translate-x-1/2 -translate-y-full whitespace-nowrap rounded-full border border-line bg-white px-3.5 py-1.5 font-sans text-[13px] font-semibold text-[#0a1220] shadow-[0_10px_30px_rgba(8,19,39,0.16)]"
           style={{ left: hover.x, top: hover.y - 12 }}
         >
           {hover.name}

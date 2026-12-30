@@ -29,12 +29,12 @@ export function Roster({
   );
 
   return (
-    <section id="clients" className="scroll-mt-24 bg-paper px-5 py-16 md:px-12 md:py-14">
+    <section id="clients" data-review-section="Roster" className="scroll-mt-24 bg-paper px-5 py-16 md:px-12 md:py-14">
       <div className="mx-auto w-full max-w-[1600px]">
         <Reveal>
           <p className="label text-mute">{roster.label}</p>
           <div className="mt-8 grid gap-8 md:grid-cols-[1.1fr_1fr] md:gap-20">
-            <h2 className="display text-[clamp(2rem,5vw,4.4rem)] text-ink">
+            <h2 className="display whitespace-pre-line text-[clamp(2rem,5vw,4.4rem)] text-ink">
               {roster.heading}
             </h2>
             <p className="max-w-md self-end text-[15px] leading-[1.8] text-mute md:text-[17px]">

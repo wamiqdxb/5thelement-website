@@ -1,0 +1,395 @@
+{
+  "hero": {
+    "label": "( Agencia de medios integrada · Dubái )",
+    "headlineLines": [
+      "DONDE EL ARTE",
+      "ENCUENTRA AL ALGORITMO"
+    ],
+    "lead": "Experiencia Global en Medios | Excelencia Creativa | Impulsados Por La Tecnología | Ejecución Premium",
+    "secondaryCta": {
+      "label": "Ver el trabajo",
+      "href": "/es/case-studies"
+    }
+  },
+  "network": {
+    "label": "( La red )",
+    "heading": "Cada Mercado.\nUna Red.",
+    "body": "Un solo sistema que planifica, compra, construye y mide en todos los continentes, para que una misma historia de marca aterrice con coherencia en cada mercado al que llega.",
+    "stats": [
+      {
+        "value": 1500,
+        "suffix": "+",
+        "label": "Campañas"
+      },
+      {
+        "value": 37,
+        "suffix": "",
+        "label": "Países"
+      },
+      {
+        "value": 71,
+        "suffix": "",
+        "label": "Ciudades"
+      }
+    ]
+  },
+  "disciplines": {
+    "label": "( 01 · Qué hacemos )",
+    "heading": "Tres Fuerzas.\nUn Ecosistema.",
+    "body": "No son tres departamentos, sino una práctica conectada. La estrategia atraviesa los medios, sale a la calle, sube al escenario y vuelve a los datos.",
+    "rows": [
+      {
+        "num": "01",
+        "title": "Productos de Medios",
+        "blurb": "Motores de performance en cada pantalla conectada, planificados, comprados y optimizados por resultados; no por impresiones.",
+        "subs": [
+          "Performance Marketing",
+          "DSP",
+          "YouTube Contextual",
+          "Retail Media",
+          "CTV"
+        ],
+        "video": "/assets/reel/media-products-v4.mp4",
+        "poster": "/assets/reel/media-products-v4.jpg"
+      },
+      {
+        "num": "02",
+        "title": "OOH / DOOH",
+        "blurb": "Las calles, pantallas y skylines de la región, de tomas de aeropuertos al exterior digital programático, medido con afluencia real.",
+        "subs": [
+          "Planificación de Medios",
+          "OOH",
+          "DOOH",
+          "Medición"
+        ],
+        "video": "/assets/reel/ooh-dooh-v3.mp4",
+        "poster": "/assets/reel/ooh-dooh-v3.jpg"
+      },
+      {
+        "num": "03",
+        "title": "Activaciones de Marca",
+        "blurb": "Experiencias que la gente no solo recuerda: vuelve a ellas. Concebidas, fabricadas y operadas por nuestros propios equipos de producción.",
+        "subs": [
+          "Eventos",
+          "Experiencial",
+          "Lanzamientos",
+          "Engagement del Consumidor"
+        ],
+        "video": "/assets/reel/activations-v2.mp4",
+        "poster": "/assets/reel/activations-v2.jpg"
+      }
+    ]
+  },
+  "system": {
+    "label": "( 02 · Cómo trabajamos )",
+    "heading": "Un sistema conectado.",
+    "body": "No hay traspasos entre departamentos. Un único recorrido lleva a tu cliente del primer contacto a la venta, planificado, ejecutado y medido como uno.",
+    "stages": [
+      {
+        "name": "Descubrimiento",
+        "body": "Inteligencia de audiencias, mapeo de mercados y posicionamiento competitivo. Mil millones de puntos de datos deciden dónde aparece tu marca, antes de gastar un solo dólar.",
+        "meta": "Inteligencia · Planificación · Posicionamiento"
+      },
+      {
+        "name": "Engagement",
+        "body": "Creatividad y medios en sincronía en CTV, social, exterior y experiencias en vivo. Cada pantalla cuenta la misma historia, afinada a su momento.",
+        "meta": "Creatividad · Medios · Experiencia",
+        "frames": [
+          "/assets/case-studies/al-hilal-ahlan-onboarding.jpg",
+          "/assets/reel/tumi-xl.jpg",
+          "/assets/case-studies/binance-gcc-installs.jpg",
+          "/assets/reel/kia-xl.jpg",
+          "/assets/reel/ooh-dooh-v3.jpg",
+          "/assets/case-studies/careem-ride-hailing.jpg",
+          "/assets/reel/icc-hd.jpg",
+          "/assets/reel/fiveguys-xl.jpg"
+        ]
+      },
+      {
+        "name": "Conversión",
+        "body": "Performance media, retargeting y optimización en tiempo real convierten audiencias en clientes. Medido, reportado y mejorado, cada semana.",
+        "meta": "Performance · Medición · Crecimiento",
+        "counters": [
+          {
+            "value": 250,
+            "suffix": "K+",
+            "label": "instalaciones, una campaña"
+          },
+          {
+            "value": 15,
+            "suffix": "K+",
+            "label": "cuentas abiertas en una semana"
+          },
+          {
+            "value": 440,
+            "suffix": "",
+            "label": "leads, un solo vuelo"
+          }
+        ]
+      }
+    ]
+  },
+  "work": {
+    "label": "( 03 · Trabajo seleccionado )",
+    "heading": "Trabajo que movió.",
+    "countLabel": "casos de estudio",
+    "items": [
+      {
+        "slug": "tumi-alpha-bravo",
+        "client": "TUMI",
+        "title": "Un lanzamiento. Cada pantalla.",
+        "kpi": "Gama completa",
+        "kpiLabel": "cine → retail → DOOH → social",
+        "description": "Una película cinematográfica para la gama Alpha Bravo, traducida a teatro de retail, exterior y cortes sociales en todo el Golfo.",
+        "size": "full",
+        "media": {
+          "video": "/assets/reel/tumi-xl.mp4",
+          "poster": "/assets/reel/tumi-xl.jpg"
+        },
+        "tags": [
+          "Lanzamiento",
+          "Film",
+          "Retail",
+          "DOOH"
+        ],
+        "logo": "/assets/work-logos/tumi.png"
+      },
+      {
+        "slug": "adnoc",
+        "client": "ADNOC",
+        "title": "Un escenario nacional, construido a escala.",
+        "kpi": "En vivo",
+        "kpiLabel": "producción de eventos a gran formato",
+        "description": "Diseño de entornos, fabricación y ejecución del show para uno de los escenarios corporativos más exigentes de la región, diseñado, construido y operado en vivo a escala nacional.",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/adnoc-xl.mp4",
+          "poster": "/assets/reel/adnoc-xl.jpg"
+        },
+        "tags": [
+          "Eventos",
+          "Producción",
+          "Energía"
+        ],
+        "logo": "/assets/work-logos/adnoc.png"
+      },
+      {
+        "slug": "bose",
+        "client": "Bose",
+        "title": "El sonido, en escena.",
+        "kpi": "Film",
+        "kpiLabel": "película de performance · máster",
+        "description": "Película de performance para Bose: nueve momentos del máster remontados en una sola secuencia que hace físico el sonido.",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/bose-xl.mp4",
+          "poster": "/assets/reel/bose-xl.jpg"
+        },
+        "tags": [
+          "Film",
+          "Contenido"
+        ],
+        "logo": "/assets/work-logos/bose.png"
+      },
+      {
+        "slug": "dubai-harbour-christmas",
+        "client": "Dubai Harbour",
+        "title": "Un puerto iluminado para la temporada.",
+        "kpi": "Estacional",
+        "kpiLabel": "toma festiva de un destino",
+        "description": "Navidad en Dubai Harbour: una construcción estacional completa, decoración, escenarios y programación en vivo que convirtieron el paseo marítimo en el hito festivo de la ciudad.",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/christmas-xl.mp4",
+          "poster": "/assets/reel/christmas-xl.jpg"
+        },
+        "tags": [
+          "Experiencial",
+          "Eventos",
+          "Destinos"
+        ]
+      },
+      {
+        "slug": "mastercard",
+        "client": "Mastercard",
+        "title": "Una película de marca, al ritmo de la música.",
+        "kpi": "Film",
+        "kpiLabel": "película de activación de marca",
+        "description": "Película de activación para Mastercard: los momentos clave de la campaña en un solo plano continuo, sincronizado con la música.",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/mastercard-xl.mp4",
+          "poster": "/assets/reel/mastercard-xl.jpg"
+        },
+        "tags": [
+          "Film",
+          "Activación"
+        ],
+        "logo": "/assets/work-logos/mastercard.png"
+      },
+      {
+        "slug": "dubai-fdi",
+        "client": "Dubai FDI",
+        "title": "Presentando Dubái al mundo.",
+        "kpi": "Promo",
+        "kpiLabel": "película de promoción de inversión",
+        "description": "Película promocional para Dubai FDI: la historia de inversión de la ciudad, contada a buen ritmo para una audiencia global.",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/fdi-xl.mp4",
+          "poster": "/assets/reel/fdi-xl.jpg"
+        },
+        "tags": [
+          "Film",
+          "Gobierno"
+        ]
+      },
+      {
+        "slug": "five-guys-dxb",
+        "client": "Five Guys",
+        "title": "Una toma de aeropuerto, en su punto.",
+        "kpi": "DXB",
+        "kpiLabel": "toma de lanzamiento en aeropuerto",
+        "description": "Una mini-toma del Aeropuerto Internacional de Dubái para el lanzamiento de Five Guys: ubicaciones de alta permanencia en la puerta de entrada más transitada de la región.",
+        "size": "third",
+        "media": {
+          "video": "/assets/reel/fiveguys-xl.mp4",
+          "poster": "/assets/reel/fiveguys-xl.jpg"
+        },
+        "tags": [
+          "DOOH",
+          "Lanzamiento"
+        ],
+        "logo": "/assets/work-logos/five-guys.png"
+      },
+      {
+        "slug": "talabat-motb",
+        "client": "Talabat",
+        "title": "Un stand con cola para entrar.",
+        "kpi": "MOTB",
+        "kpiLabel": "concepto, diseño y construcción",
+        "description": "Concepto y desarrollo de diseño del stand de Talabat en Mall of the Emirates: teatro de retail diseñado para el engagement.",
+        "size": "third",
+        "media": {
+          "video": "/assets/reel/talabat-xl.mp4",
+          "poster": "/assets/reel/talabat-xl.jpg"
+        },
+        "tags": [
+          "Experiencial",
+          "Retail"
+        ],
+        "logo": "/assets/work-logos/talabat.png"
+      },
+      {
+        "slug": "al-hilal-ahlan",
+        "client": "Al Hilal Bank",
+        "title": "Banca islámica, abierta en minutos.",
+        "kpi": "250K+",
+        "kpiLabel": "instalaciones · 15K+ cuentas en una semana",
+        "description": "La primera app de su tipo en banca islámica, impulsada por ubicaciones in-feed y programáticas de precisión que superaron todos los objetivos.",
+        "size": "half",
+        "media": {
+          "poster": "/assets/features/al-hilal-zawya.jpg"
+        },
+        "tags": [
+          "Performance",
+          "Programática",
+          "Banca"
+        ],
+        "logo": "/assets/work-logos/al-hilal.png"
+      },
+      {
+        "slug": "g20-summit",
+        "client": "G-20 Summit",
+        "title": "El mundo miraba. Nosotros construimos la sala.",
+        "kpi": "Escenario mundial",
+        "kpiLabel": "entornos y producción de medios",
+        "description": "Diseño de entornos, fabricación y película para uno de los escenarios diplomáticos de más alto perfil, entregado impecablemente y a tiempo, en Nueva Delhi y Goa.",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/g20-xl.mp4",
+          "poster": "/assets/reel/g20-xl.jpg"
+        },
+        "tags": [
+          "Eventos",
+          "Producción",
+          "Gobierno"
+        ]
+      },
+      {
+        "slug": "icc-kris-fade",
+        "client": "Amazon",
+        "title": "El momento fan más ruidoso del críquet.",
+        "kpi": "1.25M",
+        "kpiLabel": "host con 1,25M de seguidores · toma del torneo",
+        "description": "Activación de torneo para Amazon con Kris Fade: contenido, cobertura en vivo y experiencia de fans para uno de los mayores momentos deportivos de la región.",
+        "size": "third",
+        "media": {
+          "video": "/assets/reel/icc-xl.mp4",
+          "poster": "/assets/reel/icc-xl.jpg"
+        },
+        "tags": [
+          "Eventos",
+          "Influencers",
+          "Contenido"
+        ],
+        "logo": "/assets/clients/amazon.png"
+      }
+    ]
+  },
+  "global": {
+    "label": "( 04 · Presencia global )",
+    "heading": "1500+ campañas. 37 países. 71 ciudades.",
+    "body": "Planificar una vez, aterrizar en todas partes. Un solo equipo con líneas directas con publishers y socios sobre el terreno en Oriente Medio, Asia-Pacífico, Europa, África y América, para que la marca que planificamos en Dubái llegue a cada mercado con el mismo oficio, la misma historia y el mismo estándar.",
+    "stats": [
+      {
+        "value": 1500,
+        "suffix": "+",
+        "label": "Campañas entregadas"
+      },
+      {
+        "value": 37,
+        "suffix": "",
+        "label": "Países"
+      },
+      {
+        "value": 71,
+        "suffix": "",
+        "label": "Ciudades"
+      }
+    ]
+  },
+  "roster": {
+    "label": "( 05 · Nuestros clientes )",
+    "heading": "45+ marcas.\nUna red.",
+    "body": "Banca, cripto, telecomunicaciones, automoción, retail, gran consumo, tecnología, gobierno. Elige una categoría para ver las marcas."
+  },
+  "voices": {
+    "label": "( 06 · Voces )",
+    "quote": "5th Element no solo entiende la región: entienden cómo crecen las marcas dentro de ella. El enfoque integrado es exactamente lo que necesita el mercado.",
+    "author": "Brand Manager Sénior",
+    "role": "Gran consumo · EAU",
+    "certsLabel": "Certificados y verificados por",
+    "certs": [
+      "Google",
+      "Meta",
+      "TikTok",
+      "Snapchat",
+      "Amazon",
+      "Nielsen",
+      "Neurons"
+    ]
+  },
+  "action": {
+    "label": "( 07 · Empezar )",
+    "headingLines": [
+      "Hagamos que",
+      "se mueva"
+    ],
+    "body": "Con sede en Dubai Media City y operaciones en 37 países. Cuéntanos qué lanzas y dónde, y traemos la red.",
+    "primaryCta": {
+      "label": "Iniciar un proyecto",
+      "href": "mailto:Enquiry@5thelementmea.com"
+    }
+  }
+}

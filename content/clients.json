@@ -1,5 +1,5 @@
 {
-  "label": "Clients across MENA & beyond",
+  "label": "Clients",
   "trustedByLabel": "Trusted by",
   "sectors": [
     "Banking & Finance",
@@ -14,6 +14,26 @@
     "Energy & Industry"
   ],
   "items": [
+    {
+      "name": "BOSS",
+      "logo": "/assets/clients/hugo-boss.png",
+      "sector": "Retail & QSR"
+    },
+    {
+      "name": "Burberry",
+      "logo": "/assets/clients/burberry.png",
+      "sector": "Retail & QSR"
+    },
+    {
+      "name": "KFC",
+      "logo": "/assets/clients/kfc.png",
+      "sector": "Retail & QSR"
+    },
+    {
+      "name": "Casio",
+      "logo": "/assets/clients/casio.png",
+      "sector": "Technology & Commerce"
+    },
     {
       "name": "ADNOC",
       "sector": "Energy & Industry"
@@ -102,7 +122,6 @@
     },
     {
       "name": "BitOasis",
-      "logo": "/assets/clients/bitoasis.png",
       "sector": "Crypto & Trading"
     },
     {
@@ -152,7 +171,6 @@
     },
     {
       "name": "Alpenliebe",
-      "logo": "/assets/clients/alpenliebe.png",
       "sector": "FMCG & Beauty"
     },
     {
@@ -222,8 +240,9 @@
       "sector": "Banking & Finance"
     },
     {
-      "name": "Mashreq Neo",
-      "sector": "Banking & Finance"
+      "name": "Mashreq",
+      "sector": "Banking & Finance",
+      "logo": "/assets/clients/mashreq.png"
     },
     {
       "name": "ADCB",
@@ -339,7 +358,8 @@
     },
     {
       "name": "Toyota",
-      "sector": "Automotive"
+      "sector": "Automotive",
+      "logo": "/assets/clients/toyota.png"
     },
     {
       "name": "Honda",
@@ -407,7 +427,8 @@
     },
     {
       "name": "Perfetti Van Melle",
-      "sector": "FMCG & Beauty"
+      "sector": "FMCG & Beauty",
+      "logo": "/assets/clients/perfetti-van-melle.png"
     },
     {
       "name": "Expo 2020 Dubai",

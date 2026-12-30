@@ -1,0 +1,395 @@
+{
+  "hero": {
+    "label": "( وكالة إعلام متكاملة · دبي )",
+    "headlineLines": [
+      "حيث يلتقي الفن",
+      "بالخوارزمية"
+    ],
+    "lead": "خبرة إعلامية عالمية | تميّز إبداعي | مدفوعون بالتقنية | تنفيذ راقٍ",
+    "secondaryCta": {
+      "label": "شاهد أعمالنا",
+      "href": "/ar/case-studies"
+    }
+  },
+  "network": {
+    "label": "( الشبكة )",
+    "heading": "كل سوق.\nشبكة واحدة.",
+    "body": "منظومة واحدة تخطّط وتشتري وتبني وتقيس عبر القارات، لتصل قصة علامتك التجارية بالاتساق نفسه إلى كل سوق تدخله.",
+    "stats": [
+      {
+        "value": 1500,
+        "suffix": "+",
+        "label": "حملة"
+      },
+      {
+        "value": 37,
+        "suffix": "",
+        "label": "دولة"
+      },
+      {
+        "value": 71,
+        "suffix": "",
+        "label": "مدينة"
+      }
+    ]
+  },
+  "disciplines": {
+    "label": "( 01 · ما نقوم به )",
+    "heading": "ثلاث قوى.\nمنظومة واحدة.",
+    "body": "ليست ثلاثة أقسام، بل ممارسة واحدة مترابطة. تمتد الاستراتيجية عبر الإعلام إلى الشارع وإلى المسرح، ثم تعود إلى البيانات.",
+    "rows": [
+      {
+        "num": "01",
+        "title": "المنتجات الإعلامية",
+        "blurb": "محركات أداء عبر كل شاشة متصلة، تُخطَّط وتُشترى وتُحسَّن وفق النتائج؛ لا الانطباعات.",
+        "subs": [
+          "التسويق بالأداء",
+          "منصات DSP",
+          "يوتيوب السياقي",
+          "إعلام التجزئة",
+          "التلفزيون المتصل"
+        ],
+        "video": "/assets/reel/media-products-v4.mp4",
+        "poster": "/assets/reel/media-products-v4.jpg"
+      },
+      {
+        "num": "02",
+        "title": "الإعلان الخارجي والرقمي",
+        "blurb": "شوارع المنطقة وشاشاتها وآفاقها، من الاستحواذ على المطارات إلى الإعلان الخارجي الرقمي البرمجي، مقاساً بالحركة الفعلية.",
+        "subs": [
+          "التخطيط الإعلامي",
+          "الإعلان الخارجي",
+          "الإعلان الخارجي الرقمي",
+          "القياس"
+        ],
+        "video": "/assets/reel/ooh-dooh-v3.mp4",
+        "poster": "/assets/reel/ooh-dooh-v3.jpg"
+      },
+      {
+        "num": "03",
+        "title": "تفعيل العلامات التجارية",
+        "blurb": "تجارب لا تُتذكَّر فحسب، بل يعود إليها الناس، من الفكرة إلى التصنيع والتشغيل بفرق إنتاجنا الخاصة.",
+        "subs": [
+          "الفعاليات",
+          "التسويق التجريبي",
+          "إطلاق المنتجات",
+          "تفاعل المستهلكين"
+        ],
+        "video": "/assets/reel/activations-v2.mp4",
+        "poster": "/assets/reel/activations-v2.jpg"
+      }
+    ]
+  },
+  "system": {
+    "label": "( 02 · كيف نعمل )",
+    "heading": "منظومة واحدة مترابطة.",
+    "body": "لا تسليم بين الأقسام. مسار واحد يقود عميلك من أول نظرة حتى الشراء، تخطيطاً وتنفيذاً وقياساً كوحدة واحدة.",
+    "stages": [
+      {
+        "name": "الاكتشاف",
+        "body": "ذكاء الجمهور ورسم خرائط الأسواق والتموضع التنافسي. مليار نقطة بيانات تحدد أين تظهر علامتك، قبل إنفاق دولار واحد.",
+        "meta": "الذكاء · التخطيط · التموضع"
+      },
+      {
+        "name": "التفاعل",
+        "body": "الإبداع والإعلام في تناغم تام عبر التلفزيون المتصل والمنصات الاجتماعية والإعلان الخارجي والتجارب الحية. كل شاشة تروي القصة نفسها، مضبوطة على لحظتها.",
+        "meta": "الإبداع · الإعلام · التجربة",
+        "frames": [
+          "/assets/case-studies/al-hilal-ahlan-onboarding.jpg",
+          "/assets/reel/tumi-xl.jpg",
+          "/assets/case-studies/binance-gcc-installs.jpg",
+          "/assets/reel/kia-xl.jpg",
+          "/assets/reel/ooh-dooh-v3.jpg",
+          "/assets/case-studies/careem-ride-hailing.jpg",
+          "/assets/reel/icc-hd.jpg",
+          "/assets/reel/fiveguys-xl.jpg"
+        ]
+      },
+      {
+        "name": "التحويل",
+        "body": "إعلام الأداء وإعادة الاستهداف والتحسين اللحظي تحوّل الجمهور إلى عملاء. قياس وتقارير وتطوير، كل أسبوع.",
+        "meta": "الأداء · القياس · النمو",
+        "counters": [
+          {
+            "value": 250,
+            "suffix": "K+",
+            "label": "تحميل في حملة واحدة"
+          },
+          {
+            "value": 15,
+            "suffix": "K+",
+            "label": "حساب مفتوح في أسبوع"
+          },
+          {
+            "value": 440,
+            "suffix": "",
+            "label": "عميل محتمل في إطلاق واحد"
+          }
+        ]
+      }
+    ]
+  },
+  "work": {
+    "label": "( 03 · أعمال مختارة )",
+    "heading": "أعمال أحدثت أثراً.",
+    "countLabel": "دراسة حالة",
+    "items": [
+      {
+        "slug": "tumi-alpha-bravo",
+        "client": "TUMI",
+        "title": "إطلاق واحد. كل شاشة.",
+        "kpi": "التشكيلة كاملة",
+        "kpiLabel": "فيلم سينمائي ← تجزئة ← إعلان رقمي ← منصات اجتماعية",
+        "description": "فيلم بطولي سينمائي لتشكيلة Alpha Bravo، امتد إلى مسرح التجزئة والإعلان الخارجي والمقاطع الاجتماعية عبر الخليج.",
+        "size": "full",
+        "media": {
+          "video": "/assets/reel/tumi-xl.mp4",
+          "poster": "/assets/reel/tumi-xl.jpg"
+        },
+        "tags": [
+          "إطلاق",
+          "فيلم",
+          "تجزئة",
+          "إعلان رقمي"
+        ],
+        "logo": "/assets/work-logos/tumi.png"
+      },
+      {
+        "slug": "adnoc",
+        "client": "ADNOC",
+        "title": "مسرح وطني، مُشيَّد على نطاق واسع.",
+        "kpi": "مباشر",
+        "kpiLabel": "إنتاج فعاليات ضخمة",
+        "description": "تصميم البيئات والتصنيع وتقديم العروض لأحد أكثر المسارح المؤسسية تطلباً في المنطقة، هندسةً وبناءً وتشغيلاً مباشراً على مستوى وطني.",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/adnoc-xl.mp4",
+          "poster": "/assets/reel/adnoc-xl.jpg"
+        },
+        "tags": [
+          "فعاليات",
+          "إنتاج",
+          "طاقة"
+        ],
+        "logo": "/assets/work-logos/adnoc.png"
+      },
+      {
+        "slug": "bose",
+        "client": "Bose",
+        "title": "الصوت، على المسرح.",
+        "kpi": "فيلم",
+        "kpiLabel": "فيلم أداء · النسخة الرئيسية",
+        "description": "فيلم أداء لـ Bose، تسع لقطات من النسخة الرئيسية أُعيد مونتاجها في تسلسل واحد يجعل الصوت مادةً تُلمس.",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/bose-xl.mp4",
+          "poster": "/assets/reel/bose-xl.jpg"
+        },
+        "tags": [
+          "فيلم",
+          "محتوى"
+        ],
+        "logo": "/assets/work-logos/bose.png"
+      },
+      {
+        "slug": "dubai-harbour-christmas",
+        "client": "Dubai Harbour",
+        "title": "مرفأ يتوهّج للموسم.",
+        "kpi": "موسمي",
+        "kpiLabel": "تحويل وجهة احتفالية متكاملة",
+        "description": "كريسماس دبي هاربر، بناء وجهة موسمية متكاملة: ديكور ومسارح وبرامج حية حوّلت الواجهة البحرية إلى معلم المدينة الاحتفالي.",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/christmas-xl.mp4",
+          "poster": "/assets/reel/christmas-xl.jpg"
+        },
+        "tags": [
+          "تجريبي",
+          "فعاليات",
+          "وجهات"
+        ]
+      },
+      {
+        "slug": "mastercard",
+        "client": "Mastercard",
+        "title": "فيلم علامة على إيقاع الموسيقى.",
+        "kpi": "فيلم",
+        "kpiLabel": "فيلم تفعيل العلامة",
+        "description": "فيلم تفعيل لعلامة Mastercard، لحظات الحملة الرئيسية في لقطة واحدة متصلة، مضبوطة على الإيقاع.",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/mastercard-xl.mp4",
+          "poster": "/assets/reel/mastercard-xl.jpg"
+        },
+        "tags": [
+          "فيلم",
+          "تفعيل"
+        ],
+        "logo": "/assets/work-logos/mastercard.png"
+      },
+      {
+        "slug": "dubai-fdi",
+        "client": "Dubai FDI",
+        "title": "نقدّم دبي للعالم.",
+        "kpi": "ترويجي",
+        "kpiLabel": "فيلم ترويج استثماري",
+        "description": "فيلم ترويجي لمكتب دبي للاستثمار الأجنبي، قصة المدينة الاستثمارية بإيقاع سريع لجمهور عالمي.",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/fdi-xl.mp4",
+          "poster": "/assets/reel/fdi-xl.jpg"
+        },
+        "tags": [
+          "فيلم",
+          "حكومي"
+        ]
+      },
+      {
+        "slug": "five-guys-dxb",
+        "client": "Five Guys",
+        "title": "استحواذ على مطار، بإتقان.",
+        "kpi": "DXB",
+        "kpiLabel": "استحواذ إطلاق في المطار",
+        "description": "استحواذ مصغّر على مطار دبي الدولي لإطلاق Five Guys، مواضع عالية المكوث في أكثر بوابات المنطقة ازدحاماً.",
+        "size": "third",
+        "media": {
+          "video": "/assets/reel/fiveguys-xl.mp4",
+          "poster": "/assets/reel/fiveguys-xl.jpg"
+        },
+        "tags": [
+          "إعلان رقمي",
+          "إطلاق"
+        ],
+        "logo": "/assets/work-logos/five-guys.png"
+      },
+      {
+        "slug": "talabat-motb",
+        "client": "Talabat",
+        "title": "منصة اصطف الناس لأجلها.",
+        "kpi": "MOTB",
+        "kpiLabel": "فكرة وتصميم وبناء",
+        "description": "فكرة المنصة وتطوير تصميمها لطلبات في مول الإمارات، مسرح تجزئة صُمم للتفاعل.",
+        "size": "third",
+        "media": {
+          "video": "/assets/reel/talabat-xl.mp4",
+          "poster": "/assets/reel/talabat-xl.jpg"
+        },
+        "tags": [
+          "تجريبي",
+          "تجزئة"
+        ],
+        "logo": "/assets/work-logos/talabat.png"
+      },
+      {
+        "slug": "al-hilal-ahlan",
+        "client": "Al Hilal Bank",
+        "title": "خدمات مصرفية إسلامية، تُفتح في دقائق.",
+        "kpi": "250K+",
+        "kpiLabel": "تحميل · 15 ألف حساب في أسبوع",
+        "description": "أول تطبيق من نوعه في الصيرفة الإسلامية، بدفعٍ من مواضع دقيقة داخل الخلاصات وبرمجية تجاوزت كل الأهداف المحجوزة.",
+        "size": "half",
+        "media": {
+          "poster": "/assets/features/al-hilal-zawya.jpg"
+        },
+        "tags": [
+          "أداء",
+          "برمجي",
+          "مصارف"
+        ],
+        "logo": "/assets/work-logos/al-hilal.png"
+      },
+      {
+        "slug": "g20-summit",
+        "client": "G-20 Summit",
+        "title": "العالم يشاهد. ونحن بنينا المكان.",
+        "kpi": "منصة عالمية",
+        "kpiLabel": "بيئات وإنتاج إعلامي",
+        "description": "تصميم البيئات والتصنيع والأفلام لواحدة من أرفع المنصات الدبلوماسية، بتسليم مثالي وفي الموعد، في نيودلهي وغوا.",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/g20-xl.mp4",
+          "poster": "/assets/reel/g20-xl.jpg"
+        },
+        "tags": [
+          "فعاليات",
+          "إنتاج",
+          "حكومي"
+        ]
+      },
+      {
+        "slug": "icc-kris-fade",
+        "client": "Amazon",
+        "title": "أعلى لحظات الجماهير في الكريكيت.",
+        "kpi": "1.25M",
+        "kpiLabel": "مقدّم بمليون متابع · استحواذ على البطولة",
+        "description": "تفعيل بطولة لصالح Amazon مع كريس فيد: محتوى وتغطية مباشرة وتجربة جماهير لواحدة من أكبر اللحظات الرياضية في المنطقة.",
+        "size": "third",
+        "media": {
+          "video": "/assets/reel/icc-xl.mp4",
+          "poster": "/assets/reel/icc-xl.jpg"
+        },
+        "tags": [
+          "فعاليات",
+          "مؤثرون",
+          "محتوى"
+        ],
+        "logo": "/assets/clients/amazon.png"
+      }
+    ]
+  },
+  "global": {
+    "label": "( 04 · الحضور العالمي )",
+    "heading": "‏1500+ حملة. 37 دولة. 71 مدينة.",
+    "body": "خطّط مرة واحدة، وانطلق في كل مكان. فريق واحد بعلاقات مباشرة مع الناشرين وشركاء على الأرض في الشرق الأوسط وآسيا والمحيط الهادئ وأوروبا وأفريقيا والأمريكيتين، لتصل العلامة التي نخطط لها في دبي إلى كل سوق بالحرفية نفسها والقصة نفسها والمعيار نفسه.",
+    "stats": [
+      {
+        "value": 1500,
+        "suffix": "+",
+        "label": "حملة منفَّذة"
+      },
+      {
+        "value": 37,
+        "suffix": "",
+        "label": "دولة"
+      },
+      {
+        "value": 71,
+        "suffix": "",
+        "label": "مدينة"
+      }
+    ]
+  },
+  "roster": {
+    "label": "( 05 · قائمة العملاء )",
+    "heading": "أكثر من 45 علامة.\nشبكة واحدة.",
+    "body": "المصارف، الأصول الرقمية، الاتصالات، السيارات، التجزئة، السلع الاستهلاكية، التقنية، الجهات الحكومية. اختر فئة لعرض العلامات."
+  },
+  "voices": {
+    "label": "( 06 · آراء عملائنا )",
+    "quote": "لا يكتفي 5th Element بفهم المنطقة، بل يفهمون كيف تنمو العلامات التجارية فيها. هذا النهج المتكامل هو ما يحتاجه السوق تماماً.",
+    "author": "مدير علامة تجارية أول",
+    "role": "السلع الاستهلاكية · الإمارات",
+    "certsLabel": "معتمدون وموثَّقون من",
+    "certs": [
+      "Google",
+      "Meta",
+      "TikTok",
+      "Snapchat",
+      "Amazon",
+      "Nielsen",
+      "Neurons"
+    ]
+  },
+  "action": {
+    "label": "( 07 · ابدأ )",
+    "headingLines": [
+      "لنحرّك",
+      "كل شيء"
+    ],
+    "body": "مقرّنا مدينة دبي للإعلام، ونعمل في 37 دولة. أخبرنا بما تُطلقه وأين، ونأتيك بالشبكة كاملة.",
+    "primaryCta": {
+      "label": "ابدأ مشروعك",
+      "href": "mailto:Enquiry@5thelementmea.com"
+    }
+  }
+}

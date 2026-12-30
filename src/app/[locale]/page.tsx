@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Noto_Sans_Arabic } from "next/font/google";
@@ -17,9 +16,9 @@ import { GlobalPresence } from "@/components/sections/GlobalPresence";
 import { NetworkStats } from "@/components/sections/NetworkStats";
 import { Roster } from "@/components/sections/Roster";
 import { Voices } from "@/components/sections/Voices";
-import { Work } from "@/components/sections/Work";
 import { Reveal } from "@/components/motion/Reveal";
 import {
+  getCaseStudiesFor,
   getClients,
   getMarkets,
   getHomepage,
@@ -28,21 +27,27 @@ import {
   getLocaleCodes,
   getNavigation,
   getSite,
+  hasLocalHomepage,
 } from "@/lib/content";
-import { localeOptions } from "@/lib/locales";
+import { localeOptions, localizedNavigation } from "@/lib/locales";
 import { SITE_URL } from "@/lib/seo";
 
 /**
  * International landing pages (/ar, /zh, /ru, /es).
  *
- * Chinese is the priority market: /zh carries the FULL homepage structure —
- * every act of the English page, natively written (homepage.zh.json), plus a
- * dedicated contact section with WeChat. The other locales use the compact
- * template below. Arabic renders RTL.
+ * Every locale with a fully translated homepage (homepage.<code>.json — zh,
+ * ar, es today) is an EXACT structural replica of the English page: the same
+ * acts, animations, media and interactions, natively written. zh adds a
+ * WeChat contact card; ar renders RTL. Locales without a full translation
+ * (ru) keep the compact template below.
  */
 
 // Script-specific faces, loaded only on the pages that need them.
-const arabic = Noto_Sans_Arabic({ subsets: ["arabic"], display: "swap" });
+const arabic = Noto_Sans_Arabic({
+  subsets: ["arabic"],
+  display: "swap",
+  variable: "--font-arabic",
+});
 
 /**
  * Chinese uses the platform's own CJK face (.font-cjk in globals.css) rather
@@ -98,26 +103,30 @@ export default async function LocalePage(props: {
   const clients = getClients();
   const markets = getMarkets();
 
+  // font-ar lets globals.css route .display/.label headings to the Arabic
+  // face too — Archivo has no Arabic glyphs and would fall back at random
   const scriptFont =
-    locale === "ar" ? arabic.className : locale === "zh" ? "font-cjk" : "";
+    locale === "ar"
+      ? `${arabic.variable} font-ar`
+      : locale === "zh"
+        ? "font-cjk"
+        : "";
 
-  // localise the header labels for this audience, keeping the same anchors
-  const localizedNav = l.nav
-    ? {
-        ...navigation,
-        header: {
-          links: navigation.header.links.map((link, i) => ({
-            ...link,
-            label: l.nav?.[i] ?? link.label,
-          })),
-        },
-      }
-    : navigation;
+  // localise the header/footer labels and hrefs for this audience: section
+  // anchors stay same-page (this IS the locale's homepage), but absolute
+  // paths like /case-studies get the locale prefix so switching language
+  // never drops the visitor back into the English site
+  const localizedNav = localizedNavigation(navigation, {
+    locale,
+    navLabels: l.nav,
+    onHomePage: true,
+  });
 
   /* ── the WeChat contact card, shared by both templates ── */
   const contactSection = (
     <section
       id="contact"
+      data-review-section="Contact"
       className="relative scroll-mt-24 overflow-hidden bg-navy px-5 py-16 text-white md:px-12 md:py-28"
     >
       <div className="mx-auto grid w-full max-w-[1600px] gap-12 md:grid-cols-[1fr_1fr] md:items-center">
@@ -161,41 +170,22 @@ export default async function LocalePage(props: {
           </dl>
         </Reveal>
 
-        {locale === "zh" ? (
-          <Reveal delay={0.12} className="justify-self-center">
-            <div className="rounded-2xl bg-white p-6 text-center shadow-[0_20px_60px_rgba(8,19,39,0.35)]">
-              <Image
-                src="/assets/contact/wechat-qr.png"
-                alt="微信二维码"
-                width={260}
-                height={260}
-                className="mx-auto h-auto w-[220px]"
-              />
-              <p className="label mt-4 text-mute">
-                {l.wechatCard?.scan ?? l.sections.contact.wechatLabel}
-              </p>
-              <p className="mt-1.5 font-sans text-[13.5px] text-ink/75">
-                {l.wechatCard?.idLabel ?? l.sections.contact.wechatLabel} ·{" "}
-                {site.contact.wechatId}
-              </p>
-            </div>
-          </Reveal>
-        ) : (
-          <Reveal delay={0.12}>
-            <div className="relative overflow-hidden rounded-2xl bg-[radial-gradient(circle_at_50%_40%,#0a1c38_0%,#03070f_78%)] p-2">
-              <Globe
-                cities={markets.cities}
-                className="mx-auto aspect-square w-full max-w-[440px]"
-              />
-            </div>
-          </Reveal>
-        )}
+        {/* the same Globe visual on every locale — exact structural parity
+            with English; WeChat stays available as a contact line above */}
+        <Reveal delay={0.12}>
+          <div className="relative overflow-hidden rounded-2xl bg-[radial-gradient(circle_at_50%_40%,#0a1c38_0%,#03070f_78%)] p-2">
+            <Globe
+              cities={markets.cities}
+              className="mx-auto aspect-square w-full max-w-[440px]"
+            />
+          </div>
+        </Reveal>
       </div>
     </section>
   );
 
-  /* ── ZH: the full homepage, natively localized ─────────────────────── */
-  if (locale === "zh") {
+  /* ── full homepage, natively localized (zh, ar, es) ────────────────── */
+  if (hasLocalHomepage(locale)) {
     const localRegions = markets.regions.map((r) => ({
       ...r,
       label: l.regions?.[r.id] ?? r.label,
@@ -219,7 +209,6 @@ export default async function LocalePage(props: {
             <NetworkStats network={home.network} />
             <Disciplines disciplines={home.disciplines} />
             <ConnectedSystem system={home.system} />
-            <Work work={home.work} />
             <GlobalPresence
               global={home.global}
               cities={markets.cities}
@@ -229,10 +218,11 @@ export default async function LocalePage(props: {
             <Roster roster={home.roster} clients={clients} allLabel={l.rosterAll} />
             <Voices voices={home.voices} />
             <Action action={home.action} site={site} />
-            {contactSection}
           </div>
         </main>
-        <Footer site={site} navigation={navigation} />
+        {/* exact EN parity: no extra Contact act — the footer owns #contact,
+            the same as the English homepage */}
+        <Footer site={site} navigation={localizedNav} anchorId="contact" />
       </div>
     );
   }
@@ -265,7 +255,7 @@ export default async function LocalePage(props: {
         <BrandCarousel clients={clients} label={clients.label} />
 
         {/* intro + proof */}
-        <section className="bg-paper px-5 py-16 md:px-12 md:py-24">
+        <section data-review-section="Intro & Proof" className="bg-paper px-5 py-16 md:px-12 md:py-24">
           <div className="mx-auto w-full max-w-[1600px]">
             <Reveal>
               <p className="max-w-3xl text-[16px] leading-[1.9] text-mute md:text-[18px]">
@@ -286,7 +276,7 @@ export default async function LocalePage(props: {
         </section>
 
         {/* why us */}
-        <section className="bg-paper px-5 pb-16 md:px-12 md:pb-24">
+        <section data-review-section="Why Us" className="bg-paper px-5 pb-16 md:px-12 md:pb-24">
           <div className="mx-auto w-full max-w-[1600px]">
             <Reveal>
               <h2 className="display text-[clamp(1.8rem,4.4vw,3.4rem)] text-ink">
@@ -309,46 +299,45 @@ export default async function LocalePage(props: {
           </div>
         </section>
 
-        {/* work */}
-        <section className="bg-paper px-5 pb-16 md:px-12 md:pb-24">
+        {/* case-studies preview — the portfolio now lives at /case-studies */}
+        <section data-review-section="Work Preview" className="bg-paper px-5 pb-16 md:px-12 md:pb-24">
           <div className="mx-auto w-full max-w-[1600px]">
             <Reveal>
+              {/* the locale's own "Case Studies" nav label heads the preview */}
               <h2 className="display text-[clamp(1.8rem,4.4vw,3.4rem)] text-ink">
-                {en.work.heading}
+                {l.nav?.[2] ?? en.work.heading}
               </h2>
             </Reveal>
             <div className="mt-10 grid gap-6 md:grid-cols-3">
-              {en.work.items.slice(0, 3).map((w, i) => (
-                <Reveal key={w.slug} delay={i * 0.1}>
-                  <Link
-                    href={`/work/${w.slug}`}
-                    data-cursor="label"
-                    data-cursor-label="CASE →"
-                    className="group block"
-                  >
-                    <div className="relative aspect-video overflow-hidden rounded-sm bg-navy">
-                      {w.media.video ? (
+              {getCaseStudiesFor(locale)
+                .items.filter(
+                  (c) => c.category === "brand-activations" && c.media.video,
+                )
+                .slice(0, 3)
+                .map((c, i) => (
+                  <Reveal key={c.slug} delay={i * 0.1}>
+                    <Link
+                      href={`/${locale}/case-studies`}
+                      data-cursor={c.logo ? "grow" : "label"}
+                      data-cursor-label={c.logo ? undefined : "CASE →"}
+                      data-cursor-logo={c.logo}
+                      className="group block"
+                    >
+                      <div className="relative aspect-video overflow-hidden rounded-sm bg-navy">
                         <CampaignVideo
-                          src={w.media.video}
-                          poster={w.media.poster}
-                          label={`${w.client}, ${w.title}`}
+                          src={c.media.video as string}
+                          poster={c.media.poster}
+                          label={`${c.client}, ${c.title}`}
                           className="transition-transform duration-700 group-hover:scale-105"
                         />
-                      ) : (
-                        <Image
-                          src={w.media.poster}
-                          alt={w.client}
-                          fill
-                          sizes="(min-width:768px) 33vw, 100vw"
-                          className="object-cover object-top"
-                        />
-                      )}
-                    </div>
-                    <p className="label mt-4 text-mute">( {w.client} )</p>
-                    <p className="display mt-1.5 text-[15px] text-ink">{w.kpi}</p>
-                  </Link>
-                </Reveal>
-              ))}
+                      </div>
+                      <p className="label mt-4 text-mute">( {c.client} )</p>
+                      <p className="display mt-1.5 text-[15px] text-ink">
+                        {c.results?.[0]?.value ?? c.objective ?? c.title}
+                      </p>
+                    </Link>
+                  </Reveal>
+                ))}
             </div>
           </div>
         </section>

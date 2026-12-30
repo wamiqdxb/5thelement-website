@@ -42,3 +42,9 @@ next-env.d.ts
 
 # raw extracted deck media (large, not served)
 assets-src/
+
+# review portal data — comments + uploaded screenshots (runtime state, not source)
+/data/review/
+
+# enquiries from the assistant: personal data, never commit
+/data/leads/

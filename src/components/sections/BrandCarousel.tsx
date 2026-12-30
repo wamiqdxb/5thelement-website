@@ -29,20 +29,26 @@ export function BrandCarousel({
   const cell = (c: Clients["items"][number], key: string) => (
     <div
       key={key}
-      className="mx-3 h-[58px] w-[132px] shrink-0 overflow-hidden rounded-sm opacity-95 saturate-[1.08] transition-all duration-500 hover:opacity-100 hover:saturate-125 md:h-[70px] md:w-[160px]"
+      className="mx-3 flex h-[58px] w-[132px] shrink-0 items-center justify-center overflow-hidden rounded-sm px-2 py-1.5 opacity-95 saturate-[1.08] transition-all duration-500 hover:opacity-100 hover:saturate-125 md:h-[70px] md:w-[160px]"
     >
+      {/* object-contain: the marks are official transparent artwork in many
+          aspect ratios now, not pre-cropped deck tiles — never crop a logo */}
       <Image
         src={c.logo as string}
         alt={`${c.name} logo`}
         width={229}
         height={101}
-        className="h-full w-full object-cover"
+        className="h-full w-full object-contain"
       />
     </div>
   );
 
   const row = (items: typeof marks, seconds: number, reverse = false) => (
-    <div className="overflow-hidden">
+    // dir="ltr": the translateX keyframes assume left-to-right flow — under
+    // an RTL page the flex row would lay out from the right and the strip's
+    // start would sit clipped off-canvas. A logo marquee has no reading
+    // direction, so it runs LTR on every locale.
+    <div dir="ltr" className="overflow-hidden">
       <div
         className="marquee-track"
         style={{
@@ -63,6 +69,7 @@ export function BrandCarousel({
   return (
     <section
       aria-label={label}
+      data-review-section="Client Carousel"
       className="relative border-y border-line bg-paper py-7 md:py-9"
     >
       <p className="label mb-5 px-5 text-mute md:px-12">{label}</p>

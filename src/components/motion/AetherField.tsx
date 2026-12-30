@@ -15,10 +15,14 @@ import { useEffect, useRef } from "react";
  * Custom Canvas 2D, additive blending, no library.
  *
  * Phases
- *   1 ARRIVAL   0 → 2.2s on load   particles assemble the mark; image crossfades out
- *   2 EXPANSION scroll 0 → 60%     the field flies out and becomes the globe
- *   3 DAWN      scroll 60 → 100%   navy lifts to white, finishing exactly at the
- *                                  section edge so the next act begins seamlessly
+ *   1 ARRIVAL    0 → 1.6s on load   fragments sweep in and assemble the mark
+ *   2 RESOLVE  1.6 → 2.8s on load   fragments crossfade into the real HD PNG;
+ *                                   the fragment field dims to near-invisible
+ *                                   underneath it — "fragments → HD logo"
+ *   3 EXPANSION  scroll 0 → 60%     the HD logo fades back to fragments as the
+ *                                   field flies out and becomes the globe
+ *   4 DAWN       scroll 60 → 100%   navy lifts to white, finishing exactly at
+ *                                   the section edge so the next act is seamless
  */
 
 const NAVY = [8, 19, 39];
@@ -47,9 +51,13 @@ type P = {
   cr: number;
   cg: number;
   cb: number;
-  // its place on the sphere
-  lat: number;
+  // the same colour as a prebuilt style string — the opening phase draws
+  // with this + globalAlpha, so the hot loop allocates NOTHING per frame
+  col: string;
+  // its place on the sphere (trig precomputed once; lat never changes)
   lon: number;
+  cosLat: number;
+  sinLat: number;
   size: number;
   seed: number;
   node: boolean;
@@ -108,7 +116,9 @@ export function AetherField({ className = "" }: { className?: string }) {
 
     logo.onload = () => {
       // read the mark's pixels EXACTLY as authored — the field inherits the
-      // brand gradients untouched, no saturation or brightness processing
+      // brand gradients untouched, no saturation or brightness processing.
+      // 130 samples keeps the chunky, high-intensity pixel character the
+      // client signed off on — finer grids dilute the look.
       const SW = 130;
       const SH = Math.round((logo.height / logo.width) * SW);
       const off = document.createElement("canvas");
@@ -140,6 +150,7 @@ export function AetherField({ className = "" }: { className?: string }) {
       for (let i = 0; i < COUNT; i++) {
         const s = solid[(Math.random() * solid.length) | 0];
         const yy = 1 - (i / (COUNT - 1)) * 2;
+        const lat = Math.asin(yy);
         // scatter origin: a wide ring so particles sweep IN to form the mark
         const ang = Math.random() * Math.PI * 2;
         const rad = 0.7 + Math.random() * 0.7;
@@ -151,8 +162,10 @@ export function AetherField({ className = "" }: { className?: string }) {
           cr: s.r,
           cg: s.g,
           cb: s.b,
-          lat: Math.asin(yy),
+          col: `rgb(${s.r},${s.g},${s.b})`,
           lon: golden * i,
+          cosLat: Math.cos(lat),
+          sinLat: Math.sin(lat),
           size: 0.6 + Math.random() * 1.5,
           seed: Math.random() * Math.PI * 2,
           node: i % Math.floor(COUNT / (mobile ? 40 : 90)) === 0,
@@ -236,19 +249,41 @@ export function AetherField({ className = "" }: { className?: string }) {
       const logoH = logoHMax * (1 - 0.22 * expand) * (0.7 + 0.3 * arrival);
       const logoW = logoH * (logo.width / logo.height);
 
+      // ── density normalisation ────────────────────────────────────────
+      // The particles draw with additive blending, so when a short viewport
+      // shrinks the mark, the same pixels stack in a smaller area and the
+      // summed light blows out to WHITE. Scale per-pixel alpha with the
+      // mark's area (and size with its height) so the brand colours stay
+      // saturated at every window size.
+      const densK = logoH / 250;
+      const alphaK = Math.max(0.3, Math.min(1, densK * densK));
+      const radK = Math.max(0.75, Math.min(1, densK));
+
       // ── the globe it becomes: bigger, and it stays big ───────────────
       const sphereR = base * (0.2 + 0.28 * expand);
       const rot = t * 0.045;
 
-      // particles assemble the mark, then fly out into the orbit
-      const flight = smooth(clamp01((expand - 0.05) / 0.7));
-      // the mark crystallises as the particles finish converging and STAYS
-      // crisp at rest — the smooth asset is the resting state. Only scroll
-      // dissolves it back into the particle field.
-      const imgAlpha = assemble * clamp01(1 - expand * 2.2);
+      // Fragments sweep in and assemble (arrival/assemble above), then
+      // crossfade into the real HD asset — slow, continuous, no hard cut —
+      // and hold there at rest. Scroll reverses the crossfade (fragments
+      // reappear) before flying out to become the globe.
+      const imgIn = reduced ? 1 : smooth(clamp01((t - 1.6) / 1.2));
+      const flight = smooth(clamp01((expand - 0.06) / 0.7));
+      const imgAlpha = imgIn * (1 - flight);
+      // the pixel mark burns bright and chunky while it holds its shape,
+      // easing back to normal weight as the fragments leave for orbit —
+      // and receding as the crisp HD logo takes over, so no pixelation
+      // lingers under it
+      const holdPulse = (1 - flight) * (1 - dawn) * (1 - imgAlpha);
 
       ctx.save();
-      ctx.globalCompositeOperation = dawn > 0.55 ? "source-over" : "lighter";
+      // SOLID pixels while the mark holds its shape — overlapping squares of
+      // the same colour stay that colour, so the pixel logo matches the real
+      // logo's colours EXACTLY (additive light was summing overlaps to
+      // white). The additive glow returns only once the fragments disperse
+      // toward orbit, where they are sparse enough to read as energy.
+      ctx.globalCompositeOperation =
+        dawn > 0.55 ? "source-over" : flight > 0.3 ? "lighter" : "source-over";
 
       // hoist constants out of the hot loop
       const dawnFlat = 1 - dawn * 0.42;
@@ -278,15 +313,13 @@ export function AetherField({ className = "" }: { className?: string }) {
         const ax = startX + (mx - startX) * assemble;
         const ay = startY + (my - startY) * assemble;
 
-        // where it sits on the globe
+        // where it sits on the globe (lat trig precomputed at creation)
         const lon = p.lon + rot;
-        const cosLat = Math.cos(p.lat);
-        const z3 = cosLat * Math.sin(lon);
+        const z3 = p.cosLat * Math.sin(lon);
         if (flight > 0.7 && z3 < -0.35) continue;
-        const x3 = cosLat * Math.cos(lon);
-        const y3 = Math.sin(p.lat);
+        const x3 = p.cosLat * Math.cos(lon);
         const gx = cx + x3 * sphereR;
-        const gy = cy - y3 * sphereR;
+        const gy = cy - p.sinLat * sphereR;
 
         // gentle drift while it is still the mark, so it breathes
         const drift = (1 - flight) * 3 * Math.sin(t * 0.8 + p.seed);
@@ -301,6 +334,35 @@ export function AetherField({ className = "" }: { className?: string }) {
           const dy = py - mouse.y;
           const d2 = dx * dx + dy * dy;
           if (d2 < 26000) boost = (1 - d2 / 26000) * 0.9;
+        }
+
+        // At rest the pixels are near-opaque, unmixed logo colour (exact
+        // match); in flight they hand over to the additive-glow alpha, with
+        // the density correction that keeps sparse overlaps from clipping.
+        const aK = alphaK + (1 - alphaK) * flight;
+        const rK = radK + (1 - radK) * flight;
+        const flyA =
+          (0.24 + depth * 0.7) * born * dawnFlat * (0.6 + boost) * aK;
+        // dim to near-invisible once the HD logo has taken over — "little to
+        // no remaining pixelation" — the fragments return the moment scroll
+        // starts reversing the crossfade
+        const a =
+          born * 0.95 * (1 - flight) * (1 - imgAlpha * 0.94) + flyA * flight;
+        const rad =
+          (p.size * (0.55 + depth * 0.95) + boost * 1.8) *
+          dawnRad *
+          (1 + holdPulse * 0.22) *
+          rK;
+        const d = rad * 2;
+
+        if (flightMix < 0.004 && dawnMix < 0.004) {
+          // arrival + pixel-hold: colour is the particle's own, unmixed.
+          // Cached style string + globalAlpha = ZERO allocations per frame,
+          // which is what keeps the opening free of GC hitches.
+          ctx.globalAlpha = a > 1 ? 1 : a;
+          ctx.fillStyle = p.col;
+          ctx.fillRect(px - rad, py - rad, d, d);
+          continue;
         }
 
         // orbit target colour (scalars, no array)
@@ -328,15 +390,11 @@ export function AetherField({ className = "" }: { className?: string }) {
         cg += (BLUE[1] - cg) * dawnMix;
         cb += (BLUE[2] - cb) * dawnMix;
 
-        // while the crisp mark is showing, the particles recede to a faint
-        // shimmer — they return as the mark dissolves on scroll
-        const a =
-          (0.24 + depth * 0.7) * born * dawnFlat * (0.6 + boost) * (1 - imgAlpha * 0.82);
+        ctx.globalAlpha = 1;
         ctx.fillStyle = `rgba(${cr | 0},${cg | 0},${cb | 0},${a})`;
-        const rad = (p.size * (0.55 + depth * 0.95) + boost * 1.8) * dawnRad;
-        const d = rad * 2;
         ctx.fillRect(px - rad, py - rad, d, d);
       }
+      ctx.globalAlpha = 1;
 
       // orbit rings — appear as the field opens, persist through the dawn
       if (expand > 0.06) {
@@ -363,12 +421,12 @@ export function AetherField({ className = "" }: { className?: string }) {
           const a2 = nodes[(i * 7 + 3) % nodes.length];
           const l1 = a1.lon + rot;
           const l2 = a2.lon + rot;
-          if (Math.cos(a1.lat) * Math.sin(l1) < 0) continue;
-          if (Math.cos(a2.lat) * Math.sin(l2) < 0) continue;
-          const x1 = cx + Math.cos(a1.lat) * Math.cos(l1) * sphereR;
-          const y1 = cy - Math.sin(a1.lat) * sphereR;
-          const x2 = cx + Math.cos(a2.lat) * Math.cos(l2) * sphereR;
-          const y2 = cy - Math.sin(a2.lat) * sphereR;
+          if (a1.cosLat * Math.sin(l1) < 0) continue;
+          if (a2.cosLat * Math.sin(l2) < 0) continue;
+          const x1 = cx + a1.cosLat * Math.cos(l1) * sphereR;
+          const y1 = cy - a1.sinLat * sphereR;
+          const x2 = cx + a2.cosLat * Math.cos(l2) * sphereR;
+          const y2 = cy - a2.sinLat * sphereR;
           const pulse = (Math.sin(t * 0.8 + i) + 1) / 2;
           const cc = mixRgb(i % 3 === 0 ? COPPER : BLUE_LIT, BLUE, dawn * 0.85);
           ctx.strokeStyle = `rgba(${cc[0] | 0},${cc[1] | 0},${cc[2] | 0},${arcA * (0.05 + pulse * 0.2)})`;
@@ -382,15 +440,24 @@ export function AetherField({ className = "" }: { className?: string }) {
       }
       ctx.restore();
 
-      // ── the mark image, crossfading against its own particles ────────
-      if (imgAlpha > 0.004) {
+      // ── soft aura, then the real HD mark crossfading over the fragments ──
+      if (holdPulse > 0.02 && arrival > 0.3) {
         ctx.save();
-        ctx.globalAlpha = imgAlpha;
+        ctx.globalAlpha = holdPulse * arrival;
         const aura = ctx.createRadialGradient(cx, cy, logoH * 0.1, cx, cy, logoH * 0.9);
         aura.addColorStop(0, "rgba(63,182,245,0.14)");
         aura.addColorStop(1, "rgba(63,182,245,0)");
         ctx.fillStyle = aura;
         ctx.fillRect(cx - logoH, cy - logoH, logoH * 2, logoH * 2);
+        ctx.restore();
+      }
+
+      // the actual uploaded asset, crystal-clear — crossfades in once the
+      // fragments finish assembling, holds at rest, and fades back to
+      // fragments the moment scroll begins (imgAlpha is 0 during flight)
+      if (imgAlpha > 0.004) {
+        ctx.save();
+        ctx.globalAlpha = imgAlpha;
         ctx.drawImage(logo, cx - logoW / 2, cy - logoH / 2, logoW, logoH);
         ctx.restore();
       }

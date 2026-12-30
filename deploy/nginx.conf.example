@@ -3,8 +3,9 @@
 # Enable: ln -s ../sites-available/5thelementmea.com ../sites-enabled/
 # SSL: certbot --nginx -d 5thelementmea.com -d www.5thelementmea.com
 
-# rate-limit the API (assistant endpoint) — 10 req/min per IP, small burst
-limit_req_zone $binary_remote_addr zone=api5e:10m rate=10r/m;
+# rate-limit the API (assistant endpoint) — 30 req/min per IP, small burst.
+# A full enquiry is about 12 messages, and offices share one address.
+limit_req_zone $binary_remote_addr zone=api5e:10m rate=30r/m;
 
 server {
     listen 80;

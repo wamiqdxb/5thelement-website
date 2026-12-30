@@ -14,6 +14,41 @@ const serverLang = () => "en";
 
 type Msg = { role: "user" | "assistant"; content: string };
 
+// The conversation lives in this tab only, so moving to a case study or
+// another language page does not lose it. Closing the tab clears it.
+const STORE = "5e-assistant";
+type Saved = { msgs: Msg[]; chips: string[]; state: unknown };
+function readSaved(): Saved | null {
+  try {
+    const s = JSON.parse(window.sessionStorage.getItem(STORE) ?? "null") as Saved | null;
+    return s && Array.isArray(s.msgs) && Array.isArray(s.chips) ? s : null;
+  } catch {
+    return null;
+  }
+}
+function writeSaved(s: Saved | null) {
+  try {
+    if (s) window.sessionStorage.setItem(STORE, JSON.stringify(s));
+    else window.sessionStorage.removeItem(STORE);
+  } catch {
+    // storage blocked: the chat still works for the current page
+  }
+}
+
+/** Turns published page paths and email addresses into links. */
+function RichText({ text, lang }: { text: string; lang: string }) {
+  const parts = text.split(/(\/(?:work\/[a-z0-9-]+|case-studies)(?![\w/-])|[\w.+-]+@[\w-]+(?:\.[\w-]+)+)/g);
+  return parts.map((p, i) => {
+    if (i % 2 === 0) return p;
+    const href = p.includes("@") ? `mailto:${p}` : p === "/case-studies" && lang !== "en" ? `/${lang}${p}` : p;
+    return (
+      <a key={i} href={href} dir="ltr" className="font-medium text-blue underline underline-offset-2 hover:text-copper-deep">
+        {p}
+      </a>
+    );
+  });
+}
+
 export type AssistantLabels = {
   button: string;
   title: string;
@@ -35,13 +70,18 @@ export type AssistantLabels = {
  */
 export function Assistant({
   labels,
+  ui,
 }: {
   labels: Record<string, AssistantLabels>;
+  ui: Record<string, Record<string, string>>;
 }) {
   const [open, setOpen] = useState(false);
   const [msgs, setMsgs] = useState<Msg[]>([]);
   const [input, setInput] = useState("");
   const [busy, setBusy] = useState(false);
+  const [chips, setChips] = useState<string[]>([]);
+  const stateRef = useRef<unknown>(undefined);
+  const turnRef = useRef(0);
   const logRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
@@ -49,7 +89,30 @@ export function Assistant({
   const detected = useSyncExternalStore(noopSubscribe, readLang, serverLang);
   const lang = labels[detected] ? detected : "en";
   const t = labels[lang];
+  const u = ui[lang] ?? ui.en;
   const dir = lang === "ar" ? "rtl" : "ltr";
+
+  const toggle = () => {
+    if (!open && msgs.length === 0) {
+      const saved = readSaved();
+      if (saved) {
+        setMsgs(saved.msgs);
+        setChips(saved.chips);
+        stateRef.current = saved.state;
+      }
+    }
+    setOpen((v) => !v);
+  };
+
+  const restart = () => {
+    turnRef.current += 1; // a reply still on its way is ignored
+    writeSaved(null);
+    setMsgs([]);
+    setChips([]);
+    setBusy(false);
+    stateRef.current = undefined;
+    inputRef.current?.focus();
+  };
 
   useEffect(() => {
     if (!open) return;
@@ -66,7 +129,7 @@ export function Assistant({
       top: logRef.current.scrollHeight,
       behavior: "smooth",
     });
-  }, [msgs, busy]);
+  }, [msgs, busy, open]);
 
   const send = async (text: string) => {
     const q = text.trim();
@@ -74,35 +137,34 @@ export function Assistant({
     const next: Msg[] = [...msgs, { role: "user", content: q }];
     setMsgs(next);
     setInput("");
+    setChips([]);
     setBusy(true);
+    const turn = ++turnRef.current;
+    const show = (content: string, nextChips: string[]) => {
+      if (turn !== turnRef.current) return;
+      const all: Msg[] = [...next, { role: "assistant", content }];
+      setMsgs(all);
+      setChips(nextChips);
+      writeSaved({ msgs: all, chips: nextChips, state: stateRef.current });
+    };
     try {
       const res = await fetch("/api/chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ messages: next, lang }),
+        body: JSON.stringify({
+          messages: next.slice(-30),
+          lang,
+          page: window.location.pathname,
+          state: stateRef.current,
+        }),
       });
-      const data = (await res.json()) as { reply?: string; error?: string };
-      setMsgs([
-        ...next,
-        {
-          role: "assistant",
-          content:
-            data.reply ??
-            data.error ??
-            "Sorry, I couldn't reach the studio just now. Email Enquiry@5thelementmea.com and the team will pick it up.",
-        },
-      ]);
+      const data = (await res.json()) as { reply?: string; chips?: string[]; state?: unknown };
+      if (turn === turnRef.current && data.state) stateRef.current = data.state;
+      show(data.reply ?? u.error, data.chips ?? []);
     } catch {
-      setMsgs([
-        ...next,
-        {
-          role: "assistant",
-          content:
-            "I'm offline for a moment. Email Enquiry@5thelementmea.com and we'll come straight back to you.",
-        },
-      ]);
+      show(u.error, []);
     } finally {
-      setBusy(false);
+      if (turn === turnRef.current) setBusy(false);
     }
   };
 
@@ -111,7 +173,7 @@ export function Assistant({
       {/* ── launcher: obviously a chatbot ── */}
       <button
         type="button"
-        onClick={() => setOpen((v) => !v)}
+        onClick={toggle}
         aria-expanded={open}
         aria-controls="assistant-panel"
         aria-label={t.button}
@@ -167,7 +229,7 @@ export function Assistant({
               aria-hidden
               className="font-mono text-[9px] uppercase tracking-[0.12em] text-white/55"
             >
-              online
+              {u.online}
             </span>
           </span>
         </span>
@@ -202,24 +264,36 @@ export function Assistant({
             <div>
               <p className="display text-[15px] leading-tight text-ink">{t.title}</p>
               <p className="font-mono text-[9px] uppercase tracking-[0.12em] text-mute">
-                AI assistant
+                {u.status}
               </p>
             </div>
           </div>
-          <button
-            type="button"
-            onClick={() => setOpen(false)}
-            aria-label="Close"
-            className="text-mute transition-colors hover:text-ink"
-          >
-            ✕
-          </button>
+          <div className="flex items-center gap-4">
+            {msgs.length > 0 && (
+              <button
+                type="button"
+                onClick={restart}
+                className="text-[12px] text-mute underline underline-offset-2 transition-colors hover:text-ink"
+              >
+                {u.restart}
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => setOpen(false)}
+              aria-label={u.close}
+              className="text-mute transition-colors hover:text-ink"
+            >
+              ✕
+            </button>
+          </div>
         </div>
 
-        <div ref={logRef} className="flex-1 overflow-y-auto px-5 py-4">
+        <div ref={logRef} role="log" aria-live="polite" data-lenis-prevent="" className="flex-1 overflow-y-auto overscroll-contain px-5 py-4">
           {msgs.length === 0 ? (
             <div>
               <p className="text-[14px] leading-relaxed text-mute">{t.intro}</p>
+              <p className="mt-2 text-[12px] leading-relaxed text-mute">{u.notice}</p>
               <ul className="mt-4 flex flex-col gap-2">
                 {t.suggestions.map((s) => (
                   <li key={s}>
@@ -239,25 +313,41 @@ export function Assistant({
               {msgs.map((m, i) => (
                 <li key={i} className={m.role === "user" ? "flex justify-end" : "flex"}>
                   <p
-                    className={`max-w-[85%] whitespace-pre-wrap rounded-2xl px-4 py-2.5 text-[13.5px] leading-relaxed ${
+                    dir="auto"
+                    className={`max-w-[85%] whitespace-pre-wrap break-words rounded-2xl px-4 py-2.5 text-[13.5px] leading-relaxed ${
                       m.role === "user"
                         ? "bg-navy text-white"
                         : "bg-white text-ink ring-1 ring-line"
                     }`}
                   >
-                    {m.content}
+                    {m.role === "assistant" ? <RichText text={m.content} lang={lang} /> : m.content}
                   </p>
                 </li>
               ))}
               {busy && (
                 <li className="flex">
                   <p className="rounded-2xl bg-white px-4 py-2.5 text-[13.5px] text-mute ring-1 ring-line">
-                    <span className="inline-flex gap-1">
+                    <span className="sr-only">{u.typing}</span>
+                    <span aria-hidden className="inline-flex gap-1">
                       <span className="animate-pulse">●</span>
                       <span className="animate-pulse [animation-delay:150ms]">●</span>
                       <span className="animate-pulse [animation-delay:300ms]">●</span>
                     </span>
                   </p>
+                </li>
+              )}
+              {!busy && chips.length > 0 && (
+                <li className="flex flex-wrap gap-2">
+                  {chips.map((c) => (
+                    <button
+                      key={c}
+                      type="button"
+                      onClick={() => send(c)}
+                      className="rounded-full border border-line bg-white px-3.5 py-1.5 text-[12.5px] text-ink transition-colors hover:border-blue hover:text-blue"
+                    >
+                      {c}
+                    </button>
+                  ))}
                 </li>
               )}
             </ul>
@@ -280,6 +370,8 @@ export function Assistant({
             value={input}
             onChange={(e) => setInput(e.target.value)}
             placeholder={t.placeholder}
+            maxLength={2000}
+            autoComplete="off"
             className="flex-1 bg-transparent py-2 text-[13.5px] text-ink outline-none placeholder:text-mute/70"
           />
           <button

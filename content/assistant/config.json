@@ -1,0 +1,179 @@
+{
+ "model": "claude-sonnet-5",
+ "effort": "low",
+ "modelTimeoutMs": 12000,
+ "confidenceThreshold": 0.4,
+ "maxQuestionLength": 2000,
+ "leadScore": {
+  "hot": 70,
+  "warm": 40
+ },
+ "journeys": {
+  "project": [
+   "services",
+   "objective",
+   "market",
+   "timeline",
+   "budget",
+   "name",
+   "company",
+   "email",
+   "phone"
+  ],
+  "meeting": [
+   "services",
+   "objective",
+   "timeline",
+   "name",
+   "company",
+   "email",
+   "phone"
+  ],
+  "callback": [
+   "name",
+   "phone",
+   "email",
+   "company"
+  ],
+  "human": [
+   "name",
+   "company",
+   "email",
+   "phone"
+  ],
+  "partnership": [
+   "name",
+   "company",
+   "email",
+   "phone"
+  ]
+ },
+ "requiredToSubmit": [
+  "name",
+  "email"
+ ],
+ "flagshipCases": {
+  "banking": [
+   "al-hilal-ahlan"
+  ],
+  "retail": [
+   "talabat-motb",
+   "five-guys-dxb",
+   "tumi-alpha-bravo"
+  ],
+  "government": [
+   "g20-summit"
+  ],
+  "ooh": [
+   "five-guys-dxb",
+   "tumi-alpha-bravo"
+  ],
+  "activations": [
+   "g20-summit",
+   "talabat-motb",
+   "icc-kris-fade"
+  ],
+  "installs": [
+   "al-hilal-ahlan"
+  ],
+  "awareness": [
+   "five-guys-dxb",
+   "tumi-alpha-bravo",
+   "icc-kris-fade"
+  ],
+  "launch": [
+   "tumi-alpha-bravo",
+   "five-guys-dxb"
+  ],
+  "highlights": [
+   "al-hilal-ahlan",
+   "tumi-alpha-bravo",
+   "g20-summit",
+   "five-guys-dxb",
+   "talabat-motb",
+   "icc-kris-fade"
+  ],
+  "dooh": [
+   "tumi-alpha-bravo"
+  ],
+  "influencer": [
+   "icc-kris-fade"
+  ]
+ },
+ "sectorMap": {
+  "banking": {
+   "clientSector": "Banking & Finance"
+  },
+  "fintech": {
+   "clientSector": "Banking & Finance",
+   "only": [
+    "Payoneer",
+    "Tamara",
+    "YAP",
+    "stc pay",
+    "Mobily Pay",
+    "e& Money",
+    "urpay",
+    "Tamam"
+   ]
+  },
+  "crypto": {
+   "clientSector": "Crypto & Trading"
+  },
+  "retail": {
+   "clientSector": "Retail & QSR"
+  },
+  "gaming": {
+   "clientSector": "Experiential & Events",
+   "only": [
+    "STC Play",
+    "VOV Gaming"
+   ]
+  },
+  "telecom": {
+   "clientSector": "Telecom & Mobility"
+  },
+  "automotive": {
+   "clientSector": "Automotive"
+  },
+  "fmcg": {
+   "clientSector": "FMCG & Beauty"
+  },
+  "technology": {
+   "clientSector": "Technology & Commerce"
+  },
+  "government": {
+   "clientSector": "Travel, Government & Real Estate",
+   "only": [
+    "Expo 2020 Dubai",
+    "G-20 Summit",
+    "Saudi Tourism Authority",
+    "Abu Dhabi DCT",
+    "RTA"
+   ]
+  },
+  "energy": {
+   "clientSector": "Energy & Industry"
+  },
+  "healthcare": {},
+  "education": {},
+  "travel": {
+   "clientSector": "Travel, Government & Real Estate",
+   "only": [
+    "Emirates",
+    "Saudi Tourism Authority",
+    "Abu Dhabi DCT",
+    "Atlantis The Palm"
+   ]
+  },
+  "realestate": {
+   "clientSector": "Travel, Government & Real Estate",
+   "only": [
+    "Modon",
+    "LLAR",
+    "Emaar",
+    "Dubai Holding Real Estate"
+   ]
+  }
+ }
+}

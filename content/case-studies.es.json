@@ -1,0 +1,1536 @@
+{
+  "label": "( Casos de éxito )",
+  "heading": "¡Resultados!\nNo Solo Promesas",
+  "intro": "Tres disciplinas, un mismo estándar de resultados: las campañas, los takeovers y los montajes detrás de las cifras. Elige una categoría para explorar el trabajo.",
+  "categories": [
+    {
+      "id": "media-products",
+      "name": "Productos de Medios",
+      "tagline": "Campañas de rendimiento, medidas por los resultados pactados.",
+      "description": "Tandas de rendimiento en banca, fintech, cripto, retail, gaming y telecomunicaciones, cada cifra es un resultado real y entregado, directamente del dossier de credenciales.",
+      "poster": "/assets/reel/media-products-v4.jpg"
+    },
+    {
+      "id": "ooh-dooh",
+      "name": "OOH / DOOH",
+      "tagline": "Calles, pantallas y skylines, medidos por afluencia.",
+      "description": "De unipolos premium y fachadas de malls a takeovers de puentes, aeropuertos y corredores urbanos en cuatro países: publicidad exterior planificada, comprada y medida como medios.",
+      "poster": "/assets/reel/tumi-xl.jpg"
+    },
+    {
+      "id": "brand-activations",
+      "name": "Activaciones de Marca",
+      "tagline": "Experiencias, entornos y films a los que la gente vuelve.",
+      "description": "Escenarios mundiales, takeovers de lanzamiento, teatro retail, destinos de temporada y films de marca: concebidos, fabricados y entregados por nuestros propios equipos de producción.",
+      "poster": "/assets/reel/g20-xl.jpg"
+    }
+  ],
+  "sectors": [
+    "Banca",
+    "Finanzas y Fintech",
+    "Cripto y Trading",
+    "Retail y QSR",
+    "Videojuegos",
+    "Telecomunicaciones y Movilidad"
+  ],
+  "items": [
+    {
+      "slug": "scb-priority-cashback",
+      "client": "Standard Chartered Bank",
+      "category": "media-products",
+      "sector": "Banca",
+      "title": "Venta cruzada de cashback, con precio por lead.",
+      "description": "El beneficio Priority Cashback de SCB necesitaba impulsar la venta cruzada de tarjetas de crédito, seguros y préstamos hipotecarios a través de una sola cuenta, medido estrictamente por la calidad del lead.",
+      "objective": "CPL",
+      "market": "EAU",
+      "duration": "6 semanas",
+      "results": [
+        {
+          "value": "160",
+          "label": "Leads generados"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/scb-priority-cashback.jpg"
+      }
+    },
+    {
+      "slug": "scb-priority-cashback-phase2",
+      "client": "Standard Chartered Bank",
+      "category": "media-products",
+      "sector": "Banca",
+      "title": "Priority Cashback, segunda fase.",
+      "description": "Una segunda tanda de la venta cruzada de Priority Cashback, repitiendo la misma disciplina de CPL en tarjetas de crédito, seguros y préstamos hipotecarios.",
+      "objective": "CPL",
+      "market": "EAU",
+      "duration": "6 semanas",
+      "results": [
+        {
+          "value": "165",
+          "label": "Leads generados"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/scb-priority-cashback-phase2.jpg"
+      }
+    },
+    {
+      "slug": "scb-affluent",
+      "client": "Standard Chartered Bank",
+      "category": "media-products",
+      "sector": "Banca",
+      "title": "Incorporación de clientes premium, desde una sola apertura de cuenta.",
+      "description": "SCB se propuso incorporar a clientes de Priority Cashback directamente desde la apertura de cuentas corrientes, un sprint de una semana medido por cuentas reales abiertas.",
+      "objective": "Apertura de cuenta",
+      "market": "EAU",
+      "duration": "1 semana",
+      "results": [
+        {
+          "value": "165",
+          "label": "Leads generados"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/scb-affluent.jpg"
+      }
+    },
+    {
+      "slug": "al-hilal-ahlan-onboarding",
+      "client": "Al Hilal Bank",
+      "category": "media-products",
+      "sector": "Banca",
+      "title": "Banca islámica, abierta en una semana.",
+      "description": "Ahlan, de Al Hilal Bank, prometía una cuenta abierta en minutos, la campaña debía demostrar esa promesa a gran volumen, en solo siete días.",
+      "objective": "Apertura de cuenta",
+      "market": "EAU",
+      "duration": "1 semana",
+      "results": [
+        {
+          "value": "250K+",
+          "label": "Instalaciones"
+        },
+        {
+          "value": "15K+",
+          "label": "Cuentas abiertas"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/al-hilal-ahlan-onboarding.jpg"
+      },
+      "logo": "/assets/work-logos/al-hilal.png"
+    },
+    {
+      "slug": "fab-mega-campaign",
+      "client": "FAB",
+      "category": "media-products",
+      "sector": "Banca",
+      "title": "Coste por lead cualificado, entregado a gran escala.",
+      "description": "Los préstamos personales con tasas desde el 3,99% necesitaban un motor de rendimiento capaz de demostrar resultados en coste por lead cualificado, no solo en alcance.",
+      "objective": "CPQL",
+      "market": "EAU",
+      "duration": "6 semanas",
+      "results": [
+        {
+          "value": "190K+",
+          "label": "Impresiones"
+        },
+        {
+          "value": "2K+",
+          "label": "Clics"
+        },
+        {
+          "value": "0.3%",
+          "label": "Tasa de conversión"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-mega-campaign.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "fab-e11-launch",
+      "client": "FAB",
+      "category": "media-products",
+      "sector": "Banca",
+      "title": "Una tarjeta e-Dirham insignia, lanzada sin efectivo.",
+      "description": "La tarjeta e11 de FAB prometía pagos sin efectivo y sin tarjetas físicas, la campaña de lanzamiento debía demostrar una tasa de conversión notablemente superior al estándar habitual del banco.",
+      "objective": "CPQL",
+      "market": "EAU",
+      "duration": "6 semanas",
+      "results": [
+        {
+          "value": "804.5K+",
+          "label": "Impresiones"
+        },
+        {
+          "value": "2.2K+",
+          "label": "Clics"
+        },
+        {
+          "value": "4.9%",
+          "label": "Tasa de conversión"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-e11-launch.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "samba-back-to-school",
+      "client": "Samba Bank",
+      "category": "media-products",
+      "sector": "Banca",
+      "title": "Una oferta de préstamo personal de vuelta al cole, con alcance nacional.",
+      "description": "La promoción estacional de préstamos personales de Samba necesitaba alcance y calidad de leads en la misma campaña, millones de impresiones convertidas en solicitudes reales.",
+      "objective": "CPL",
+      "market": "Arabia Saudí",
+      "duration": "6 semanas",
+      "results": [
+        {
+          "value": "4M+",
+          "label": "Impresiones"
+        },
+        {
+          "value": "30K+",
+          "label": "Clics"
+        },
+        {
+          "value": "0.5%",
+          "label": "Tasa de conversión"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/samba-back-to-school.jpg"
+      }
+    },
+    {
+      "slug": "hsbc-3-product-offer",
+      "client": "HSBC",
+      "category": "media-products",
+      "sector": "Banca",
+      "title": "Tres productos, una oferta, un solo embudo.",
+      "description": "El paquete de préstamo personal y tarjeta de crédito con cashback de HSBC necesitaba un CTR que superara el estándar antes de poder alcanzar el volumen de leads que buscaba el banco.",
+      "objective": "CPL",
+      "market": "Catar",
+      "duration": "6 semanas",
+      "results": [
+        {
+          "value": "2.7M+",
+          "label": "Impresiones"
+        },
+        {
+          "value": "0.42%",
+          "label": "CTR"
+        },
+        {
+          "value": "2.38%",
+          "label": "Tasa de conversión"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/hsbc-3-product-offer.jpg"
+      }
+    },
+    {
+      "slug": "hsbc-cashback-credit-card",
+      "client": "HSBC",
+      "category": "media-products",
+      "sector": "Banca",
+      "title": "Cashback ilimitado, vendido a base de conversión.",
+      "description": "Sin cuota de apertura y sin necesidad de canje, la tarjeta de crédito con cashback de HSBC necesitaba una tasa de conversión que superara el propio estándar del banco.",
+      "objective": "CPL",
+      "market": "EAU",
+      "duration": "6 semanas",
+      "results": [
+        {
+          "value": "395K+",
+          "label": "Impresiones"
+        },
+        {
+          "value": "0.14%",
+          "label": "CTR"
+        },
+        {
+          "value": "7.17%",
+          "label": "Tasa de conversión"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/hsbc-cashback-credit-card.jpg"
+      }
+    },
+    {
+      "slug": "meem-bank-lead-gen",
+      "client": "Meem Bank",
+      "category": "media-products",
+      "sector": "Banca",
+      "title": "Un programa de pagos a plazos, generando leads por encima del plan.",
+      "description": "El programa de pagos a plazos As'hal de Meem permitía a los clientes convertir sus compras en planes de pago desde el 0% de interés inicial y hasta 24 meses, la campaña de generación de leads superó su objetivo previsto en un 4,73%.",
+      "objective": "CPL",
+      "market": "Arabia Saudí",
+      "duration": "1 mes",
+      "results": [
+        {
+          "value": "391,371",
+          "label": "Impresiones"
+        },
+        {
+          "value": "7,188",
+          "label": "Clics"
+        },
+        {
+          "value": "155",
+          "label": "Leads generados"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/meem-bank-lead-gen.jpg"
+      }
+    },
+    {
+      "slug": "al-hilal-digital",
+      "client": "Al Hilal Bank",
+      "category": "media-products",
+      "sector": "Banca",
+      "title": "Una super app de estilo de vida, con apertura de cuentas a gran escala.",
+      "description": "Al Hilal reinventado como una super app de estilo de vida, la campaña debía impulsar registros y aperturas de cuenta reales, no solo descargas.",
+      "objective": "Registros y apertura de cuenta",
+      "market": "EAU",
+      "duration": "En curso",
+      "results": [
+        {
+          "value": "70K+",
+          "label": "Registros"
+        },
+        {
+          "value": "25K+",
+          "label": "Cuentas abiertas"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/al-hilal-digital.jpg"
+      },
+      "logo": "/assets/work-logos/al-hilal.png"
+    },
+    {
+      "slug": "mashreq-neo",
+      "client": "Mashreq Neo",
+      "category": "media-products",
+      "sector": "Banca",
+      "title": "El primer banco sin sucursales de los EAU, abierto desde el móvil.",
+      "description": "La banca exclusivamente para smartphone de MashreqNeo necesitaba demostrar que una cuenta totalmente sin sucursales podía abrirse igualmente a un volumen real.",
+      "objective": "Apertura de cuentas",
+      "market": "EAU",
+      "duration": "2 meses",
+      "results": [
+        {
+          "value": "7K+",
+          "label": "Registros"
+        },
+        {
+          "value": "500+",
+          "label": "Cuentas abiertas"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/mashreq-neo.jpg"
+      },
+      "logo": "/assets/clients/mashreq.png"
+    },
+    {
+      "slug": "fab-app",
+      "client": "FAB",
+      "category": "media-products",
+      "sector": "Banca",
+      "title": "El banco, en la palma de tu mano.",
+      "description": "La app FAB Mobile necesitaba instalaciones que superaran el propio objetivo previsto por el cliente, no solo alcanzarlo.",
+      "objective": "Instalaciones",
+      "market": "EAU",
+      "duration": "En curso",
+      "results": [
+        {
+          "value": "30K+",
+          "label": "Instalaciones"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-app.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "fab-dubai-first",
+      "client": "FAB · Dubai First",
+      "category": "media-products",
+      "sector": "Banca",
+      "title": "Un banco mobile-first, con una incorporación fluida.",
+      "description": "La experiencia mobile-first de Dubai First, gastos, recompensas y estados de cuenta en una sola app, necesitaba un recorrido de incorporación digital fluido que demostrara resultados en instalaciones.",
+      "objective": "Instalaciones",
+      "market": "EAU",
+      "duration": "En curso",
+      "results": [
+        {
+          "value": "15K+",
+          "label": "Instalaciones"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-dubai-first.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "adcb-hayyak",
+      "client": "ADCB Hayyak",
+      "category": "media-products",
+      "sector": "Banca",
+      "title": "Banca, abierta en minutos, a gran volumen.",
+      "description": "Asalariado, autónomo o ama de casa, ADCB Hayyak prometía una relación bancaria que empieza en minutos. La campaña debía demostrar que las instalaciones se convertían en cuentas reales.",
+      "objective": "Instalaciones",
+      "market": "EAU",
+      "duration": "En curso",
+      "results": [
+        {
+          "value": "30K+",
+          "label": "Instalaciones"
+        },
+        {
+          "value": "5K+",
+          "label": "Cuentas abiertas"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/adcb-hayyak.jpg"
+      }
+    },
+    {
+      "slug": "yap-digital",
+      "client": "YAP",
+      "category": "media-products",
+      "sector": "Banca",
+      "title": "Banca digital, con registro en 30 segundos.",
+      "description": "La promesa de YAP, sin comisiones ocultas, sin saldo mínimo, registro en 30 segundos, necesitaba un embudo que llegara hasta la verificación KYC.",
+      "objective": "Instalaciones y KYC",
+      "market": "EAU",
+      "duration": ", ",
+      "results": [
+        {
+          "value": "95K+",
+          "label": "Instalaciones"
+        },
+        {
+          "value": "10K+",
+          "label": "Registros"
+        },
+        {
+          "value": "4K+",
+          "label": "Finalizaciones de KYC"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/yap-digital.jpg"
+      }
+    },
+    {
+      "slug": "stc-pay",
+      "client": "STC Pay",
+      "category": "media-products",
+      "sector": "Finanzas y Fintech",
+      "title": "Una billetera digital, impulsando un millón de transacciones.",
+      "description": "La billetera integrada y segura de STC Pay necesitaba superar una previsión de más de un millón de eventos en la app entre transferencias locales e internacionales.",
+      "objective": "Más de 1M de eventos en la app",
+      "market": "Arabia Saudí",
+      "duration": "En curso",
+      "results": [
+        {
+          "value": "250K+",
+          "label": "Instalaciones"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/stc-pay.jpg"
+      },
+      "logo": "/assets/clients/stc.png"
+    },
+    {
+      "slug": "mobily-pay",
+      "client": "Mobily Pay",
+      "category": "media-products",
+      "sector": "Finanzas y Fintech",
+      "title": "Pagos diarios, todos desde una sola app.",
+      "description": "Mobily Pay se posicionó como la app de referencia para transacciones diarias y transferencias internacionales, la campaña se midió exclusivamente por instalaciones de la app.",
+      "objective": "Instalaciones de la app",
+      "market": "Arabia Saudí",
+      "duration": "En curso",
+      "results": [
+        {
+          "value": "55K+",
+          "label": "Instalaciones"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/mobily-pay.jpg"
+      }
+    },
+    {
+      "slug": "e-money-etisalat",
+      "client": "e& money",
+      "category": "media-products",
+      "sector": "Finanzas y Fintech",
+      "title": "La primera billetera digital con licencia de los EAU, a gran escala.",
+      "description": "e& money, la división fintech de e& life, necesitaba instalaciones optimizadas para la conversión, la primera billetera digital con licencia del Banco Central de los EAU tenía un estándar de conversión que superar.",
+      "objective": "Instalaciones de la app, optimizadas a conversión",
+      "market": "EAU",
+      "duration": "En curso",
+      "results": [
+        {
+          "value": "100K+",
+          "label": "Instalaciones"
+        },
+        {
+          "value": "35%",
+          "label": "Aumento de conversión"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/e-money-etisalat.jpg"
+      }
+    },
+    {
+      "slug": "urpay",
+      "client": "Urpay",
+      "category": "media-products",
+      "sector": "Finanzas y Fintech",
+      "title": "Una billetera digital, pensada para el día a día.",
+      "description": "La variedad de servicios financieros y métodos de pago de Urpay necesitaba instalaciones que convirtieran, no solo que se descargaran.",
+      "objective": "Instalaciones de la app, optimizadas a conversión",
+      "market": "Arabia Saudí",
+      "duration": "3 meses",
+      "results": [
+        {
+          "value": "50K+",
+          "label": "Instalaciones"
+        },
+        {
+          "value": "30%",
+          "label": "Aumento de conversión"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/urpay.jpg"
+      }
+    },
+    {
+      "slug": "western-union-registrations",
+      "client": "Western Union",
+      "category": "media-products",
+      "sector": "Banca",
+      "title": "Mejores tasas de cambio, vendidas en cuatro mercados a la vez.",
+      "description": "La app de Western Union prometía mejores tasas de cambio y comisiones que enviar dinero a través de un banco, una campaña de registros ejecutada simultáneamente en cuatro mercados.",
+      "objective": "CPL",
+      "market": "Kuwait, Catar, Arabia Saudí y EAU",
+      "duration": "6 semanas",
+      "results": [
+        {
+          "value": "440",
+          "label": "Leads generados"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/western-union-registrations.jpg"
+      }
+    },
+    {
+      "slug": "western-union-fintech",
+      "client": "Western Union",
+      "category": "media-products",
+      "sector": "Finanzas y Fintech",
+      "title": "Registros, superando el estándar.",
+      "description": "Como continuación de la promesa de mejores tasas de Western Union, esta tanda se midió por coste por registro y superó el estándar acordado.",
+      "objective": "CPR",
+      "market": "Kuwait, Catar, Arabia Saudí y EAU",
+      "duration": "En curso",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "Registros"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/western-union-fintech.jpg"
+      }
+    },
+    {
+      "slug": "tamam",
+      "client": "Tamam",
+      "category": "media-products",
+      "sector": "Finanzas y Fintech",
+      "title": "Microfinanzas conformes a la sharía, diseñadas para generar registros.",
+      "description": "El producto de microfinanzas de Tamam, conforme al modelo Tawarruq, necesitaba un volumen de registros que se convirtiera en solicitudes de préstamo reales, no solo en aperturas de la app.",
+      "objective": "Registros",
+      "market": "Arabia Saudí",
+      "duration": "En curso",
+      "results": [
+        {
+          "value": "40K+",
+          "label": "Registros"
+        },
+        {
+          "value": "15%",
+          "label": "Conversión a préstamos"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/tamam.jpg"
+      }
+    },
+    {
+      "slug": "amana-capital-demo",
+      "client": "Amana Capital",
+      "category": "media-products",
+      "sector": "Cripto y Trading",
+      "title": "Una cuenta de prueba, convertida en un pipeline real de leads.",
+      "description": "La oferta de cuenta demo de Amana Capital debía demostrar su capacidad de generación de leads antes de que el cliente comprometiera más presupuesto en la campaña de cuentas reales.",
+      "objective": "Registro de formulario",
+      "market": "CCG",
+      "duration": "4 meses",
+      "results": [
+        {
+          "value": "350+",
+          "label": "Leads"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/amana-capital-demo.jpg"
+      }
+    },
+    {
+      "slug": "amana-capital-real",
+      "client": "Amana Capital",
+      "category": "media-products",
+      "sector": "Cripto y Trading",
+      "title": "De la prueba a las cuentas de trading reales.",
+      "description": "La campaña de continuación para la plataforma de trading real de Amana Capital, forex, cripto, materias primas e índices bursátiles, construida sobre el volumen de leads de la fase demo.",
+      "objective": "Registro de formulario",
+      "market": "CCG",
+      "duration": "4 meses",
+      "results": [
+        {
+          "value": "400+",
+          "label": "Leads"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/amana-capital-real.jpg"
+      }
+    },
+    {
+      "slug": "alvexo",
+      "client": "Alvexo",
+      "category": "media-products",
+      "sector": "Cripto y Trading",
+      "title": "Ejecución fluida, vendida a base de registros.",
+      "description": "La plataforma de trading de Alvexo necesitaba registros de formulario en tres mercados a la vez, medidos únicamente por volumen de leads.",
+      "objective": "Registro de formulario",
+      "market": "EAU, Kuwait, Catar",
+      "duration": "2 meses",
+      "results": [
+        {
+          "value": "150+",
+          "label": "Leads"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/alvexo.jpg"
+      }
+    },
+    {
+      "slug": "gulf-trader",
+      "client": "Gulf Trader",
+      "category": "media-products",
+      "sector": "Cripto y Trading",
+      "title": "Una oportunidad de ingresos diarios, vendida a base de registros.",
+      "description": "La promesa de Gulf Trader de un potencial de ingresos diarios necesitaba una campaña de generación de leads capaz de demostrar un volumen real de registros en un solo mercado.",
+      "objective": "Registro de formulario",
+      "market": "Catar",
+      "duration": "1 mes",
+      "results": [
+        {
+          "value": "100+",
+          "label": "Leads"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/gulf-trader.jpg"
+      }
+    },
+    {
+      "slug": "cfi",
+      "client": "CFI",
+      "category": "media-products",
+      "sector": "Cripto y Trading",
+      "title": "Un exchange sin comisiones, vendido a base de confianza.",
+      "description": "La plataforma sin comisiones de CFI, respaldada por nombres reconocidos del sector, necesitaba registros en dos regiones en un solo mes.",
+      "objective": "Registro de formulario",
+      "market": "CCG, Oriente Medio y Norte de África",
+      "duration": "1 mes",
+      "results": [
+        {
+          "value": "400+",
+          "label": "Leads"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/cfi.jpg"
+      }
+    },
+    {
+      "slug": "evest",
+      "client": "Evest",
+      "category": "media-products",
+      "sector": "Cripto y Trading",
+      "title": "Primeros depósitos, entregados con rapidez.",
+      "description": "La plataforma de trading de Evest necesitaba primeros depósitos reales, no solo registros, en dos mercados en seis semanas.",
+      "objective": "Primeros depósitos",
+      "market": "EAU y Arabia Saudí",
+      "duration": "6 semanas",
+      "results": [
+        {
+          "value": "100+",
+          "label": "Primeros depósitos"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/evest.jpg"
+      }
+    },
+    {
+      "slug": "m2-crypto-installs",
+      "client": "M2",
+      "category": "media-products",
+      "sector": "Cripto y Trading",
+      "title": "Instalaciones globales, diseñadas hasta llegar al KYC.",
+      "description": "La plataforma de trading de cripto de M2 necesitaba más que instalaciones, el embudo debía llegar hasta el registro y el primer depósito, a nivel global.",
+      "objective": "Instalaciones de la app + primeros depósitos",
+      "market": "Global",
+      "duration": "1 mes",
+      "results": [
+        {
+          "value": "22K",
+          "label": "Instalaciones de la app"
+        },
+        {
+          "value": "7K+",
+          "label": "Registros"
+        },
+        {
+          "value": "357",
+          "label": "Primeros depósitos"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/m2-crypto-installs.jpg"
+      }
+    },
+    {
+      "slug": "coinmena",
+      "client": "CoinMENA",
+      "category": "media-products",
+      "sector": "Cripto y Trading",
+      "title": "Compra y vende cripto, en tu propia moneda.",
+      "description": "El exchange de cripto en moneda local de CoinMENA necesitaba demostrar primeros depósitos a lo largo de una tanda de cuatro meses.",
+      "objective": "Instalaciones de la app + primeros depósitos",
+      "market": "EAU",
+      "duration": "4 meses",
+      "results": [
+        {
+          "value": "300+",
+          "label": "Primeros depósitos"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/coinmena.jpg"
+      }
+    },
+    {
+      "slug": "binance-gcc-installs",
+      "client": "Binance",
+      "category": "media-products",
+      "sector": "Cripto y Trading",
+      "title": "El mayor exchange del mundo, vendido a base de confianza.",
+      "description": "El impulso de Binance en el CCG necesitaba convertir la confianza en la marca, compra, venta y almacenamiento de Bitcoin, Ethereum y más, en instalaciones reales, con rapidez.",
+      "objective": "Instalaciones de la app",
+      "market": "CCG",
+      "duration": "1 mes",
+      "results": [
+        {
+          "value": "25K+",
+          "label": "Instalaciones"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/binance-gcc-installs.jpg"
+      },
+      "logo": "/assets/clients/binance.png"
+    },
+    {
+      "slug": "redtag-footfall",
+      "client": "RedTag",
+      "category": "media-products",
+      "sector": "Retail y QSR",
+      "title": "Tráfico en tienda, diseñado con geo-segmentación.",
+      "description": "La campaña de tráfico en tienda de RedTag utilizó geo-segmentación de audiencias para captar segmentos de clientes de la competencia y generar visitas reales a tienda, en solo diez días.",
+      "objective": "Tráfico en tienda",
+      "market": "EAU",
+      "duration": "10 días",
+      "results": [
+        {
+          "value": "58K+",
+          "label": "Visitas a tienda"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/redtag-footfall.jpg"
+      }
+    },
+    {
+      "slug": "carrefour-footfall",
+      "client": "Carrefour",
+      "category": "media-products",
+      "sector": "Retail y QSR",
+      "title": "Tráfico de la competencia, convertido a gran escala.",
+      "description": "La campaña de tráfico en tienda de Carrefour en Ajman y Fujairah utilizó la misma estrategia de geo-segmentación para atraer a tienda a los segmentos de clientes de la competencia.",
+      "objective": "Notoriedad, optimizada a tráfico en tienda",
+      "market": "EAU: Ajman-Fujairah",
+      "duration": "6 semanas",
+      "results": [
+        {
+          "value": "68K+",
+          "label": "Visitas a tienda"
+        },
+        {
+          "value": "3.6M+",
+          "label": "Impresiones"
+        },
+        {
+          "value": "1.1M+",
+          "label": "Alcance"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/carrefour-footfall.jpg"
+      }
+    },
+    {
+      "slug": "sephora-footfall",
+      "client": "Sephora",
+      "category": "media-products",
+      "sector": "Retail y QSR",
+      "title": "Tráfico en tienda de belleza, impulsado por geo-segmentación.",
+      "description": "La campaña de tráfico en tienda de Sephora en Ajman y Fujairah demostró visitas reales a tienda a partir de una audiencia digital geo-segmentada.",
+      "objective": "Notoriedad, optimizada a tráfico en tienda",
+      "market": "EAU: Ajman-Fujairah",
+      "duration": "3 semanas",
+      "results": [
+        {
+          "value": "1.2M+",
+          "label": "Dispositivos únicos alcanzados"
+        },
+        {
+          "value": "29K+",
+          "label": "Clics"
+        },
+        {
+          "value": "1K+",
+          "label": "Visitas a tienda"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/sephora-footfall.jpg"
+      }
+    },
+    {
+      "slug": "hardees-app",
+      "client": "Hardee's",
+      "category": "media-products",
+      "sector": "Retail y QSR",
+      "title": "Pedir comida online, de nuevo emocionante.",
+      "description": "Hardee's necesitaba una campaña para su app de delivery que generara tanto volumen como usuarios que aportaran ingresos, no instalaciones vacías.",
+      "objective": "Instalaciones",
+      "market": "Arabia Saudí",
+      "duration": "En curso",
+      "results": [
+        {
+          "value": "20K+",
+          "label": "Pedidos"
+        },
+        {
+          "value": "4.2M",
+          "label": "Impresiones"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/hardees-app.jpg"
+      },
+      "logo": "/assets/clients/hardees.png"
+    },
+    {
+      "slug": "camel-dash-game",
+      "client": "Camel Dash",
+      "category": "media-products",
+      "sector": "Videojuegos",
+      "title": "Una carrera por el desierto, con instalaciones por encima del estándar.",
+      "description": "El juego de carreras de obstáculos de Camel Dash necesitaba una campaña de instalaciones que superara los estándares de registro en todo el CCG.",
+      "objective": "Instalaciones",
+      "market": "CCG",
+      "duration": "2 meses",
+      "results": [
+        {
+          "value": "9K+",
+          "label": "Instalaciones"
+        },
+        {
+          "value": "20%",
+          "label": "Tasa de conversión"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/camel-dash-game.jpg"
+      }
+    },
+    {
+      "slug": "stc-play",
+      "client": "STC Play",
+      "category": "media-products",
+      "sector": "Videojuegos",
+      "title": "Una super app de gaming, para cada equipo.",
+      "description": "La plataforma de STC Play para fans y gamers necesitaba instalaciones que se convirtieran en interacción real, no solo en descargas.",
+      "objective": "Instalaciones, optimizadas a conversión",
+      "market": "Arabia Saudí",
+      "duration": "2 meses",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "Instalaciones"
+        },
+        {
+          "value": "20%",
+          "label": "Tasa de conversión"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/stc-play.jpg"
+      },
+      "logo": "/assets/clients/stc.png"
+    },
+    {
+      "slug": "vov-gaming",
+      "client": "VOV Gaming",
+      "category": "media-products",
+      "sector": "Videojuegos",
+      "title": "Una nueva iniciativa de gaming, impulsando compras dentro de la app.",
+      "description": "La plataforma de VOV para gamers, desarrolladores y soñadores en toda Arabia Saudí necesitaba instalaciones que se convirtieran en usuarios de pago.",
+      "objective": "Instalaciones, optimizadas a compra",
+      "market": "Arabia Saudí",
+      "duration": "En curso",
+      "results": [
+        {
+          "value": "5K+",
+          "label": "Instalaciones"
+        },
+        {
+          "value": "30%",
+          "label": "Conversión a compra"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/vov-gaming.jpg"
+      }
+    },
+    {
+      "slug": "boomer-fan-engagement",
+      "client": "Boomer",
+      "category": "media-products",
+      "sector": "Videojuegos",
+      "title": "Interacción de fans, convertida en usuarios de pago.",
+      "description": "La app premium de interacción para fans de Boomer11 necesitaba instalaciones que se convirtieran en compras dentro de la app, en toda la región de Oriente Medio, Norte de África y el CCG.",
+      "objective": "Instalaciones, optimizadas a compra",
+      "market": "Global",
+      "duration": "2 meses",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "Instalaciones"
+        },
+        {
+          "value": "20%",
+          "label": "Conversión a compra"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/boomer-fan-engagement.jpg"
+      }
+    },
+    {
+      "slug": "my-stc-app",
+      "client": "My STC",
+      "category": "media-products",
+      "sector": "Telecomunicaciones y Movilidad",
+      "title": "Una app de telecomunicaciones, por encima de su propio estándar de calidad.",
+      "description": "La app My STC, para controlar la cuenta, necesitaba superar los propios indicadores de calidad de STC, no solo alcanzar una cifra de instalaciones.",
+      "objective": "Instalaciones",
+      "market": "Arabia Saudí",
+      "duration": "1 mes",
+      "results": [
+        {
+          "value": "5K+",
+          "label": "Instalaciones"
+        },
+        {
+          "value": "34K",
+          "label": "Clics"
+        },
+        {
+          "value": "15%",
+          "label": "Tasa de conversión"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/my-stc-app.jpg"
+      },
+      "logo": "/assets/clients/stc.png"
+    },
+    {
+      "slug": "mobily-app",
+      "client": "Mobily",
+      "category": "media-products",
+      "sector": "Telecomunicaciones y Movilidad",
+      "title": "Control total de la cuenta, con una tasa de conversión del 6,5%.",
+      "description": "La nueva app de Mobily necesitaba optimización diaria y seguimiento a nivel de píxel para no solo alcanzar, sino superar, sus instalaciones previstas.",
+      "objective": "Instalaciones",
+      "market": "Arabia Saudí",
+      "duration": "1 mes",
+      "results": [
+        {
+          "value": "4K+",
+          "label": "Instalaciones"
+        },
+        {
+          "value": "65K",
+          "label": "Clics"
+        },
+        {
+          "value": "3%",
+          "label": "CTR"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/mobily-app.jpg"
+      }
+    },
+    {
+      "slug": "etisalat-swyp",
+      "client": "Etisalat · Swyp",
+      "category": "media-products",
+      "sector": "Telecomunicaciones y Movilidad",
+      "title": "Datos para redes sociales y descuentos, vendidos a base de CTR.",
+      "description": "El paquete de Swyp con datos para redes sociales, cupones de restaurantes y WiFi gratis necesitaba una campaña que demostrara resultados en clics, no solo en impresiones.",
+      "objective": "Instalaciones",
+      "market": "EAU",
+      "duration": "2 meses",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "Instalaciones"
+        },
+        {
+          "value": "10%",
+          "label": "CTR"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/etisalat-swyp.jpg"
+      }
+    },
+    {
+      "slug": "zain-iraq-app",
+      "client": "Zain Iraq",
+      "category": "media-products",
+      "sector": "Telecomunicaciones y Movilidad",
+      "title": "Gestiona toda tu línea, desde una sola app.",
+      "description": "La app de gestión de cuenta de Zain Iraq, recarga, consulta de factura, transferencia de saldo, necesitaba demostrar instalaciones a lo largo de una tanda de dos meses.",
+      "objective": "Instalaciones",
+      "market": "Irak",
+      "duration": "2 meses",
+      "results": [
+        {
+          "value": "70K+",
+          "label": "Instalaciones"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/zain-iraq-app.jpg"
+      }
+    },
+    {
+      "slug": "redbull-mobile",
+      "client": "RedBull Mobile",
+      "category": "media-products",
+      "sector": "Telecomunicaciones y Movilidad",
+      "title": "Una nueva experiencia móvil, vendida a base de registros.",
+      "description": "El lanzamiento de RedBull Mobile en Arabia Saudí necesitaba pedidos reales de SIM y paquetes detrás de la energía de marca, medidos de forma continua.",
+      "objective": "Pedidos de SIM y paquetes",
+      "market": "Arabia Saudí",
+      "duration": "En curso",
+      "results": [
+        {
+          "value": "25K+",
+          "label": "Registros y pedidos de SIM"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/redbull-mobile.jpg"
+      }
+    },
+    {
+      "slug": "oodi-app",
+      "client": "Oodi",
+      "category": "media-products",
+      "sector": "Telecomunicaciones y Movilidad",
+      "title": "Una red nacida digital, vendida a base de pedidos de SIM.",
+      "description": "El servicio de estilo de vida de Oodi, construido sobre la red 4.5G+ de Zain, necesitaba pedidos reales de tarjetas SIM en todo Irak, no solo aperturas de la app.",
+      "objective": "Pedidos de tarjetas SIM",
+      "market": "Irak",
+      "duration": "3 meses",
+      "results": [
+        {
+          "value": "15K+",
+          "label": "Pedidos"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/oodi-app.jpg"
+      }
+    },
+    {
+      "slug": "bolt-app",
+      "client": "Bolt",
+      "category": "media-products",
+      "sector": "Telecomunicaciones y Movilidad",
+      "title": "Transporte por app, optimizado al primer viaje.",
+      "description": "La app de viajes de bajo coste de Bolt necesitaba instalaciones que se convirtieran hasta llegar a un primer viaje reservado, no solo una descarga.",
+      "objective": "Instalaciones, optimizadas al primer viaje",
+      "market": "Arabia Saudí",
+      "duration": "En curso",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "Instalaciones"
+        },
+        {
+          "value": "2K+",
+          "label": "Primeros viajes"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/bolt-app.jpg"
+      }
+    },
+    {
+      "slug": "careem-ride-hailing",
+      "client": "Careem",
+      "category": "media-products",
+      "sector": "Telecomunicaciones y Movilidad",
+      "title": "Primeros viajes, diseñados con métricas de atención.",
+      "description": "Careem necesitaba escalar los primeros viajes en tres mercados a la vez, la campaña utilizó segmentación basada en atención para alcanzar los KPI previstos.",
+      "objective": "Campaña de transporte por app",
+      "market": "Irak, Jordania, Egipto",
+      "duration": "En curso",
+      "results": [
+        {
+          "value": "50K+",
+          "label": "Viajes"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/careem-ride-hailing.jpg"
+      }
+    },
+    {
+      "slug": "ekar-carshare",
+      "client": "ekar",
+      "category": "media-products",
+      "sector": "Telecomunicaciones y Movilidad",
+      "title": "El carsharing de mayor crecimiento en Oriente Medio, reservado desde el móvil.",
+      "description": "El embudo de registro de ekar debía llegar hasta un primer viaje reservado, no quedarse solo en la instalación.",
+      "objective": "Registros, optimizados al primer viaje",
+      "market": "Arabia Saudí",
+      "duration": "En curso",
+      "results": [
+        {
+          "value": "150K+",
+          "label": "Instalaciones"
+        },
+        {
+          "value": "4K+",
+          "label": "Registros"
+        },
+        {
+          "value": "1K+",
+          "label": "Primeros viajes"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/ekar-carshare.jpg"
+      }
+    },
+    {
+      "slug": "tumi-dooh-network",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "El takeover, pantalla a pantalla.",
+      "description": "La tanda de publicidad exterior digital detrás del lanzamiento de Alpha Bravo, ubicaciones premium de gran formato secuenciadas en centros comerciales y entornos de alta permanencia, planificadas y medidas como medios, no como decoración.",
+      "objective": "DOOH",
+      "market": "EAU",
+      "results": [
+        {
+          "value": "Premium",
+          "label": "red DOOH de gran formato"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/ooh-dooh-v3.mp4",
+        "poster": "/assets/reel/ooh-dooh-v3.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "tumi-dubai-mall",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "Downtown, iluminado de TUMI.",
+      "description": "La campaña Alpha Bravo en la emblemática fachada digital del Dubai Mall: DOOH premium de gran formato en el corazón de Downtown, sincronizado con las horas de mayor afluencia vespertina del distrito.",
+      "objective": "DOOH",
+      "market": "EAU: Downtown Dubái",
+      "media": {
+        "poster": "/assets/case-studies/tumi-dubai-mall.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "tumi-szr-business-bay",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "Sheikh Zayed Road, conquistada.",
+      "description": "Ubicaciones digitales de gran formato a lo largo de Sheikh Zayed Road y Business Bay, el corredor de tráfico más denso de la ciudad, llevando la campaña ante quienes lo recorren a diario, a gran escala.",
+      "objective": "DOOH",
+      "market": "EAU: Dubái",
+      "media": {
+        "poster": "/assets/case-studies/tumi-szr-business-bay.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "tumi-jbr",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "Un puente frente al mar, convertido en valla publicitaria.",
+      "description": "Un takeover de lona que cubre todo el puente de JBR para TUMI x Bullet Train: creatividad bilingüe sobre uno de los paseos de ocio más concurridos de Dubái.",
+      "objective": "Takeover OOH",
+      "market": "EAU: JBR",
+      "media": {
+        "poster": "/assets/case-studies/tumi-jbr.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "samsonite-triple-crown",
+      "client": "Samsonite",
+      "category": "ooh-dooh",
+      "title": "La Triple Corona, ganada.",
+      "description": "Samsonite en el DOOH más premium de Sheikh Zayed Road: los unipolos de la Triple Corona, tres caras premium consecutivas en la arteria insignia de la ciudad.",
+      "objective": "DOOH premium",
+      "market": "EAU: Dubái",
+      "results": [
+        {
+          "value": "Triple Corona",
+          "label": "unipolos premium de SZR"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/samsonite-triple-crown.jpg"
+      },
+      "logo": "/assets/clients/samsonite.png"
+    },
+    {
+      "slug": "emirates-munich",
+      "client": "Emirates",
+      "category": "ooh-dooh",
+      "title": "Delegados, recibidos al aterrizar.",
+      "description": "Notoriedad entre los delegados asistentes al evento de logística de Múnich: la tanda se geo-segmentó en torno a Cargo Village y los principales centros comerciales de su entorno, publicidad exterior de precisión en un momento de viaje de negocios.",
+      "objective": "DOOH geo-segmentado",
+      "market": "Alemania: Múnich",
+      "media": {
+        "poster": "/assets/case-studies/emirates-munich.jpg"
+      },
+      "logo": "/assets/clients/emirates.png"
+    },
+    {
+      "slug": "aldar-london",
+      "client": "Aldar Properties",
+      "category": "ooh-dooh",
+      "title": "Yas Island, vendida en las calles de Londres.",
+      "description": "Expectación y notoriedad para las nuevas propiedades de Aldar en Yas Island, una campaña sincronizada con la densidad del tráfico para que cada impacto llegara con la máxima visibilidad y alcance.",
+      "objective": "Notoriedad",
+      "market": "Reino Unido: Londres",
+      "media": {
+        "poster": "/assets/case-studies/aldar-london.jpg"
+      }
+    },
+    {
+      "slug": "saudi-tourism-india",
+      "client": "Saudi Tourism",
+      "category": "ooh-dooh",
+      "title": "Un nuevo destino, anunciado a gran escala.",
+      "description": "Notoriedad para los nuevos destinos turísticos de Arabia Saudí en Nueva Delhi y Bombay, cubriendo las principales vías arteriales y las zonas residenciales premium.",
+      "objective": "Notoriedad",
+      "market": "India: Delhi y Bombay",
+      "media": {
+        "poster": "/assets/case-studies/saudi-tourism-india.jpg"
+      }
+    },
+    {
+      "slug": "yas-island-india",
+      "client": "Yas Island · Abu Dhabi",
+      "category": "ooh-dooh",
+      "title": "DOOH, ampliando el alcance de lo digital.",
+      "description": "DOOH como extensión de alcance del vídeo digital: viajeros premium y de estilo de vida alcanzados en aeropuertos y restobares, con las audiencias expuestas reimpactadas en DOOH y medios digitales.",
+      "objective": "Extensión de alcance",
+      "market": "India",
+      "media": {
+        "poster": "/assets/case-studies/yas-island-india.jpg"
+      }
+    },
+    {
+      "slug": "lufthansa-india",
+      "client": "Lufthansa",
+      "category": "ooh-dooh",
+      "title": "Nuevas rutas, a pie de calle.",
+      "description": "Notoriedad para las nuevas rutas de Lufthansa entre los viajeros de Delhi y Bombay, una tanda en una red de soportes de carretera, cubriendo los corredores clave de ambas ciudades.",
+      "objective": "Notoriedad",
+      "market": "India: Delhi y Bombay",
+      "media": {
+        "poster": "/assets/case-studies/lufthansa-india.jpg"
+      }
+    },
+    {
+      "slug": "adnoc-national-stage",
+      "client": "ADNOC",
+      "category": "brand-activations",
+      "title": "Un escenario nacional, construido a la altura.",
+      "description": "Diseño de entornos, fabricación y ejecución del show para uno de los escenarios corporativos más exigentes de la región, concebido, construido y operado en vivo a escala nacional.",
+      "objective": "Producción en vivo",
+      "results": [
+        {
+          "value": "En vivo",
+          "label": "producción de eventos de gran formato"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/adnoc-xl.mp4",
+        "poster": "/assets/reel/adnoc-xl.jpg"
+      },
+      "logo": "/assets/work-logos/adnoc.png",
+      "link": "/work/adnoc"
+    },
+    {
+      "slug": "dubai-harbour-christmas",
+      "client": "Dubai Harbour",
+      "category": "brand-activations",
+      "title": "Un puerto, iluminado para las fiestas.",
+      "description": "Navidad en Dubai Harbour, la construcción integral de un destino de temporada: decoración, escenografía y programación en vivo que convirtieron el paseo marítimo en el referente festivo de la ciudad.",
+      "objective": "Destino",
+      "results": [
+        {
+          "value": "De temporada",
+          "label": "takeover de destino festivo"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/christmas-xl.mp4",
+        "poster": "/assets/reel/christmas-xl.jpg"
+      },
+      "link": "/work/dubai-harbour-christmas"
+    },
+    {
+      "slug": "talabat-motb",
+      "client": "Talabat",
+      "category": "brand-activations",
+      "title": "Un stand por el que la gente hizo cola.",
+      "description": "Concepto y desarrollo de diseño del stand de Talabat en Mall of the Emirates, teatro retail diseñado para la interacción.",
+      "objective": "Experiencial",
+      "market": "EAU",
+      "results": [
+        {
+          "value": "Mall",
+          "label": "concepto, diseño y construcción"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/talabat-xl.mp4",
+        "poster": "/assets/reel/talabat-xl.jpg"
+      },
+      "logo": "/assets/work-logos/talabat.png",
+      "link": "/work/talabat-motb"
+    },
+    {
+      "slug": "tumi-alpha-bravo",
+      "client": "TUMI",
+      "category": "brand-activations",
+      "title": "Un lanzamiento. Todas las pantallas.",
+      "description": "Un film cinematográfico insignia para la gama Alpha Bravo, trasladado a teatro retail, publicidad exterior y cortes para redes sociales en todo el Golfo, un solo lanzamiento, llevado intacto a cada pantalla que mira la región.",
+      "objective": "Takeover de lanzamiento",
+      "market": "Golfo",
+      "results": [
+        {
+          "value": "Gama completa",
+          "label": "cine → retail → DOOH → redes sociales"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/tumi-xl.mp4",
+        "poster": "/assets/reel/tumi-xl.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png",
+      "link": "/work/tumi-alpha-bravo"
+    },
+    {
+      "slug": "five-guys-dxb",
+      "client": "Five Guys",
+      "category": "brand-activations",
+      "title": "Un takeover de aeropuerto, en su punto.",
+      "description": "Un mini takeover del Aeropuerto Internacional de Dubái para el lanzamiento de Five Guys, ubicaciones de alta permanencia en la puerta de entrada más transitada de la región.",
+      "objective": "Takeover de aeropuerto",
+      "market": "EAU",
+      "results": [
+        {
+          "value": "Aeropuerto",
+          "label": "takeover de lanzamiento"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/fiveguys-xl.mp4",
+        "poster": "/assets/reel/fiveguys-xl.jpg"
+      },
+      "logo": "/assets/work-logos/five-guys.png",
+      "link": "/work/five-guys-dxb"
+    },
+    {
+      "slug": "g20-summit",
+      "client": "G-20 Summit",
+      "category": "brand-activations",
+      "title": "El mundo miraba. Nosotros construimos la sala.",
+      "description": "Diseño de entornos, fabricación y film para uno de los escenarios diplomáticos de mayor perfil del planeta, entregado de forma impecable, en plazo, en Nueva Delhi y Goa.",
+      "objective": "Escenario mundial",
+      "market": "India",
+      "results": [
+        {
+          "value": "Escenario mundial",
+          "label": "entornos y producción audiovisual"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/g20-xl.mp4",
+        "poster": "/assets/reel/g20-xl.jpg"
+      },
+      "link": "/work/g20-summit"
+    },
+    {
+      "slug": "icc-kris-fade",
+      "client": "Amazon",
+      "category": "brand-activations",
+      "title": "El momento fan más ruidoso del críquet.",
+      "description": "Activación de torneo para Amazon con Kris Fade: contenido, cobertura en vivo y experiencia para fans en uno de los mayores momentos deportivos de la región, encabezada por un presentador con 1,25 millones de seguidores.",
+      "objective": "Experiencia para fans",
+      "results": [
+        {
+          "value": "1.25M",
+          "label": "seguidores del presentador · takeover del torneo"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/icc-xl.mp4",
+        "poster": "/assets/reel/icc-xl.jpg"
+      },
+      "logo": "/assets/clients/amazon.png",
+      "link": "/work/icc-kris-fade"
+    },
+    {
+      "slug": "mastercard-brand-film",
+      "client": "Mastercard",
+      "category": "brand-activations",
+      "title": "Un film de marca, montado al compás.",
+      "description": "Film de activación de marca para Mastercard, los momentos clave de la campaña en un solo corte continuo, sincronizado con la música.",
+      "objective": "Film de marca",
+      "media": {
+        "video": "/assets/reel/mastercard-xl.mp4",
+        "poster": "/assets/reel/mastercard-xl.jpg"
+      },
+      "logo": "/assets/work-logos/mastercard.png",
+      "link": "/work/mastercard"
+    },
+    {
+      "slug": "bose-sound-staged",
+      "client": "Bose",
+      "category": "brand-activations",
+      "title": "El sonido, puesto en escena.",
+      "description": "Film de performance para Bose, nueve momentos del montaje maestro, reeditados como una sola secuencia que hace que el sonido se sienta físico.",
+      "objective": "Film de marca",
+      "media": {
+        "video": "/assets/reel/bose-xl.mp4",
+        "poster": "/assets/reel/bose-xl.jpg"
+      },
+      "logo": "/assets/work-logos/bose.png",
+      "link": "/work/bose"
+    },
+    {
+      "slug": "dubai-fdi-film",
+      "client": "Dubai FDI",
+      "category": "brand-activations",
+      "title": "Vendiéndole Dubái al mundo.",
+      "description": "Film promocional para Dubai FDI, la historia de inversión de la ciudad, contada a buen ritmo para una audiencia global.",
+      "objective": "Film promocional",
+      "media": {
+        "video": "/assets/reel/fdi-xl.mp4",
+        "poster": "/assets/reel/fdi-xl.jpg"
+      },
+      "link": "/work/dubai-fdi"
+    },
+    {
+      "slug": "kia-carens-clavis",
+      "client": "Kia",
+      "category": "brand-activations",
+      "title": "Carens Clavis EV, montado para el camino por delante.",
+      "description": "El film de producto del Carens Clavis EV 2025, reeditado hasta sus secuencias más potentes.",
+      "objective": "Film de producto",
+      "media": {
+        "video": "/assets/reel/kia-xl.mp4",
+        "poster": "/assets/reel/kia-xl.jpg"
+      }
+    },
+    {
+      "slug": "f1-arabic-promo",
+      "client": "F1 · Arabic",
+      "category": "brand-activations",
+      "title": "Semana de carrera, en árabe.",
+      "description": "Film promocional de Fórmula 1 para la audiencia de habla árabe, el sprint completo en doce segundos.",
+      "objective": "Film promocional",
+      "media": {
+        "video": "/assets/reel/f1-xl.mp4",
+        "poster": "/assets/reel/f1-xl.jpg"
+      }
+    }
+  ]
+}

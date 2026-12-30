@@ -1,172 +1,89 @@
 import { NextResponse } from "next/server";
-import { getClients, getHomepage, getMarkets, getSite } from "@/lib/content";
+import { z } from "zod";
+import { getConfig, getReplies } from "@/lib/assistant/content";
+import { afterSubmit, runTurn } from "@/lib/assistant/engine";
+import { deliver, newRef } from "@/lib/assistant/leads";
+import { understand } from "@/lib/assistant/model";
+import { detectLang } from "@/lib/assistant/text";
+import { newState, StateSchema, type ChatMessage } from "@/lib/assistant/types";
 
 export const runtime = "nodejs";
 
 /**
- * Assistant endpoint. Grounded on the real /content knowledge base so the
- * model can only speak to work we have actually done. If no API key is
- * configured the endpoint answers with a graceful fallback rather than
- * failing — the UI stays usable in every environment.
+ * Sales assistant endpoint. Flow and safeguards live in src/lib/assistant;
+ * see docs/assistant/6-technical.md. Request: { messages, lang, state?, page? }.
+ * Response: { reply, chips, state }.
  */
+const MAX_BODY = 120_000;
+const BodySchema = z.object({
+  messages: z.array(z.object({ role: z.enum(["user", "assistant"]), content: z.string() })).min(1).max(400),
+  lang: z.string().max(10).optional(),
+  page: z.string().max(200).optional(),
+  state: z.unknown().optional(),
+});
 
-const MAX_MESSAGES = 20;
-const MAX_CHARS = 2000;
-
-// naive per-instance rate limit; the VPS runs a single process (see deployment.md)
-const hits = new Map<string, { n: number; t: number }>();
-function limited(ip: string) {
-  const now = Date.now();
-  const rec = hits.get(ip);
-  if (!rec || now - rec.t > 60_000) {
-    hits.set(ip, { n: 1, t: now });
+/** Sliding-window limiter for the single PM2 process, with idle entries swept. */
+function limiter(max: number, windowMs: number) {
+  const hits = new Map<string, number[]>();
+  return (key: string) => {
+    const now = Date.now();
+    if (hits.size > 5000) for (const [k, t] of hits) if (now - t[t.length - 1] > windowMs) hits.delete(k);
+    const recent = (hits.get(key) ?? []).filter((t) => now - t < windowMs);
+    if (recent.length >= max) return true;
+    recent.push(now);
+    hits.set(key, recent);
     return false;
-  }
-  rec.n += 1;
-  return rec.n > 15;
+  };
 }
+const tooManyMessages = limiter(Number(process.env.ASSISTANT_RATE_PER_MINUTE || 30), 60_000);
+const tooManyLeads = limiter(Number(process.env.ASSISTANT_LEADS_PER_HOUR || 5), 3_600_000);
 
-function knowledge() {
-  const site = getSite();
-  const home = getHomepage();
-  const clients = getClients();
-
-  const disciplines = home.disciplines.rows
-    .map((r) => `- ${r.title}: ${r.blurb} Services: ${r.subs.join(", ")}.`)
-    .join("\n");
-
-  const work = home.work.items
-    .map(
-      (w) =>
-        `- ${w.client} — "${w.title}" (/work/${w.slug}). Result: ${w.kpi} ${w.kpiLabel}. ${w.description}`,
-    )
-    .join("\n");
-
-  const markets = getMarkets()
-    .cities.map((c) => `${c.n}, ${c.c}`)
-    .join("; ");
-
-  const stats = home.network.stats
-    .map((s) => `${s.value}${s.suffix} ${s.label}`)
-    .join("; ");
-
-  return `AGENCY
-${site.legalName} — ${site.tagline}. ${site.description}
-Based at ${site.contact.address}. Contact: ${site.contact.email}.
-
-SCALE
-${stats}. Markets: ${markets}.
-
-DISCIPLINES
-${disciplines}
-
-HOW WE WORK
-${home.system.stages.map((s) => `${s.name}: ${s.body}`).join("\n")}
-
-SELECTED WORK (link visitors to these pages)
-${work}
-
-CLIENTS (${clients.items.length} total)
-${clients.items.map((c) => c.name).join(", ")}
-
-CERTIFICATIONS
-${home.voices.certs.join(", ")}`;
-}
-
-const SYSTEM = `You are the assistant for 5th Element, an integrated media agency in Dubai.
-
-Your job: answer questions about services, recommend the right mix of our
-disciplines for a visitor's brand, share real campaign results, point visitors
-to relevant case study pages, qualify leads (market, category, timing, budget
-range) and help book a meeting.
-
-Rules:
-- Only use facts from the KNOWLEDGE section. Never invent clients, numbers or
-  capabilities. If something isn't there, say so and offer the contact email.
-- Be concise and confident: 2-4 sentences typically, no marketing waffle.
-- When a case study is relevant, mention it and give its /work/<slug> path.
-- To book a meeting or for anything commercial, direct to ${"Enquiry@5thelementmea.com"}.
-- Never discuss pricing specifics; say it depends on scope and offer a call.
-
-KNOWLEDGE
-${"{{KNOWLEDGE}}"}`;
+/** nginx appends the real address last; earlier entries can be typed by the caller. */
+const clientIp = (req: Request) => req.headers.get("x-forwarded-for")?.split(",").at(-1)?.trim() || "local";
 
 export async function POST(req: Request) {
-  const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "local";
-  if (limited(ip)) {
-    return NextResponse.json(
-      { reply: "You're going a bit fast for me — give it a moment and try again." },
-      { status: 429 },
-    );
-  }
+  const ip = clientIp(req);
+  const raw = await req.text();
+  if (raw.length > MAX_BODY) return NextResponse.json({ error: "Message too long." }, { status: 413 });
 
-  let body: { messages?: { role: string; content: string }[] };
+  let json: unknown;
   try {
-    body = await req.json();
+    json = JSON.parse(raw);
   } catch {
     return NextResponse.json({ error: "Invalid request." }, { status: 400 });
   }
+  const body = BodySchema.safeParse(json);
+  if (!body.success) return NextResponse.json({ error: "Invalid request." }, { status: 400 });
 
-  const messages = (body.messages ?? [])
-    .filter(
-      (m) =>
-        (m.role === "user" || m.role === "assistant") &&
-        typeof m.content === "string" &&
-        m.content.trim(),
-    )
-    .slice(-MAX_MESSAGES)
-    .map((m) => ({ role: m.role, content: m.content.slice(0, MAX_CHARS) }));
+  const history: ChatMessage[] = body.data.messages
+    .filter((m) => m.content.trim())
+    .slice(-30)
+    .map((m) => ({ role: m.role, content: m.content.slice(0, getConfig().maxQuestionLength) }));
+  const message = history.at(-1);
+  if (!message || message.role !== "user") return NextResponse.json({ error: "No message." }, { status: 400 });
 
-  if (messages.length === 0) {
-    return NextResponse.json({ error: "No message." }, { status: 400 });
+  const page = body.data.lang ?? "en";
+  const lang = detectLang(message.content, page);
+  if (tooManyMessages(ip)) return NextResponse.json({ reply: getReplies(lang).rateLimited }, { status: 429 });
+
+  const parsed = StateSchema.safeParse(body.data.state);
+  const state = parsed.success ? parsed.data : newState();
+
+  let turn = runTurn(message.content, state, page);
+  if (turn.submit) {
+    const ref = newRef();
+    const outcome = tooManyLeads(ip) ? "failed" : await deliver(ref, turn.state, history, turn.lang, body.data.page ?? "/");
+    const after = afterSubmit(turn.state, turn.lang, outcome, ref);
+    return NextResponse.json(after);
   }
-
-  const apiKey = process.env.ANTHROPIC_API_KEY;
-  if (!apiKey) {
-    return NextResponse.json({
-      reply:
-        "I'm not connected to the studio brain yet — but the team can help right away: Enquiry@5thelementmea.com. Meanwhile, the Disciplines and Work sections on this page cover what we do and the results we've delivered.",
-    });
+  if (turn.kind === "answer") {
+    const understanding = await understand(history, state, turn.lang);
+    if (understanding) turn = runTurn(message.content, state, page, understanding);
   }
-
-  try {
-    const res = await fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
-      headers: {
-        "content-type": "application/json",
-        "x-api-key": apiKey,
-        "anthropic-version": "2023-06-01",
-      },
-      body: JSON.stringify({
-        model: "claude-sonnet-5",
-        max_tokens: 600,
-        system: SYSTEM.replace("{{KNOWLEDGE}}", knowledge()),
-        messages,
-      }),
-    });
-
-    if (!res.ok) {
-      return NextResponse.json({
-        reply:
-          "I couldn't reach the studio just now. Email Enquiry@5thelementmea.com and the team will come straight back to you.",
-      });
-    }
-
-    const data = (await res.json()) as {
-      content?: { type: string; text?: string }[];
-    };
-    const reply =
-      data.content
-        ?.filter((c) => c.type === "text")
-        .map((c) => c.text)
-        .join("\n")
-        .trim() || "Could you rephrase that?";
-
-    return NextResponse.json({ reply });
-  } catch {
-    return NextResponse.json({
-      reply:
-        "Something went wrong on my side. Email Enquiry@5thelementmea.com and we'll pick it up.",
-    });
-  }
+  return NextResponse.json({
+    reply: turn.reply,
+    chips: turn.chips,
+    state: turn.state,
+    ...(process.env.ASSISTANT_DEBUG === "1" && { debug: { intent: turn.intent, confidence: turn.confidence, lang: turn.lang } }),
+  });
 }

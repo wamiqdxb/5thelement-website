@@ -8,26 +8,26 @@
     "lead": "全球媒体专长 | 卓越创意 | 技术驱动增长 | 高端执行",
     "secondaryCta": {
       "label": "查看案例",
-      "href": "#work"
+      "href": "/zh/case-studies"
     }
   },
   "network": {
     "label": "( 全球网络 )",
-    "heading": "一张网络，覆盖每个市场。",
+    "heading": "每个市场。\n一张网络。",
     "body": "一套体系跨越各大洲完成策略、采买、创意与衡量，让同一个品牌故事在进入的每个市场都落地一致。",
     "stats": [
       {
-        "value": 750,
+        "value": 1500,
         "suffix": "+",
         "label": "交付案例"
       },
       {
-        "value": 22,
+        "value": 37,
         "suffix": "",
         "label": "国家"
       },
       {
-        "value": 70,
+        "value": 71,
         "suffix": "",
         "label": "城市"
       }
@@ -35,13 +35,13 @@
   },
   "disciplines": {
     "label": "( 01 · 我们的业务 )",
-    "heading": "一个生态，三大引擎。",
+    "heading": "三大引擎。\n一个生态。",
     "body": "不是三个部门，而是一体化的实践。策略贯穿媒体投放，走上街头与舞台，再回到数据。",
     "rows": [
       {
         "num": "01",
         "title": "媒体产品",
-        "blurb": "覆盖每一块联网屏幕的效果引擎——以结果为导向进行规划、采买与优化，而非停留在曝光。",
+        "blurb": "覆盖每一块联网屏幕的效果引擎，以结果为导向进行规划、采买与优化，而非停留在曝光。",
         "subs": [
           "效果营销",
           "DSP 程序化",
@@ -49,41 +49,41 @@
           "零售媒体",
           "CTV 联网电视"
         ],
-        "video": "/assets/reel/media-products-v.mp4",
-        "poster": "/assets/reel/media-products-v.jpg"
+        "video": "/assets/reel/media-products-v4.mp4",
+        "poster": "/assets/reel/media-products-v4.jpg"
       },
       {
         "num": "02",
         "title": "户外与数字户外",
-        "blurb": "这一地区的街道、大屏与天际线——从机场整体包装到程序化数字户外，以真实人流衡量效果。",
+        "blurb": "这一地区的街道、大屏与天际线，从机场整体包装到程序化数字户外，以真实人流衡量效果。",
         "subs": [
           "媒介规划",
           "户外广告",
           "数字户外",
           "效果衡量"
         ],
-        "video": "/assets/reel/ooh-dooh-v.mp4",
-        "poster": "/assets/reel/ooh-dooh-v.jpg"
+        "video": "/assets/reel/ooh-dooh-v3.mp4",
+        "poster": "/assets/reel/ooh-dooh-v3.jpg"
       },
       {
         "num": "03",
         "title": "品牌活动",
-        "blurb": "让人拍照、分享并记住的体验——由我们自有制作团队完成创意、搭建与执行。",
+        "blurb": "不止被记住，更让人一来再来的体验，由我们自有制作团队完成创意、搭建与执行。",
         "subs": [
           "活动",
           "体验营销",
           "产品发布",
           "消费者互动"
         ],
-        "video": "/assets/reel/activations-v.mp4",
-        "poster": "/assets/reel/activations-v.jpg"
+        "video": "/assets/reel/activations-v2.mp4",
+        "poster": "/assets/reel/activations-v2.jpg"
       }
     ]
   },
   "system": {
     "label": "( 02 · 运作方式 )",
     "heading": "一套连贯的系统。",
-    "body": "我们不做部门间交接。一条路径带领你的顾客从初见走到成交——规划、执行与衡量一气呵成。",
+    "body": "我们不做部门间交接。一条路径带领你的顾客从初见走到成交，规划、执行与衡量一气呵成。",
     "stages": [
       {
         "name": "洞察",
@@ -95,10 +95,14 @@
         "body": "创意与媒体在 CTV、社交、户外与线下体验中同步推进。每块屏幕讲同一个故事，并为它的时刻精心调校。",
         "meta": "创意 · 媒体 · 体验",
         "frames": [
+          "/assets/case-studies/al-hilal-ahlan-onboarding.jpg",
+          "/assets/reel/tumi-xl.jpg",
+          "/assets/case-studies/binance-gcc-installs.jpg",
+          "/assets/reel/kia-xl.jpg",
+          "/assets/reel/ooh-dooh-v3.jpg",
+          "/assets/case-studies/careem-ride-hailing.jpg",
           "/assets/reel/icc-hd.jpg",
-          "/assets/reel/g20-hd.jpg",
-          "/assets/reel/christmas.jpg",
-          "/assets/reel/talabat.jpg"
+          "/assets/reel/fiveguys-xl.jpg"
         ]
       },
       {
@@ -147,7 +151,134 @@
           "影片",
           "零售",
           "数字户外"
+        ],
+        "logo": "/assets/work-logos/tumi.png"
+      },
+      {
+        "slug": "adnoc",
+        "client": "ADNOC",
+        "title": "国家级舞台，规模化呈现。",
+        "kpi": "现场",
+        "kpiLabel": "大型活动制作",
+        "description": "为区域最高要求的企业舞台之一提供环境设计、搭建与现场执行，以国家级规模设计、建造并实时呈现。",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/adnoc-xl.mp4",
+          "poster": "/assets/reel/adnoc-xl.jpg"
+        },
+        "tags": [
+          "活动",
+          "制作",
+          "能源"
+        ],
+        "logo": "/assets/work-logos/adnoc.png"
+      },
+      {
+        "slug": "bose",
+        "client": "Bose",
+        "title": "声音，登上舞台。",
+        "kpi": "影片",
+        "kpiLabel": "品牌表演影片",
+        "description": "为 Bose 打造的表演影片，从母片中精选九个片段，重剪为一气呵成的序列，让声音变得可感。",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/bose-xl.mp4",
+          "poster": "/assets/reel/bose-xl.jpg"
+        },
+        "tags": [
+          "影片",
+          "内容"
+        ],
+        "logo": "/assets/work-logos/bose.png"
+      },
+      {
+        "slug": "dubai-harbour-christmas",
+        "client": "Dubai Harbour",
+        "title": "为节日点亮的海港。",
+        "kpi": "节日季",
+        "kpiLabel": "节日目的地整体打造",
+        "description": "迪拜海港圣诞季，完整的节日目的地打造：装置、舞台与现场活动编排，让海滨成为全城的节日地标。",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/christmas-xl.mp4",
+          "poster": "/assets/reel/christmas-xl.jpg"
+        },
+        "tags": [
+          "体验营销",
+          "活动",
+          "目的地"
         ]
+      },
+      {
+        "slug": "mastercard",
+        "client": "Mastercard",
+        "title": "踩着节拍剪出的品牌影片。",
+        "kpi": "影片",
+        "kpiLabel": "品牌活动影片",
+        "description": "为 Mastercard 打造的品牌活动影片，把活动的关键时刻剪进一条连续画面，与节拍同步。",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/mastercard-xl.mp4",
+          "poster": "/assets/reel/mastercard-xl.jpg"
+        },
+        "tags": [
+          "影片",
+          "活动"
+        ],
+        "logo": "/assets/work-logos/mastercard.png"
+      },
+      {
+        "slug": "dubai-fdi",
+        "client": "Dubai FDI",
+        "title": "向世界推介迪拜。",
+        "kpi": "宣传片",
+        "kpiLabel": "投资推广影片",
+        "description": "为迪拜外国投资办公室制作的宣传影片，以明快的节奏向全球讲述这座城市的投资故事。",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/fdi-xl.mp4",
+          "poster": "/assets/reel/fdi-xl.jpg"
+        },
+        "tags": [
+          "影片",
+          "政府"
+        ]
+      },
+      {
+        "slug": "five-guys-dxb",
+        "client": "Five Guys",
+        "title": "一场机场整体包装，恰到好处。",
+        "kpi": "DXB",
+        "kpiLabel": "机场发布整体包装",
+        "description": "为 Five Guys 品牌落地迪拜国际机场的迷你整体包装，在区域最繁忙的门户机场获得高停留曝光。",
+        "size": "third",
+        "media": {
+          "video": "/assets/reel/fiveguys-xl.mp4",
+          "poster": "/assets/reel/fiveguys-xl.jpg"
+        },
+        "tags": [
+          "数字户外",
+          "发布"
+        ],
+        "logo": "/assets/work-logos/five-guys.png"
+      },
+      {
+        "slug": "talabat-motb",
+        "client": "Talabat",
+        "title": "让人排队打卡的展台。",
+        "kpi": "MOTB",
+        "kpiLabel": "概念、设计与搭建",
+        "description": "为 Talabat 在阿联酋购物中心打造的展台概念与深化设计，为互动而生的零售剧场。",
+        "size": "third",
+        "media": {
+          "video": "/assets/reel/talabat-xl.mp4",
+          "poster": "/assets/reel/talabat-xl.jpg"
+        },
+        "tags": [
+          "体验营销",
+          "零售"
+        ],
+        "logo": "/assets/work-logos/talabat.png"
       },
       {
         "slug": "al-hilal-ahlan",
@@ -155,7 +286,7 @@
         "title": "伊斯兰银行业务，数分钟内开户。",
         "kpi": "250K+",
         "kpiLabel": "应用安装 · 一周 15K+ 开户",
-        "description": "伊斯兰银行业首个同类应用——依靠精准信息流与程序化投放，超额完成全部既定目标。",
+        "description": "伊斯兰银行业首个同类应用，依靠精准信息流与程序化投放，超额完成全部既定目标。",
         "size": "half",
         "media": {
           "poster": "/assets/features/al-hilal-zawya.jpg"
@@ -164,7 +295,8 @@
           "效果营销",
           "程序化",
           "银行"
-        ]
+        ],
+        "logo": "/assets/work-logos/al-hilal.png"
       },
       {
         "slug": "g20-summit",
@@ -172,7 +304,7 @@
         "title": "世界注视之处，由我们搭建。",
         "kpi": "世界舞台",
         "kpiLabel": "场景搭建与媒体制作",
-        "description": "为全球最高规格的外交舞台之一提供环境设计、搭建与影片制作——在新德里与果阿准时、完美交付。",
+        "description": "为全球最高规格的外交舞台之一提供环境设计、搭建与影片制作，在新德里与果阿准时、完美交付。",
         "size": "half",
         "media": {
           "video": "/assets/reel/g20-xl.mp4",
@@ -185,46 +317,12 @@
         ]
       },
       {
-        "slug": "five-guys-dxb",
-        "client": "Five Guys",
-        "title": "一场机场整体包装，恰到好处。",
-        "kpi": "DXB",
-        "kpiLabel": "机场发布整体包装",
-        "description": "为 Five Guys 品牌落地迪拜国际机场的迷你整体包装——在区域最繁忙的门户机场获得高停留曝光。",
-        "size": "third",
-        "media": {
-          "video": "/assets/reel/fiveguys-xl.mp4",
-          "poster": "/assets/reel/fiveguys-xl.jpg"
-        },
-        "tags": [
-          "数字户外",
-          "发布"
-        ]
-      },
-      {
-        "slug": "talabat-motb",
-        "client": "Talabat",
-        "title": "让人排队打卡的展台。",
-        "kpi": "MOTB",
-        "kpiLabel": "概念、设计与搭建",
-        "description": "为 Talabat 在阿联酋购物中心打造的展台概念与深化设计——为互动而生的零售剧场。",
-        "size": "third",
-        "media": {
-          "video": "/assets/reel/talabat-xl.mp4",
-          "poster": "/assets/reel/talabat-xl.jpg"
-        },
-        "tags": [
-          "体验营销",
-          "零售"
-        ]
-      },
-      {
         "slug": "icc-kris-fade",
-        "client": "ICC 赛事",
+        "client": "Amazon",
         "title": "板球最响亮的球迷时刻。",
         "kpi": "1.25M",
         "kpiLabel": "百万粉丝主持 · 赛事整体运营",
-        "description": "与 Kris Fade 合作的赛事活动——内容、直播与球迷体验，服务区域最大体育时刻之一。",
+        "description": "为 Amazon 打造、携手 Kris Fade 的赛事活动：内容、直播与球迷体验，服务区域最大体育时刻之一。",
         "size": "third",
         "media": {
           "video": "/assets/reel/icc-xl.mp4",
@@ -234,27 +332,28 @@
           "活动",
           "达人",
           "内容"
-        ]
+        ],
+        "logo": "/assets/clients/amazon.png"
       }
     ]
   },
   "global": {
     "label": "( 04 · 全球布局 )",
-    "heading": "750 个案例。22 个国家。70 座城市。",
-    "body": "我们以一张全球媒体网络运作。遍及海湾、亚洲、欧洲与非洲的团队和直采媒体关系，让品牌只需规划一次，即可在每个市场、每个行业以同一标准忠实执行。",
+    "heading": "1500+ 个案例。37 个国家。71 座城市。",
+    "body": "一次规划，全球落地。一支团队，直连媒体资源与在地伙伴，覆盖中东、亚太、欧洲、非洲与美洲，在迪拜规划的品牌，以同样的匠心、同样的故事、同样的标准抵达每一个市场。",
     "stats": [
       {
-        "value": 750,
+        "value": 1500,
         "suffix": "+",
         "label": "交付案例"
       },
       {
-        "value": 22,
+        "value": 37,
         "suffix": "",
         "label": "国家"
       },
       {
-        "value": 70,
+        "value": 71,
         "suffix": "",
         "label": "城市"
       }
@@ -262,7 +361,7 @@
   },
   "roster": {
     "label": "( 05 · 客户名录 )",
-    "heading": "45+ 品牌，一张网络。",
+    "heading": "45+ 品牌。\n一张网络。",
     "body": "银行、加密货币、电信、汽车、零售、快消、科技、政府。选择类别即可查看品牌。"
   },
   "voices": {
@@ -284,10 +383,10 @@
   "action": {
     "label": "( 07 · 开始 )",
     "headingLines": [
-      "让我们",
-      "创造光芒"
+      "让一切",
+      "动起来"
     ],
-    "body": "总部位于迪拜媒体城，业务覆盖 22 个国家。告诉我们你要发布什么、面向哪里，我们带来整个网络。",
+    "body": "总部位于迪拜媒体城，业务覆盖 37 个国家。告诉我们你要发布什么、面向哪里，我们带来整个网络。",
     "primaryCta": {
       "label": "开启合作",
       "href": "mailto:Enquiry@5thelementmea.com"

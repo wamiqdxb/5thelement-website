@@ -6,16 +6,12 @@
         "href": "#disciplines"
       },
       {
-        "label": "Work",
-        "href": "#work"
-      },
-      {
         "label": "Clients",
         "href": "#clients"
       },
       {
-        "label": "News",
-        "href": "/news"
+        "label": "Case Studies",
+        "href": "/case-studies"
       },
       {
         "label": "Contact Us",
@@ -33,8 +29,8 @@
             "href": "#disciplines"
           },
           {
-            "label": "Work",
-            "href": "#work"
+            "label": "Case Studies",
+            "href": "/case-studies"
           },
           {
             "label": "Clients",
@@ -55,7 +51,7 @@
           },
           {
             "label": "Global presence",
-            "href": "#work"
+            "href": "#global"
           }
         ]
       }

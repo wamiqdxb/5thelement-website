@@ -1,0 +1,1536 @@
+{
+  "label": "( دراسات الحالة )",
+  "heading": "إثبات!\nلا مجرد وعود",
+  "intro": "ثلاثة تخصصات، ومعيار واحد للإثبات: حملات الأداء، والاستحواذات الإعلانية، والتجهيزات التي تقف خلف الأرقام. اختر فئة لاستكشاف الأعمال.",
+  "categories": [
+    {
+      "id": "media-products",
+      "name": "المنتجات الإعلامية",
+      "tagline": "حملات أداء، تُقاس على النتائج المتفق عليها.",
+      "description": "حملات أداء عبر قطاعات البنوك والتقنية المالية والعملات الرقمية والتجزئة والألعاب والاتصالات، كل رقم نتيجة حقيقية منجزة من ملفنا التعريفي.",
+      "poster": "/assets/reel/media-products-v4.jpg"
+    },
+    {
+      "id": "ooh-dooh",
+      "name": "OOH / DOOH",
+      "tagline": "شوارع وشاشات وآفاق مدن، تُقاس بمعيار الإقبال.",
+      "description": "من أعمدة اليونيبول الفاخرة وواجهات المولات إلى استحواذات الجسور والمطارات وممرات المدن عبر أربع دول: إعلان خارجي يُخطَّط ويُشترى ويُقاس كما تُقاس الوسائط الإعلامية.",
+      "poster": "/assets/reel/tumi-xl.jpg"
+    },
+    {
+      "id": "brand-activations",
+      "name": "تفعيلات العلامة التجارية",
+      "tagline": "تجارب وبيئات وأفلام يعود إليها الناس.",
+      "description": "منصات عالمية واستحواذات إطلاق ومسرح تجزئة ووجهات موسمية وأفلام علامات تجارية: نبتكرها ونصنّعها وننفذها بفرق الإنتاج الخاصة بنا.",
+      "poster": "/assets/reel/g20-xl.jpg"
+    }
+  ],
+  "sectors": [
+    "البنوك",
+    "التمويل والتقنية المالية",
+    "العملات الرقمية والتداول",
+    "التجزئة والمطاعم",
+    "الألعاب",
+    "الاتصالات والتنقل"
+  ],
+  "items": [
+    {
+      "slug": "scb-priority-cashback",
+      "client": "Standard Chartered Bank",
+      "category": "media-products",
+      "sector": "البنوك",
+      "title": "بيع تقاطعي للكاش باك، بالتسعير على العميل المحتمل.",
+      "description": "امتياز Priority Cashback من SCB احتاج إلى بيع تقاطعي لبطاقات الائتمان والتأمين وقروض الرهن العقاري عبر حساب واحد، بقياس صارم على جودة العميل المحتمل.",
+      "objective": "CPL",
+      "market": "الإمارات العربية المتحدة",
+      "duration": "6 أسابيع",
+      "results": [
+        {
+          "value": "160",
+          "label": "عدد العملاء المحتملين"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/scb-priority-cashback.jpg"
+      }
+    },
+    {
+      "slug": "scb-priority-cashback-phase2",
+      "client": "Standard Chartered Bank",
+      "category": "media-products",
+      "sector": "البنوك",
+      "title": "Priority Cashback، المرحلة الثانية.",
+      "description": "موجة ثانية من حملة البيع التقاطعي لـ Priority Cashback، بتكرار نفس انضباط تكلفة العميل المحتمل (CPL) عبر بطاقات الائتمان والتأمين وقروض الرهن العقاري.",
+      "objective": "CPL",
+      "market": "الإمارات العربية المتحدة",
+      "duration": "6 أسابيع",
+      "results": [
+        {
+          "value": "165",
+          "label": "عدد العملاء المحتملين"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/scb-priority-cashback-phase2.jpg"
+      }
+    },
+    {
+      "slug": "scb-affluent",
+      "client": "Standard Chartered Bank",
+      "category": "media-products",
+      "sector": "البنوك",
+      "title": "استقطاب حسابات الشريحة الراقية، من فتح حساب واحد.",
+      "description": "سعى SCB إلى استقطاب عملاء Priority Cashback مباشرة من خلال فتح الحسابات الجارية، حملة مكثفة لأسبوع واحد قِيست على حسابات حقيقية تم فتحها.",
+      "objective": "فتح الحساب",
+      "market": "الإمارات العربية المتحدة",
+      "duration": "أسبوع واحد",
+      "results": [
+        {
+          "value": "165",
+          "label": "عدد العملاء المحتملين"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/scb-affluent.jpg"
+      }
+    },
+    {
+      "slug": "al-hilal-ahlan-onboarding",
+      "client": "Al Hilal Bank",
+      "category": "media-products",
+      "sector": "البنوك",
+      "title": "خدمات مصرفية إسلامية، تُفتح خلال أسبوع.",
+      "description": "وعد Ahlan من Al Hilal Bank بفتح حساب خلال دقائق، وكان على الحملة إثبات هذا الوعد على نطاق واسع، خلال سبعة أيام فقط.",
+      "objective": "فتح الحساب",
+      "market": "الإمارات العربية المتحدة",
+      "duration": "أسبوع واحد",
+      "results": [
+        {
+          "value": "250K+",
+          "label": "التثبيتات"
+        },
+        {
+          "value": "15K+",
+          "label": "الحسابات المفتوحة"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/al-hilal-ahlan-onboarding.jpg"
+      },
+      "logo": "/assets/work-logos/al-hilal.png"
+    },
+    {
+      "slug": "fab-mega-campaign",
+      "client": "FAB",
+      "category": "media-products",
+      "sector": "البنوك",
+      "title": "تكلفة العميل المحتمل المؤهل، على نطاق واسع.",
+      "description": "قروض شخصية بمعدلات تبدأ من 3.99% احتاجت إلى محرك أداء يثبت نفسه على أساس تكلفة العميل المحتمل المؤهل، لا الوصول فقط.",
+      "objective": "CPQL",
+      "market": "الإمارات العربية المتحدة",
+      "duration": "6 أسابيع",
+      "results": [
+        {
+          "value": "190K+",
+          "label": "مرات الظهور"
+        },
+        {
+          "value": "2K+",
+          "label": "النقرات"
+        },
+        {
+          "value": "0.3%",
+          "label": "معدل التحويل"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-mega-campaign.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "fab-e11-launch",
+      "client": "FAB",
+      "category": "media-products",
+      "sector": "البنوك",
+      "title": "بطاقة e-Dirham مميزة، أُطلقت بلا نقد.",
+      "description": "بطاقة e11 من FAB وعدت بمدفوعات بلا نقد وبلا بطاقات، وكان على حملة الإطلاق إثبات معدل تحويل أعلى بشكل ملموس من المعدل المعتاد للبنك.",
+      "objective": "CPQL",
+      "market": "الإمارات العربية المتحدة",
+      "duration": "6 أسابيع",
+      "results": [
+        {
+          "value": "804.5K+",
+          "label": "مرات الظهور"
+        },
+        {
+          "value": "2.2K+",
+          "label": "النقرات"
+        },
+        {
+          "value": "4.9%",
+          "label": "معدل التحويل"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-e11-launch.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "samba-back-to-school",
+      "client": "Samba Bank",
+      "category": "media-products",
+      "sector": "البنوك",
+      "title": "عرض قرض شخصي لموسم العودة للمدارس، بوصول وطني.",
+      "description": "احتاج عرض القرض الشخصي الموسمي من Samba إلى وصول وجودة عملاء محتملين في حملة واحدة، ملايين مرات الظهور تتحول إلى طلبات حقيقية.",
+      "objective": "CPL",
+      "market": "المملكة العربية السعودية",
+      "duration": "6 أسابيع",
+      "results": [
+        {
+          "value": "4M+",
+          "label": "مرات الظهور"
+        },
+        {
+          "value": "30K+",
+          "label": "النقرات"
+        },
+        {
+          "value": "0.5%",
+          "label": "معدل التحويل"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/samba-back-to-school.jpg"
+      }
+    },
+    {
+      "slug": "hsbc-3-product-offer",
+      "client": "HSBC",
+      "category": "media-products",
+      "sector": "البنوك",
+      "title": "ثلاثة منتجات، عرض واحد، قمع تحويل واحد.",
+      "description": "احتاجت باقة القرض الشخصي وبطاقة الكاش باك من HSBC إلى معدل نقر يتجاوز المعدل المرجعي قبل أن تحقق حجم العملاء المحتملين الذي أراده البنك.",
+      "objective": "CPL",
+      "market": "قطر",
+      "duration": "6 أسابيع",
+      "results": [
+        {
+          "value": "2.7M+",
+          "label": "مرات الظهور"
+        },
+        {
+          "value": "0.42%",
+          "label": "CTR"
+        },
+        {
+          "value": "2.38%",
+          "label": "معدل التحويل"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/hsbc-3-product-offer.jpg"
+      }
+    },
+    {
+      "slug": "hsbc-cashback-credit-card",
+      "client": "HSBC",
+      "category": "media-products",
+      "sector": "البنوك",
+      "title": "كاش باك بلا حدود، بمعيار التحويل.",
+      "description": "بلا رسوم انضمام وبلا حاجة لاسترداد النقاط، احتاجت بطاقة الكاش باك من HSBC إلى معدل تحويل يتجاوز المعدل المرجعي الخاص بالبنك.",
+      "objective": "CPL",
+      "market": "الإمارات العربية المتحدة",
+      "duration": "6 أسابيع",
+      "results": [
+        {
+          "value": "395K+",
+          "label": "مرات الظهور"
+        },
+        {
+          "value": "0.14%",
+          "label": "CTR"
+        },
+        {
+          "value": "7.17%",
+          "label": "معدل التحويل"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/hsbc-cashback-credit-card.jpg"
+      }
+    },
+    {
+      "slug": "meem-bank-lead-gen",
+      "client": "Meem Bank",
+      "category": "media-products",
+      "sector": "البنوك",
+      "title": "برنامج تقسيط، حقق عملاء محتملين تجاوزوا الخطة.",
+      "description": "برنامج As'hal للتقسيط من Meem مكّن العملاء من تحويل مشترياتهم إلى خطط سداد تبدأ بدون فوائد ولمدة تصل إلى 24 شهراً، وتجاوزت حملة توليد العملاء المحتملين هدفها المحدد بنسبة 4.73%.",
+      "objective": "CPL",
+      "market": "المملكة العربية السعودية",
+      "duration": "شهر واحد",
+      "results": [
+        {
+          "value": "391,371",
+          "label": "مرات الظهور"
+        },
+        {
+          "value": "7,188",
+          "label": "النقرات"
+        },
+        {
+          "value": "155",
+          "label": "عدد العملاء المحتملين"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/meem-bank-lead-gen.jpg"
+      }
+    },
+    {
+      "slug": "al-hilal-digital",
+      "client": "Al Hilal Bank",
+      "category": "media-products",
+      "sector": "البنوك",
+      "title": "تطبيق نمط حياة شامل، بفتح حسابات على نطاق واسع.",
+      "description": "أعاد Al Hilal تصور نفسه كتطبيق شامل لنمط الحياة، وكان على الحملة تحقيق تسجيلات وحسابات حقيقية مفتوحة، لا مجرد تحميلات.",
+      "objective": "التسجيل وفتح الحساب",
+      "market": "الإمارات العربية المتحدة",
+      "duration": "مستمر",
+      "results": [
+        {
+          "value": "70K+",
+          "label": "التسجيلات"
+        },
+        {
+          "value": "25K+",
+          "label": "الحسابات المفتوحة"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/al-hilal-digital.jpg"
+      },
+      "logo": "/assets/work-logos/al-hilal.png"
+    },
+    {
+      "slug": "mashreq-neo",
+      "client": "Mashreq Neo",
+      "category": "media-products",
+      "sector": "البنوك",
+      "title": "أول بنك بلا فروع في الإمارات، يُفتح عبر الجوال.",
+      "description": "احتاجت الخدمات المصرفية المخصصة للهواتف الذكية من MashreqNeo إلى إثبات أن الحساب البنكي بلا فروع يمكن أن يُفتح على نطاق واسع وحقيقي.",
+      "objective": "فتح الحسابات",
+      "market": "الإمارات العربية المتحدة",
+      "duration": "شهران",
+      "results": [
+        {
+          "value": "7K+",
+          "label": "التسجيلات"
+        },
+        {
+          "value": "500+",
+          "label": "الحسابات المفتوحة"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/mashreq-neo.jpg"
+      },
+      "logo": "/assets/clients/mashreq.png"
+    },
+    {
+      "slug": "fab-app",
+      "client": "FAB",
+      "category": "media-products",
+      "sector": "البنوك",
+      "title": "البنك، بين يديك.",
+      "description": "احتاج تطبيق FAB Mobile إلى تثبيتات تتجاوز الهدف المحدد من العميل، لا أن تكتفي بتحقيقه فقط.",
+      "objective": "التثبيتات",
+      "market": "الإمارات العربية المتحدة",
+      "duration": "مستمر",
+      "results": [
+        {
+          "value": "30K+",
+          "label": "التثبيتات"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-app.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "fab-dubai-first",
+      "client": "FAB · Dubai First",
+      "category": "media-products",
+      "sector": "البنوك",
+      "title": "بنك يعتمد الجوال أولاً، باستقطاب سلس.",
+      "description": "تجربة Dubai First التي تُعطي الأولوية للجوال، الإنفاق والمكافآت وكشوف الحساب في تطبيق واحد، احتاجت إلى رحلة استقطاب رقمية سلسة تثبت نفسها من خلال التثبيتات.",
+      "objective": "التثبيتات",
+      "market": "الإمارات العربية المتحدة",
+      "duration": "مستمر",
+      "results": [
+        {
+          "value": "15K+",
+          "label": "التثبيتات"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-dubai-first.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "adcb-hayyak",
+      "client": "ADCB Hayyak",
+      "category": "media-products",
+      "sector": "البنوك",
+      "title": "خدمات مصرفية، تُفتح خلال دقائق، وعلى نطاق واسع.",
+      "description": "سواء كان موظفاً أو صاحب عمل حر أو ربة منزل، وعد ADCB Hayyak بعلاقة مصرفية تبدأ خلال دقائق. وكان على الحملة إثبات أن التثبيتات تتحول إلى حسابات حقيقية.",
+      "objective": "التثبيتات",
+      "market": "الإمارات العربية المتحدة",
+      "duration": "مستمر",
+      "results": [
+        {
+          "value": "30K+",
+          "label": "التثبيتات"
+        },
+        {
+          "value": "5K+",
+          "label": "الحسابات المفتوحة"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/adcb-hayyak.jpg"
+      }
+    },
+    {
+      "slug": "yap-digital",
+      "client": "YAP",
+      "category": "media-products",
+      "sector": "البنوك",
+      "title": "خدمات مصرفية رقمية، بتسجيل خلال 30 ثانية.",
+      "description": "وعد YAP، بلا رسوم خفية، بلا حد أدنى للرصيد، وتسجيل خلال 30 ثانية، احتاج إلى قمع تحويل يصل بالعميل حتى إتمام التحقق من الهوية (KYC).",
+      "objective": "التثبيتات وKYC",
+      "market": "الإمارات العربية المتحدة",
+      "duration": "، ",
+      "results": [
+        {
+          "value": "95K+",
+          "label": "التثبيتات"
+        },
+        {
+          "value": "10K+",
+          "label": "التسجيلات"
+        },
+        {
+          "value": "4K+",
+          "label": "إتمام KYC"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/yap-digital.jpg"
+      }
+    },
+    {
+      "slug": "stc-pay",
+      "client": "STC Pay",
+      "category": "media-products",
+      "sector": "التمويل والتقنية المالية",
+      "title": "محفظة رقمية، تدفع مليون معاملة.",
+      "description": "احتاجت محفظة STC Pay الآمنة والمتكاملة إلى تجاوز توقعات بأكثر من مليون تفاعل داخل التطبيق عبر التحويلات المحلية والدولية.",
+      "objective": "أكثر من مليون تفاعل داخل التطبيق",
+      "market": "المملكة العربية السعودية",
+      "duration": "مستمر",
+      "results": [
+        {
+          "value": "250K+",
+          "label": "التثبيتات"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/stc-pay.jpg"
+      },
+      "logo": "/assets/clients/stc.png"
+    },
+    {
+      "slug": "mobily-pay",
+      "client": "Mobily Pay",
+      "category": "media-products",
+      "sector": "التمويل والتقنية المالية",
+      "title": "مدفوعات يومية، من تطبيق واحد.",
+      "description": "قدّم Mobily Pay نفسه كالوجهة الأولى للمعاملات اليومية والتحويلات الدولية، وقِيست الحملة فقط على أساس تثبيتات التطبيق.",
+      "objective": "تثبيتات التطبيق",
+      "market": "المملكة العربية السعودية",
+      "duration": "مستمر",
+      "results": [
+        {
+          "value": "55K+",
+          "label": "التثبيتات"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/mobily-pay.jpg"
+      }
+    },
+    {
+      "slug": "e-money-etisalat",
+      "client": "e& money",
+      "category": "media-products",
+      "sector": "التمويل والتقنية المالية",
+      "title": "أول محفظة رقمية مرخّصة في الإمارات، على نطاق واسع.",
+      "description": "احتاجت e& money، الذراع المالية التقنية لـ e& life، إلى تثبيتات محسّنة لزيادة التحويل، إذ كان على أول محفظة رقمية مرخّصة من المصرف المركزي الإماراتي تجاوز معدل تحويل مرجعي.",
+      "objective": "تثبيتات التطبيق، محسّنة لزيادة التحويل",
+      "market": "الإمارات العربية المتحدة",
+      "duration": "مستمر",
+      "results": [
+        {
+          "value": "100K+",
+          "label": "التثبيتات"
+        },
+        {
+          "value": "35%",
+          "label": "ارتفاع معدل التحويل"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/e-money-etisalat.jpg"
+      }
+    },
+    {
+      "slug": "urpay",
+      "client": "Urpay",
+      "category": "media-products",
+      "sector": "التمويل والتقنية المالية",
+      "title": "محفظة رقمية، مصممة لحياتك اليومية.",
+      "description": "احتاجت مجموعة الخدمات المالية وطرق الدفع المتنوعة من Urpay إلى تثبيتات تتحول فعلياً، لا أن تُحمَّل فقط.",
+      "objective": "تثبيتات التطبيق، محسّنة لزيادة التحويل",
+      "market": "المملكة العربية السعودية",
+      "duration": "3 أشهر",
+      "results": [
+        {
+          "value": "50K+",
+          "label": "التثبيتات"
+        },
+        {
+          "value": "30%",
+          "label": "ارتفاع معدل التحويل"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/urpay.jpg"
+      }
+    },
+    {
+      "slug": "western-union-registrations",
+      "client": "Western Union",
+      "category": "media-products",
+      "sector": "البنوك",
+      "title": "أسعار أفضل، بحملة واحدة في أربعة أسواق.",
+      "description": "وعد تطبيق Western Union بأسعار صرف ورسوم أفضل من التحويل عبر البنك، حملة تسجيلات نُفذت في آنٍ واحد عبر أربعة أسواق.",
+      "objective": "CPL",
+      "market": "الكويت وقطر والمملكة العربية السعودية والإمارات",
+      "duration": "6 أسابيع",
+      "results": [
+        {
+          "value": "440",
+          "label": "عدد العملاء المحتملين"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/western-union-registrations.jpg"
+      }
+    },
+    {
+      "slug": "western-union-fintech",
+      "client": "Western Union",
+      "category": "media-products",
+      "sector": "التمويل والتقنية المالية",
+      "title": "تسجيلات، تجاوزت المعدل المرجعي.",
+      "description": "استكمالاً لوعد Western Union بأسعار أفضل، قِيست هذه الموجة على أساس تكلفة التسجيل، وتجاوزت المعدل المرجعي المتفق عليه.",
+      "objective": "CPR",
+      "market": "الكويت وقطر والمملكة العربية السعودية والإمارات",
+      "duration": "مستمر",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "التسجيلات"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/western-union-fintech.jpg"
+      }
+    },
+    {
+      "slug": "tamam",
+      "client": "Tamam",
+      "category": "media-products",
+      "sector": "التمويل والتقنية المالية",
+      "title": "تمويل أصغر متوافق مع الشريعة، مصمم لزيادة التسجيلات.",
+      "description": "احتاج منتج التمويل الأصغر المتوافق مع التورّق من Tamam إلى حجم تسجيلات يتحول إلى طلبات قروض حقيقية، لا مجرد فتح للتطبيق.",
+      "objective": "التسجيلات",
+      "market": "المملكة العربية السعودية",
+      "duration": "مستمر",
+      "results": [
+        {
+          "value": "40K+",
+          "label": "التسجيلات"
+        },
+        {
+          "value": "15%",
+          "label": "التحويل إلى قروض"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/tamam.jpg"
+      }
+    },
+    {
+      "slug": "amana-capital-demo",
+      "client": "Amana Capital",
+      "category": "media-products",
+      "sector": "العملات الرقمية والتداول",
+      "title": "حساب تجريبي، تحوّل إلى قناة عملاء محتملين حقيقية.",
+      "description": "احتاج عرض الحساب التجريبي من Amana Capital إلى إثبات توليد عملاء محتملين قبل أن يخصص العميل ميزانية إضافية لحملة الحساب الحقيقي.",
+      "objective": "التسجيل عبر النموذج",
+      "market": "دول الخليج",
+      "duration": "4 أشهر",
+      "results": [
+        {
+          "value": "350+",
+          "label": "العملاء المحتملون"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/amana-capital-demo.jpg"
+      }
+    },
+    {
+      "slug": "amana-capital-real",
+      "client": "Amana Capital",
+      "category": "media-products",
+      "sector": "العملات الرقمية والتداول",
+      "title": "من التجربة إلى حسابات التداول الحقيقية.",
+      "description": "حملة المتابعة لمنصة التداول الحقيقي من Amana Capital، عملات أجنبية وعملات رقمية وسلع ومؤشرات أسهم، بُنيت على حجم العملاء المحتملين من الموجة التجريبية.",
+      "objective": "التسجيل عبر النموذج",
+      "market": "دول الخليج",
+      "duration": "4 أشهر",
+      "results": [
+        {
+          "value": "400+",
+          "label": "العملاء المحتملون"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/amana-capital-real.jpg"
+      }
+    },
+    {
+      "slug": "alvexo",
+      "client": "Alvexo",
+      "category": "media-products",
+      "sector": "العملات الرقمية والتداول",
+      "title": "تنفيذ سلس، بمعيار التسجيلات.",
+      "description": "احتاجت منصة التداول Alvexo إلى تسجيلات عبر نموذج في ثلاثة أسواق في آنٍ واحد، بقياس يعتمد على حجم العملاء المحتملين فقط.",
+      "objective": "التسجيل عبر النموذج",
+      "market": "الإمارات والكويت وقطر",
+      "duration": "شهران",
+      "results": [
+        {
+          "value": "150+",
+          "label": "العملاء المحتملون"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/alvexo.jpg"
+      }
+    },
+    {
+      "slug": "gulf-trader",
+      "client": "Gulf Trader",
+      "category": "media-products",
+      "sector": "العملات الرقمية والتداول",
+      "title": "فرصة ربح يومية، بمعيار التسجيلات.",
+      "description": "احتاج وعد Gulf Trader بإمكانية ربح يومي إلى حملة توليد عملاء محتملين تثبت حجم تسجيلات حقيقي في سوق واحد.",
+      "objective": "التسجيل عبر النموذج",
+      "market": "قطر",
+      "duration": "شهر واحد",
+      "results": [
+        {
+          "value": "100+",
+          "label": "العملاء المحتملون"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/gulf-trader.jpg"
+      }
+    },
+    {
+      "slug": "cfi",
+      "client": "CFI",
+      "category": "media-products",
+      "sector": "العملات الرقمية والتداول",
+      "title": "منصة تداول بلا عمولة، بمعيار الثقة.",
+      "description": "احتاجت منصة CFI الخالية من العمولات، والمدعومة بأسماء معروفة في القطاع، إلى تسجيلات عبر منطقتين خلال شهر واحد.",
+      "objective": "التسجيل عبر النموذج",
+      "market": "دول الخليج والشرق الأوسط وشمال أفريقيا",
+      "duration": "شهر واحد",
+      "results": [
+        {
+          "value": "400+",
+          "label": "العملاء المحتملون"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/cfi.jpg"
+      }
+    },
+    {
+      "slug": "evest",
+      "client": "Evest",
+      "category": "media-products",
+      "sector": "العملات الرقمية والتداول",
+      "title": "إيداعات أولى، بسرعة تنفيذ.",
+      "description": "احتاجت منصة التداول Evest إلى إيداعات أولى حقيقية، لا مجرد تسجيلات، عبر سوقين خلال ستة أسابيع.",
+      "objective": "الإيداعات الأولى",
+      "market": "الإمارات والمملكة العربية السعودية",
+      "duration": "6 أسابيع",
+      "results": [
+        {
+          "value": "100+",
+          "label": "الإيداعات الأولى"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/evest.jpg"
+      }
+    },
+    {
+      "slug": "m2-crypto-installs",
+      "client": "M2",
+      "category": "media-products",
+      "sector": "العملات الرقمية والتداول",
+      "title": "تثبيتات عالمية، مصممة وصولاً إلى KYC.",
+      "description": "احتاجت منصة تداول العملات الرقمية M2 إلى أكثر من مجرد تثبيتات، إذ كان على قمع التحويل أن يصل إلى التسجيل والإيداع الأول، عالمياً.",
+      "objective": "تثبيتات التطبيق + الإيداعات الأولى",
+      "market": "عالمياً",
+      "duration": "شهر واحد",
+      "results": [
+        {
+          "value": "22K",
+          "label": "تثبيتات التطبيق"
+        },
+        {
+          "value": "7K+",
+          "label": "التسجيلات"
+        },
+        {
+          "value": "357",
+          "label": "الإيداعات الأولى"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/m2-crypto-installs.jpg"
+      }
+    },
+    {
+      "slug": "coinmena",
+      "client": "CoinMENA",
+      "category": "media-products",
+      "sector": "العملات الرقمية والتداول",
+      "title": "بيع وشراء العملات الرقمية، بعملتك المحلية.",
+      "description": "احتاجت منصة CoinMENA لتبادل العملات الرقمية بالعملة المحلية إلى إثبات الإيداعات الأولى على مدى حملة استمرت أربعة أشهر.",
+      "objective": "تثبيتات التطبيق + الإيداعات الأولى",
+      "market": "الإمارات العربية المتحدة",
+      "duration": "4 أشهر",
+      "results": [
+        {
+          "value": "300+",
+          "label": "الإيداعات الأولى"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/coinmena.jpg"
+      }
+    },
+    {
+      "slug": "binance-gcc-installs",
+      "client": "Binance",
+      "category": "media-products",
+      "sector": "العملات الرقمية والتداول",
+      "title": "أكبر منصة تداول في العالم، بمعيار الثقة.",
+      "description": "احتاج دفع Binance في دول الخليج إلى تحويل ثقة العلامة التجارية، شراء وبيع وتخزين Bitcoin وEthereum وغيرها، إلى تثبيتات حقيقية وبسرعة.",
+      "objective": "تثبيتات التطبيق",
+      "market": "دول الخليج",
+      "duration": "شهر واحد",
+      "results": [
+        {
+          "value": "25K+",
+          "label": "التثبيتات"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/binance-gcc-installs.jpg"
+      },
+      "logo": "/assets/clients/binance.png"
+    },
+    {
+      "slug": "redtag-footfall",
+      "client": "RedTag",
+      "category": "media-products",
+      "sector": "التجزئة والمطاعم",
+      "title": "زيارات ميدانية للمتجر، بالاستهداف الجغرافي.",
+      "description": "استخدمت حملة الإقبال على المتجر لـ RedTag استهدافاً جغرافياً للجمهور لاستقطاب شرائح عملاء المنافسين وتحقيق زيارات حقيقية للمتجر، خلال عشرة أيام فقط.",
+      "objective": "الإقبال على المتجر",
+      "market": "الإمارات العربية المتحدة",
+      "duration": "10 أيام",
+      "results": [
+        {
+          "value": "58K+",
+          "label": "زيارات المتجر"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/redtag-footfall.jpg"
+      }
+    },
+    {
+      "slug": "carrefour-footfall",
+      "client": "Carrefour",
+      "category": "media-products",
+      "sector": "التجزئة والمطاعم",
+      "title": "إقبال عملاء المنافسين، محوّل على نطاق واسع.",
+      "description": "استخدمت حملة الإقبال على المتجر لـ Carrefour في عجمان والفجيرة نفس أسلوب الاستهداف الجغرافي لجذب شرائح عملاء المنافسين إلى المتجر.",
+      "objective": "الوعي بالعلامة، محسّن لزيادة الإقبال على المتجر",
+      "market": "الإمارات: عجمان – الفجيرة",
+      "duration": "6 أسابيع",
+      "results": [
+        {
+          "value": "68K+",
+          "label": "زيارات المتجر"
+        },
+        {
+          "value": "3.6M+",
+          "label": "مرات الظهور"
+        },
+        {
+          "value": "1.1M+",
+          "label": "الوصول"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/carrefour-footfall.jpg"
+      }
+    },
+    {
+      "slug": "sephora-footfall",
+      "client": "Sephora",
+      "category": "media-products",
+      "sector": "التجزئة والمطاعم",
+      "title": "إقبال على متاجر التجميل، مدفوع بالاستهداف الجغرافي.",
+      "description": "أثبتت حملة الإقبال على المتجر لـ Sephora في عجمان والفجيرة تحقيق زيارات حقيقية للمتجر من جمهور رقمي مستهدف جغرافياً.",
+      "objective": "الوعي بالعلامة، محسّن لزيادة الإقبال على المتجر",
+      "market": "الإمارات: عجمان – الفجيرة",
+      "duration": "3 أسابيع",
+      "results": [
+        {
+          "value": "1.2M+",
+          "label": "الأجهزة الفريدة التي تم الوصول إليها"
+        },
+        {
+          "value": "29K+",
+          "label": "النقرات"
+        },
+        {
+          "value": "1K+",
+          "label": "زيارات المتجر"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/sephora-footfall.jpg"
+      }
+    },
+    {
+      "slug": "hardees-app",
+      "client": "Hardee's",
+      "category": "media-products",
+      "sector": "التجزئة والمطاعم",
+      "title": "طلب الطعام أونلاين، بحماس متجدد.",
+      "description": "احتاج Hardee's إلى حملة لتطبيق التوصيل تحرك الحجم والمستخدمين المولّدين للإيرادات معاً، لا مجرد تثبيتات شكلية.",
+      "objective": "التثبيتات",
+      "market": "المملكة العربية السعودية",
+      "duration": "مستمر",
+      "results": [
+        {
+          "value": "20K+",
+          "label": "الطلبات"
+        },
+        {
+          "value": "4.2M",
+          "label": "مرات الظهور"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/hardees-app.jpg"
+      },
+      "logo": "/assets/clients/hardees.png"
+    },
+    {
+      "slug": "camel-dash-game",
+      "client": "Camel Dash",
+      "category": "media-products",
+      "sector": "الألعاب",
+      "title": "سباق في الصحراء، يحقق تثبيتات تتجاوز المعدل المرجعي.",
+      "description": "احتاجت لعبة سباق العقبات Camel Dash إلى حملة تثبيتات تتجاوز المعدلات المرجعية للتسجيل عبر دول الخليج.",
+      "objective": "التثبيتات",
+      "market": "دول الخليج",
+      "duration": "شهران",
+      "results": [
+        {
+          "value": "9K+",
+          "label": "التثبيتات"
+        },
+        {
+          "value": "20%",
+          "label": "معدل التحويل"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/camel-dash-game.jpg"
+      }
+    },
+    {
+      "slug": "stc-play",
+      "client": "STC Play",
+      "category": "media-products",
+      "sector": "الألعاب",
+      "title": "تطبيق ألعاب شامل، لكل الفرق.",
+      "description": "احتاجت منصة المشجعين واللاعبين STC Play إلى تثبيتات تتحول إلى تفاعل حقيقي، لا مجرد تحميلات.",
+      "objective": "التثبيتات، محسّنة لزيادة التحويل",
+      "market": "المملكة العربية السعودية",
+      "duration": "شهران",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "التثبيتات"
+        },
+        {
+          "value": "20%",
+          "label": "معدل التحويل"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/stc-play.jpg"
+      },
+      "logo": "/assets/clients/stc.png"
+    },
+    {
+      "slug": "vov-gaming",
+      "client": "VOV Gaming",
+      "category": "media-products",
+      "sector": "الألعاب",
+      "title": "مبادرة ألعاب جديدة، تدفع نحو الشراء داخل التطبيق.",
+      "description": "احتاجت منصة VOV للاعبين والمطورين والحالمين في أنحاء المملكة العربية السعودية إلى تثبيتات تتحول إلى مستخدمين مدفوعين.",
+      "objective": "التثبيتات، محسّنة لزيادة الشراء",
+      "market": "المملكة العربية السعودية",
+      "duration": "مستمر",
+      "results": [
+        {
+          "value": "5K+",
+          "label": "التثبيتات"
+        },
+        {
+          "value": "30%",
+          "label": "التحويل إلى عملية شراء"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/vov-gaming.jpg"
+      }
+    },
+    {
+      "slug": "boomer-fan-engagement",
+      "client": "Boomer",
+      "category": "media-products",
+      "sector": "الألعاب",
+      "title": "تفاعل الجماهير، تحوّل إلى مستخدمين مدفوعين.",
+      "description": "احتاج تطبيق Boomer11 المميز للتفاعل مع الجماهير إلى تثبيتات تتحول إلى مشتريات داخل التطبيق، عبر منطقتي الشرق الأوسط وشمال أفريقيا ودول الخليج.",
+      "objective": "التثبيتات، محسّنة لزيادة الشراء",
+      "market": "عالمياً",
+      "duration": "شهران",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "التثبيتات"
+        },
+        {
+          "value": "20%",
+          "label": "التحويل إلى عملية شراء"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/boomer-fan-engagement.jpg"
+      }
+    },
+    {
+      "slug": "my-stc-app",
+      "client": "My STC",
+      "category": "media-products",
+      "sector": "الاتصالات والتنقل",
+      "title": "تطبيق اتصالات، يتجاوز معايير جودته الخاصة.",
+      "description": "احتاج تطبيق My STC للتحكم بالحساب إلى تجاوز مؤشرات جودة التطبيق الخاصة بـ STC، لا مجرد بلوغ رقم تثبيتات معين.",
+      "objective": "التثبيتات",
+      "market": "المملكة العربية السعودية",
+      "duration": "شهر واحد",
+      "results": [
+        {
+          "value": "5K+",
+          "label": "التثبيتات"
+        },
+        {
+          "value": "34K",
+          "label": "النقرات"
+        },
+        {
+          "value": "15%",
+          "label": "معدل التحويل"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/my-stc-app.jpg"
+      },
+      "logo": "/assets/clients/stc.png"
+    },
+    {
+      "slug": "mobily-app",
+      "client": "Mobily",
+      "category": "media-products",
+      "sector": "الاتصالات والتنقل",
+      "title": "تحكم كامل بالحساب، بمعدل تحويل 6.5%.",
+      "description": "احتاج تطبيق Mobily الجديد كلياً إلى تحسين يومي وتتبع دقيق على مستوى البكسل لتجاوز هدف التثبيتات المحدد، لا مجرد بلوغه.",
+      "objective": "التثبيتات",
+      "market": "المملكة العربية السعودية",
+      "duration": "شهر واحد",
+      "results": [
+        {
+          "value": "4K+",
+          "label": "التثبيتات"
+        },
+        {
+          "value": "65K",
+          "label": "النقرات"
+        },
+        {
+          "value": "3%",
+          "label": "CTR"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/mobily-app.jpg"
+      }
+    },
+    {
+      "slug": "etisalat-swyp",
+      "client": "Etisalat · Swyp",
+      "category": "media-products",
+      "sector": "الاتصالات والتنقل",
+      "title": "بيانات تواصل اجتماعي وخصومات، بمعيار معدل النقر.",
+      "description": "احتاجت باقة Swyp لبيانات التواصل الاجتماعي وقسائم المطاعم والواي فاي المجاني إلى حملة تثبت نفسها من خلال معدل النقر، لا مرات الظهور فقط.",
+      "objective": "التثبيتات",
+      "market": "الإمارات العربية المتحدة",
+      "duration": "شهران",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "التثبيتات"
+        },
+        {
+          "value": "10%",
+          "label": "CTR"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/etisalat-swyp.jpg"
+      }
+    },
+    {
+      "slug": "zain-iraq-app",
+      "client": "Zain Iraq",
+      "category": "media-products",
+      "sector": "الاتصالات والتنقل",
+      "title": "إدارة خطك بالكامل، من تطبيق واحد.",
+      "description": "احتاج تطبيق إدارة الحساب من Zain Iraq، إعادة الشحن، عرض الفاتورة، تحويل الرصيد، إلى إثبات التثبيتات على مدى حملة استمرت شهرين.",
+      "objective": "التثبيتات",
+      "market": "العراق",
+      "duration": "شهران",
+      "results": [
+        {
+          "value": "70K+",
+          "label": "التثبيتات"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/zain-iraq-app.jpg"
+      }
+    },
+    {
+      "slug": "redbull-mobile",
+      "client": "RedBull Mobile",
+      "category": "media-products",
+      "sector": "الاتصالات والتنقل",
+      "title": "تجربة جوال جديدة، بمعيار التسجيلات.",
+      "description": "احتاج إطلاق RedBull Mobile في المملكة العربية السعودية إلى طلبات شرائح وباقات حقيقية تدعم طاقة العلامة التجارية، بقياس مستمر.",
+      "objective": "طلبات الشرائح والباقات",
+      "market": "المملكة العربية السعودية",
+      "duration": "مستمر",
+      "results": [
+        {
+          "value": "25K+",
+          "label": "التسجيلات وطلبات الشرائح"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/redbull-mobile.jpg"
+      }
+    },
+    {
+      "slug": "oodi-app",
+      "client": "Oodi",
+      "category": "media-products",
+      "sector": "الاتصالات والتنقل",
+      "title": "شبكة رقمية بالكامل، بمعيار طلبات الشرائح.",
+      "description": "احتاجت خدمة نمط الحياة من Oodi، المبنية على شبكة Zain 4.5G+، إلى طلبات شرائح اتصال حقيقية في أنحاء العراق، لا مجرد فتح للتطبيق.",
+      "objective": "طلبات شرائح الاتصال",
+      "market": "العراق",
+      "duration": "3 أشهر",
+      "results": [
+        {
+          "value": "15K+",
+          "label": "الطلبات"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/oodi-app.jpg"
+      }
+    },
+    {
+      "slug": "bolt-app",
+      "client": "Bolt",
+      "category": "media-products",
+      "sector": "الاتصالات والتنقل",
+      "title": "طلب المشاوير، محسّن لأول رحلة.",
+      "description": "احتاج تطبيق Bolt للمشاوير منخفضة التكلفة إلى تثبيتات تتحول بالكامل إلى أول رحلة محجوزة، لا مجرد تحميل.",
+      "objective": "التثبيتات، محسّنة لأول رحلة",
+      "market": "المملكة العربية السعودية",
+      "duration": "مستمر",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "التثبيتات"
+        },
+        {
+          "value": "2K+",
+          "label": "أول الرحلات"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/bolt-app.jpg"
+      }
+    },
+    {
+      "slug": "careem-ride-hailing",
+      "client": "Careem",
+      "category": "media-products",
+      "sector": "الاتصالات والتنقل",
+      "title": "أول الرحلات، مصممة بمقاييس الانتباه.",
+      "description": "احتاج Careem إلى زيادة أول الرحلات عبر ثلاثة أسواق في آنٍ واحد، واستخدمت الحملة استهدافاً قائماً على الانتباه لتحقيق مؤشرات الأداء المحددة.",
+      "objective": "حملة طلب المشاوير",
+      "market": "العراق والأردن ومصر",
+      "duration": "مستمر",
+      "results": [
+        {
+          "value": "50K+",
+          "label": "الرحلات"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/careem-ride-hailing.jpg"
+      }
+    },
+    {
+      "slug": "ekar-carshare",
+      "client": "ekar",
+      "category": "media-products",
+      "sector": "الاتصالات والتنقل",
+      "title": "أسرع خدمة مشاركة سيارات نمواً في الشرق الأوسط، بالحجز من الجوال.",
+      "description": "كان على قمع تسجيل ekar أن يصل بالكامل إلى أول رحلة محجوزة، لا أن يتوقف عند التثبيت.",
+      "objective": "التسجيلات، محسّنة لأول رحلة",
+      "market": "المملكة العربية السعودية",
+      "duration": "مستمر",
+      "results": [
+        {
+          "value": "150K+",
+          "label": "التثبيتات"
+        },
+        {
+          "value": "4K+",
+          "label": "التسجيلات"
+        },
+        {
+          "value": "1K+",
+          "label": "أول الرحلات"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/ekar-carshare.jpg"
+      }
+    },
+    {
+      "slug": "tumi-dooh-network",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "الاستحواذ، شاشة تلو الأخرى.",
+      "description": "حملة الإعلان الخارجي الرقمي خلف إطلاق Alpha Bravo، مواضع فاخرة كبيرة الحجم تتابعت عبر المولات وبيئات المكوث الطويل، خُطط لها وقِيست كوسيلة إعلامية، لا كديكور.",
+      "objective": "DOOH",
+      "market": "الإمارات العربية المتحدة",
+      "results": [
+        {
+          "value": "بريميوم",
+          "label": "شبكة DOOH كبيرة الحجم"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/ooh-dooh-v3.mp4",
+        "poster": "/assets/reel/ooh-dooh-v3.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "tumi-dubai-mall",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "داون تاون، مضاء بـ TUMI.",
+      "description": "حملة Alpha Bravo على الواجهة الرقمية الأيقونية لدبي مول: DOOH فاخر كبير الحجم في قلب داون تاون، بتوقيت مضبوط على ذروة الإقبال المسائي في المنطقة.",
+      "objective": "DOOH",
+      "market": "الإمارات: داون تاون دبي",
+      "media": {
+        "poster": "/assets/case-studies/tumi-dubai-mall.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "tumi-szr-business-bay",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "شارع الشيخ زايد، تحت الاستحواذ.",
+      "description": "مواضع رقمية كبيرة الحجم على امتداد شارع الشيخ زايد والخليج التجاري، الممر المروري الأكثر كثافة في المدينة، تضع الحملة أمام أعين المتنقلين يومياً على نطاق واسع.",
+      "objective": "DOOH",
+      "market": "الإمارات: دبي",
+      "media": {
+        "poster": "/assets/case-studies/tumi-szr-business-bay.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "tumi-jbr",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "جسر على الواجهة البحرية، تحوّل إلى لوحة إعلانية.",
+      "description": "استحواذ كامل بلافتة إعلانية على جسر في جي بي آر لحملة TUMI x Bullet Train: تصميم إبداعي ثنائي اللغة فوق أحد أكثر الممرات الترفيهية ازدحاماً في دبي.",
+      "objective": "استحواذ OOH",
+      "market": "الإمارات: جي بي آر",
+      "media": {
+        "poster": "/assets/case-studies/tumi-jbr.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "samsonite-triple-crown",
+      "client": "Samsonite",
+      "category": "ooh-dooh",
+      "title": "التاج الثلاثي، محسوم.",
+      "description": "Samsonite على أفخم مواقع DOOH في شارع الشيخ زايد: أعمدة يونيبول التاج الثلاثي، ثلاث واجهات فاخرة متتالية على شريان المدينة الأبرز.",
+      "objective": "DOOH فاخر",
+      "market": "الإمارات: دبي",
+      "results": [
+        {
+          "value": "التاج الثلاثي",
+          "label": "أعمدة يونيبول فاخرة على شارع الشيخ زايد"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/samsonite-triple-crown.jpg"
+      },
+      "logo": "/assets/clients/samsonite.png"
+    },
+    {
+      "slug": "emirates-munich",
+      "client": "Emirates",
+      "category": "ooh-dooh",
+      "title": "الوفود، استُقبلت فور الهبوط.",
+      "description": "بناء الوعي لدى الوفود المشاركة في حدث ميونخ اللوجستي: استُهدفت الموجة جغرافياً حول Cargo Village وأبرز المولات في محيطها، إعلان خارجي بدقة عالية في لحظة سفر أعمال.",
+      "objective": "DOOH مستهدف جغرافياً",
+      "market": "ألمانيا: ميونخ",
+      "media": {
+        "poster": "/assets/case-studies/emirates-munich.jpg"
+      },
+      "logo": "/assets/clients/emirates.png"
+    },
+    {
+      "slug": "aldar-london",
+      "client": "Aldar Properties",
+      "category": "ooh-dooh",
+      "title": "جزيرة ياس، تُباع على طرقات لندن.",
+      "description": "زخم ووعي حول مشاريع Aldar العقارية الجديدة في جزيرة ياس، بتزامن مع كثافة الحركة المرورية ليحقق كل ظهور أقصى قدر من الرؤية والوصول.",
+      "objective": "الوعي بالعلامة",
+      "market": "بريطانيا: لندن",
+      "media": {
+        "poster": "/assets/case-studies/aldar-london.jpg"
+      }
+    },
+    {
+      "slug": "saudi-tourism-india",
+      "client": "Saudi Tourism",
+      "category": "ooh-dooh",
+      "title": "وجهة جديدة، أُعلنت على نطاق واسع.",
+      "description": "بناء الوعي بالوجهات السياحية السعودية الجديدة عبر نيودلهي ومومباي، بتغطية أبرز الطرق الشريانية والأحياء السكنية الراقية.",
+      "objective": "الوعي بالعلامة",
+      "market": "الهند: دلهي ومومباي",
+      "media": {
+        "poster": "/assets/case-studies/saudi-tourism-india.jpg"
+      }
+    },
+    {
+      "slug": "yas-island-india",
+      "client": "Yas Island · Abu Dhabi",
+      "category": "ooh-dooh",
+      "title": "DOOH، امتداد لوصول الإعلان الرقمي.",
+      "description": "DOOH كامتداد لوصول الفيديو الرقمي: وصول إلى المسافرين من الشرائح الراقية وجمهور نمط الحياة في المطارات والريستوبارات، مع إعادة استهداف الجماهير المتعرّضة للحملة عبر DOOH والوسائط الرقمية.",
+      "objective": "امتداد الوصول",
+      "market": "الهند",
+      "media": {
+        "poster": "/assets/case-studies/yas-island-india.jpg"
+      }
+    },
+    {
+      "slug": "lufthansa-india",
+      "client": "Lufthansa",
+      "category": "ooh-dooh",
+      "title": "وجهات جديدة، على مستوى الشارع.",
+      "description": "بناء الوعي بوجهات Lufthansa الجديدة لدى المسافرين في دلهي ومومباي، موجة عبر شبكة إعلانات الطرق تغطي أبرز ممرات المدينتين.",
+      "objective": "الوعي بالعلامة",
+      "market": "الهند: دلهي ومومباي",
+      "media": {
+        "poster": "/assets/case-studies/lufthansa-india.jpg"
+      }
+    },
+    {
+      "slug": "adnoc-national-stage",
+      "client": "ADNOC",
+      "category": "brand-activations",
+      "title": "منصة وطنية، بُنيت بمقياس استثنائي.",
+      "description": "تصميم البيئات والتصنيع وتنفيذ العرض لواحدة من أكثر المنصات المؤسسية تطلباً في المنطقة، هُندست وبُنيت وأُديرت مباشرةً على نطاق وطني.",
+      "objective": "إنتاج مباشر",
+      "results": [
+        {
+          "value": "مباشر",
+          "label": "إنتاج فعاليات ضخمة"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/adnoc-xl.mp4",
+        "poster": "/assets/reel/adnoc-xl.jpg"
+      },
+      "logo": "/assets/work-logos/adnoc.png",
+      "link": "/work/adnoc"
+    },
+    {
+      "slug": "dubai-harbour-christmas",
+      "client": "Dubai Harbour",
+      "category": "brand-activations",
+      "title": "مرفأ، أُضيء للموسم.",
+      "description": "كريسماس في دبي هاربر، تجهيز كامل لوجهة موسمية: ديكور وتجهيز مسرحي وبرمجة حية حوّلت الواجهة البحرية إلى المعلم الاحتفالي الأبرز في المدينة.",
+      "objective": "وجهة",
+      "results": [
+        {
+          "value": "موسمي",
+          "label": "استحواذ على وجهة احتفالية"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/christmas-xl.mp4",
+        "poster": "/assets/reel/christmas-xl.jpg"
+      },
+      "link": "/work/dubai-harbour-christmas"
+    },
+    {
+      "slug": "talabat-motb",
+      "client": "Talabat",
+      "category": "brand-activations",
+      "title": "جناح اصطفّ الناس من أجله.",
+      "description": "ابتكار مفهوم الجناح وتطوير التصميم لـ Talabat في مول الإمارات، مسرح تجزئة هُندس للتفاعل.",
+      "objective": "تجربة تفاعلية",
+      "market": "الإمارات العربية المتحدة",
+      "results": [
+        {
+          "value": "المول",
+          "label": "مفهوم وتصميم وبناء"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/talabat-xl.mp4",
+        "poster": "/assets/reel/talabat-xl.jpg"
+      },
+      "logo": "/assets/work-logos/talabat.png",
+      "link": "/work/talabat-motb"
+    },
+    {
+      "slug": "tumi-alpha-bravo",
+      "client": "TUMI",
+      "category": "brand-activations",
+      "title": "إطلاق واحد. كل شاشة.",
+      "description": "فيلم بطولي سينمائي لمجموعة Alpha Bravo، تُرجم إلى مسرح تجزئة وإعلانات خارجية ومقاطع مختصرة للمنصات الاجتماعية عبر الخليج، إطلاق واحد، حُمل كاملاً عبر كل شاشة تشاهدها المنطقة.",
+      "objective": "استحواذ الإطلاق",
+      "market": "الخليج",
+      "results": [
+        {
+          "value": "المجموعة الكاملة",
+          "label": "من السينما إلى التجزئة إلى DOOH والسوشيال"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/tumi-xl.mp4",
+        "poster": "/assets/reel/tumi-xl.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png",
+      "link": "/work/tumi-alpha-bravo"
+    },
+    {
+      "slug": "five-guys-dxb",
+      "client": "Five Guys",
+      "category": "brand-activations",
+      "title": "استحواذ على المطار، على أكمل وجه.",
+      "description": "استحواذ مصغّر على مطار دبي الدولي لإطلاق Five Guys، مواضع بمكوث طويل في أكثر بوابات المنطقة ازدحاماً.",
+      "objective": "استحواذ على المطار",
+      "market": "الإمارات العربية المتحدة",
+      "results": [
+        {
+          "value": "دبي",
+          "label": "استحواذ إطلاق في المطار"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/fiveguys-xl.mp4",
+        "poster": "/assets/reel/fiveguys-xl.jpg"
+      },
+      "logo": "/assets/work-logos/five-guys.png",
+      "link": "/work/five-guys-dxb"
+    },
+    {
+      "slug": "g20-summit",
+      "client": "G-20 Summit",
+      "category": "brand-activations",
+      "title": "العالم شاهد. ونحن بنينا القاعة.",
+      "description": "تصميم البيئات والتصنيع والإنتاج المرئي لواحدة من أرفع المنصات الدبلوماسية في العالم، سُلّمت بإتقان تام، وفي الموعد، في نيودلهي وغوا.",
+      "objective": "المسرح العالمي",
+      "market": "الهند",
+      "results": [
+        {
+          "value": "المسرح العالمي",
+          "label": "بيئات وإنتاج إعلامي"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/g20-xl.mp4",
+        "poster": "/assets/reel/g20-xl.jpg"
+      },
+      "link": "/work/g20-summit"
+    },
+    {
+      "slug": "icc-kris-fade",
+      "client": "Amazon",
+      "category": "brand-activations",
+      "title": "أعلى لحظة جماهيرية في الكريكيت.",
+      "description": "تفعيل بطولة لصالح Amazon مع كريس فيد: محتوى وتغطية مباشرة وتجربة جماهيرية لواحدة من أكبر اللحظات الرياضية في المنطقة، يتصدّرها مقدّم يتابعه 1.25 مليون متابع.",
+      "objective": "تجربة الجماهير",
+      "results": [
+        {
+          "value": "1.25M",
+          "label": "متابع للمقدّم · استحواذ على البطولة"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/icc-xl.mp4",
+        "poster": "/assets/reel/icc-xl.jpg"
+      },
+      "logo": "/assets/clients/amazon.png",
+      "link": "/work/icc-kris-fade"
+    },
+    {
+      "slug": "mastercard-brand-film",
+      "client": "Mastercard",
+      "category": "brand-activations",
+      "title": "فيلم علامة، مونتاجه على الإيقاع.",
+      "description": "فيلم تفعيل العلامة التجارية لـ Mastercard، أبرز لحظات الحملة في لقطة متصلة واحدة، مضبوطة على إيقاع الموسيقى.",
+      "objective": "فيلم علامة تجارية",
+      "media": {
+        "video": "/assets/reel/mastercard-xl.mp4",
+        "poster": "/assets/reel/mastercard-xl.jpg"
+      },
+      "logo": "/assets/work-logos/mastercard.png",
+      "link": "/work/mastercard"
+    },
+    {
+      "slug": "bose-sound-staged",
+      "client": "Bose",
+      "category": "brand-activations",
+      "title": "الصوت، على المسرح.",
+      "description": "فيلم أداء لـ Bose، تسع لقطات من النسخة الرئيسية، أُعيد مونتاجها في تسلسل واحد يجعل الصوت إحساساً ملموساً.",
+      "objective": "فيلم علامة تجارية",
+      "media": {
+        "video": "/assets/reel/bose-xl.mp4",
+        "poster": "/assets/reel/bose-xl.jpg"
+      },
+      "logo": "/assets/work-logos/bose.png",
+      "link": "/work/bose"
+    },
+    {
+      "slug": "dubai-fdi-film",
+      "client": "Dubai FDI",
+      "category": "brand-activations",
+      "title": "إقناع العالم بدبي.",
+      "description": "فيلم ترويجي لـ Dubai FDI، قصة دبي الاستثمارية، تُروى بإيقاع متسارع لجمهور عالمي.",
+      "objective": "فيلم ترويجي",
+      "media": {
+        "video": "/assets/reel/fdi-xl.mp4",
+        "poster": "/assets/reel/fdi-xl.jpg"
+      },
+      "link": "/work/dubai-fdi"
+    },
+    {
+      "slug": "kia-carens-clavis",
+      "client": "Kia",
+      "category": "brand-activations",
+      "title": "Carens Clavis EV، مونتاج للطريق القادم.",
+      "description": "فيلم منتج Carens Clavis EV لعام 2025، أُعيد مونتاجه إلى أكثر لقطاته حدةً.",
+      "objective": "فيلم منتج",
+      "media": {
+        "video": "/assets/reel/kia-xl.mp4",
+        "poster": "/assets/reel/kia-xl.jpg"
+      }
+    },
+    {
+      "slug": "f1-arabic-promo",
+      "client": "F1 · Arabic",
+      "category": "brand-activations",
+      "title": "أسبوع السباق، بالعربية.",
+      "description": "فيلم ترويجي للفورمولا 1 موجّه للجمهور الناطق بالعربية، السباق الكامل في اثنتي عشرة ثانية.",
+      "objective": "فيلم ترويجي",
+      "media": {
+        "video": "/assets/reel/f1-xl.mp4",
+        "poster": "/assets/reel/f1-xl.jpg"
+      }
+    }
+  ]
+}

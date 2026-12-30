@@ -12,7 +12,7 @@ import type { Homepage } from "@/lib/schemas";
  */
 export function Hero({ hero }: { hero: Homepage["hero"] }) {
   return (
-    <section className="relative z-0">
+    <section data-review-section="Hero" className="relative z-0">
       {/*
         280vh of stage for 80vh of animation. The surplus keeps the canvas
         pinned while the following sections slide up over it — the field is
@@ -27,7 +27,9 @@ export function Hero({ hero }: { hero: Homepage["hero"] }) {
           {/* headline sits low so the mark owns the centre of the frame,
               and is perfectly centre-aligned beneath it */}
           <div className="mx-auto mt-auto flex w-full max-w-[1600px] flex-col items-center text-center">
-            <h1 className="display text-[clamp(2rem,7.2vw,7.25rem)] text-white">
+            {/* [word-spacing] — reviewer-requested wider gap between the
+                words of each line (FS, review portal) */}
+            <h1 className="display text-[clamp(2rem,7.2vw,7.25rem)] text-white [word-spacing:0.22em]">
               {hero.headlineLines.map((line, i) => (
                 <span key={line} className="line-mask">
                   <span style={{ animationDelay: `${1.35 + i * 0.12}s` }}>{line}</span>

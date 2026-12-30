@@ -70,6 +70,7 @@ export function Header({
 
   return (
     <header
+      data-review-section="Header"
       className={`fixed inset-x-0 top-0 z-[200] transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] ${
         condensed ? "px-4 pt-4 md:px-8 md:pt-5" : "px-0 pt-0"
       }`}
@@ -102,7 +103,7 @@ export function Header({
               {link.label}
               <span
                 aria-hidden
-                className="absolute -bottom-1.5 left-0 right-0 h-px origin-left scale-x-0 bg-copper transition-transform duration-300 group-hover:scale-x-100"
+                className="absolute -bottom-1.5 left-0 right-0 h-px origin-left rtl:origin-right scale-x-0 bg-copper transition-transform duration-300 group-hover:scale-x-100"
               />
             </a>
           ))}

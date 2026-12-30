@@ -10,7 +10,6 @@ import { Hero } from "@/components/sections/Hero";
 import { NetworkStats } from "@/components/sections/NetworkStats";
 import { Roster } from "@/components/sections/Roster";
 import { Voices } from "@/components/sections/Voices";
-import { Work } from "@/components/sections/Work";
 import {
   getClients,
   getHomepage,
@@ -49,7 +48,6 @@ export default function HomePage() {
           <NetworkStats network={homepage.network} />
           <Disciplines disciplines={homepage.disciplines} />
           <ConnectedSystem system={homepage.system} />
-          <Work work={homepage.work} />
           <GlobalPresence
             global={homepage.global}
             cities={markets.cities}

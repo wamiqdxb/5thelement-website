@@ -5,29 +5,29 @@
       "WHERE ART",
       "MEETS ALGORITHM"
     ],
-    "lead": "Global media expertise | Creative excellence | Technology-driven growth | Premium execution",
+    "lead": "Global Media Expertise | Creative Excellence | Driven By Technology | Premium Execution",
     "secondaryCta": {
       "label": "See the work",
-      "href": "#work"
+      "href": "/case-studies"
     }
   },
   "network": {
     "label": "( The network )",
-    "heading": "One network. Every market.",
+    "heading": "Every Market.\nOne Network.",
     "body": "A single system that plans, buys, builds and measures across continents, so one brand story lands consistently in every market it enters.",
     "stats": [
       {
-        "value": 750,
+        "value": 1500,
         "suffix": "+",
         "label": "Campaigns"
       },
       {
-        "value": 22,
+        "value": 37,
         "suffix": "",
         "label": "Countries"
       },
       {
-        "value": 70,
+        "value": 71,
         "suffix": "",
         "label": "Cities"
       }
@@ -35,13 +35,13 @@
   },
   "disciplines": {
     "label": "( 01 · What we do )",
-    "heading": "One ecosystem. Three forces.",
-    "body": "Not three departments, one connected practice. Strategy carries through media, into the street, onto the stage, and back into the data.",
+    "heading": "Three Forces.\nOne Ecosystem.",
+    "body": "Not three departments, one connected practice. Strategy carries through media, into the street, onto the stage, and back into data.",
     "rows": [
       {
         "num": "01",
         "title": "Media Products",
-        "blurb": "Performance engines across every connected screen, planned, bought and optimised against outcomes, not impressions.",
+        "blurb": "Performance engines across every connected screen, planned, bought and optimised against outcomes; not impressions.",
         "subs": [
           "Performance Marketing",
           "DSP",
@@ -49,8 +49,8 @@
           "Retail Media",
           "CTV"
         ],
-        "video": "/assets/reel/media-products-v.mp4",
-        "poster": "/assets/reel/media-products-v.jpg"
+        "video": "/assets/reel/media-products-v4.mp4",
+        "poster": "/assets/reel/media-products-v4.jpg"
       },
       {
         "num": "02",
@@ -62,21 +62,21 @@
           "DOOH",
           "Measurement"
         ],
-        "video": "/assets/reel/ooh-dooh-v.mp4",
-        "poster": "/assets/reel/ooh-dooh-v.jpg"
+        "video": "/assets/reel/ooh-dooh-v3.mp4",
+        "poster": "/assets/reel/ooh-dooh-v3.jpg"
       },
       {
         "num": "03",
         "title": "Brand Activations",
-        "blurb": "Experiences people photograph, share and remember, concepted, fabricated and run by our own production teams.",
+        "blurb": "Experiences people don't just remember, they come back to. Concepted, fabricated and run by our own production teams.",
         "subs": [
           "Events",
           "Experiential",
           "Product Launches",
           "Consumer Engagement"
         ],
-        "video": "/assets/reel/activations-v.mp4",
-        "poster": "/assets/reel/activations-v.jpg"
+        "video": "/assets/reel/activations-v2.mp4",
+        "poster": "/assets/reel/activations-v2.jpg"
       }
     ]
   },
@@ -87,7 +87,7 @@
     "stages": [
       {
         "name": "Discovery",
-        "body": "Audience intelligence, market mapping and competitive positioning. A billion data points decide where your brand shows up, before a single dirham is spent.",
+        "body": "Audience intelligence, market mapping and competitive positioning. A billion data points decide where your brand shows up, before a single dollar is spent.",
         "meta": "Intelligence · Planning · Positioning"
       },
       {
@@ -95,10 +95,14 @@
         "body": "Creative and media in lockstep across CTV, social, outdoor and live experience. Every screen tells the same story, tuned to its moment.",
         "meta": "Creative · Media · Experience",
         "frames": [
+          "/assets/case-studies/al-hilal-ahlan-onboarding.jpg",
+          "/assets/reel/tumi-xl.jpg",
+          "/assets/case-studies/binance-gcc-installs.jpg",
+          "/assets/reel/kia-xl.jpg",
+          "/assets/reel/ooh-dooh-v3.jpg",
+          "/assets/case-studies/careem-ride-hailing.jpg",
           "/assets/reel/icc-hd.jpg",
-          "/assets/reel/g20-hd.jpg",
-          "/assets/reel/christmas.jpg",
-          "/assets/reel/talabat.jpg"
+          "/assets/reel/fiveguys-xl.jpg"
         ]
       },
       {
@@ -147,7 +151,134 @@
           "Film",
           "Retail",
           "DOOH"
+        ],
+        "logo": "/assets/work-logos/tumi.png"
+      },
+      {
+        "slug": "adnoc",
+        "client": "ADNOC",
+        "title": "A national stage, built to scale.",
+        "kpi": "Live",
+        "kpiLabel": "large-format event production",
+        "description": "Environment design, fabrication and show delivery for one of the region's most demanding corporate stages, engineered, built and run live at national scale.",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/adnoc-xl.mp4",
+          "poster": "/assets/reel/adnoc-xl.jpg"
+        },
+        "tags": [
+          "Events",
+          "Production",
+          "Energy"
+        ],
+        "logo": "/assets/work-logos/adnoc.png"
+      },
+      {
+        "slug": "bose",
+        "client": "Bose",
+        "title": "Sound, staged.",
+        "kpi": "Film",
+        "kpiLabel": "performance film · master edit",
+        "description": "Performance film for Bose, nine beats from the master edit recut as one sequence that makes sound feel physical.",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/bose-xl.mp4",
+          "poster": "/assets/reel/bose-xl.jpg"
+        },
+        "tags": [
+          "Film",
+          "Content"
+        ],
+        "logo": "/assets/work-logos/bose.png"
+      },
+      {
+        "slug": "dubai-harbour-christmas",
+        "client": "Dubai Harbour",
+        "title": "A harbour, lit for the season.",
+        "kpi": "Seasonal",
+        "kpiLabel": "festive destination takeover",
+        "description": "Christmas at Dubai Harbour, a full seasonal destination build: décor, staging and live programming that turned the waterfront into the city's festive landmark.",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/christmas-xl.mp4",
+          "poster": "/assets/reel/christmas-xl.jpg"
+        },
+        "tags": [
+          "Experiential",
+          "Events",
+          "Destination"
         ]
+      },
+      {
+        "slug": "mastercard",
+        "client": "Mastercard",
+        "title": "A brand film, cut to the beat.",
+        "kpi": "Film",
+        "kpiLabel": "brand activation film",
+        "description": "Brand activation film for Mastercard, the campaign's key moments carried in one continuous cut, timed to the music.",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/mastercard-xl.mp4",
+          "poster": "/assets/reel/mastercard-xl.jpg"
+        },
+        "tags": [
+          "Film",
+          "Activation"
+        ],
+        "logo": "/assets/work-logos/mastercard.png"
+      },
+      {
+        "slug": "dubai-fdi",
+        "client": "Dubai FDI",
+        "title": "Selling the world on Dubai.",
+        "kpi": "Promo",
+        "kpiLabel": "investment promotion film",
+        "description": "Promotional film for Dubai FDI, the city's investment story told at pace for a global audience.",
+        "size": "half",
+        "media": {
+          "video": "/assets/reel/fdi-xl.mp4",
+          "poster": "/assets/reel/fdi-xl.jpg"
+        },
+        "tags": [
+          "Film",
+          "Government"
+        ]
+      },
+      {
+        "slug": "five-guys-dxb",
+        "client": "Five Guys",
+        "title": "An airport takeover, well done.",
+        "kpi": "DXB",
+        "kpiLabel": "airport launch takeover",
+        "description": "A mini takeover of Dubai International Airport for the Five Guys launch, high-dwell placements at the region's busiest gateway.",
+        "size": "third",
+        "media": {
+          "video": "/assets/reel/fiveguys-xl.mp4",
+          "poster": "/assets/reel/fiveguys-xl.jpg"
+        },
+        "tags": [
+          "DOOH",
+          "Launch"
+        ],
+        "logo": "/assets/work-logos/five-guys.png"
+      },
+      {
+        "slug": "talabat-motb",
+        "client": "Talabat",
+        "title": "A stand people queued for.",
+        "kpi": "MOTB",
+        "kpiLabel": "concept, design & build",
+        "description": "Stand concept and design development for Talabat at Mall of the Emirates, retail theatre engineered for engagement.",
+        "size": "third",
+        "media": {
+          "video": "/assets/reel/talabat-xl.mp4",
+          "poster": "/assets/reel/talabat-xl.jpg"
+        },
+        "tags": [
+          "Experiential",
+          "Retail"
+        ],
+        "logo": "/assets/work-logos/talabat.png"
       },
       {
         "slug": "al-hilal-ahlan",
@@ -164,7 +295,8 @@
           "Performance",
           "Programmatic",
           "Banking"
-        ]
+        ],
+        "logo": "/assets/work-logos/al-hilal.png"
       },
       {
         "slug": "g20-summit",
@@ -185,46 +317,12 @@
         ]
       },
       {
-        "slug": "five-guys-dxb",
-        "client": "Five Guys",
-        "title": "An airport takeover, well done.",
-        "kpi": "DXB",
-        "kpiLabel": "airport launch takeover",
-        "description": "A mini takeover of Dubai International Airport for the Five Guys launch, high-dwell placements at the region's busiest gateway.",
-        "size": "third",
-        "media": {
-          "video": "/assets/reel/fiveguys-xl.mp4",
-          "poster": "/assets/reel/fiveguys-xl.jpg"
-        },
-        "tags": [
-          "DOOH",
-          "Launch"
-        ]
-      },
-      {
-        "slug": "talabat-motb",
-        "client": "Talabat",
-        "title": "A stand people queued for.",
-        "kpi": "MOTB",
-        "kpiLabel": "concept, design & build",
-        "description": "Stand concept and design development for Talabat at Mall of the Emirates, retail theatre engineered for engagement.",
-        "size": "third",
-        "media": {
-          "video": "/assets/reel/talabat-xl.mp4",
-          "poster": "/assets/reel/talabat-xl.jpg"
-        },
-        "tags": [
-          "Experiential",
-          "Retail"
-        ]
-      },
-      {
         "slug": "icc-kris-fade",
-        "client": "ICC Tournament",
+        "client": "Amazon",
         "title": "Cricket's loudest fan moment.",
         "kpi": "1.25M",
         "kpiLabel": "follower host · tournament takeover",
-        "description": "Tournament activation with Kris Fade, content, live coverage and fan experience for one of the region's biggest sporting moments.",
+        "description": "Tournament activation for Amazon with Kris Fade: content, live coverage and fan experience for one of the region's biggest sporting moments.",
         "size": "third",
         "media": {
           "video": "/assets/reel/icc-xl.mp4",
@@ -234,27 +332,28 @@
           "Events",
           "Influencer",
           "Content"
-        ]
+        ],
+        "logo": "/assets/clients/amazon.png"
       }
     ]
   },
   "global": {
     "label": "( 04 · Global presence )",
-    "heading": "750 campaigns. 22 countries. 70 cities.",
-    "body": "We operate as one global media network. Teams and direct publisher relationships across the Gulf, Asia, Europe and Africa let us plan a brand once and execute it faithfully in every market, across every industry, at the same standard.",
+    "heading": "1500+ campaigns. 37 countries. 71 cities.",
+    "body": "Plan once, land everywhere. One team with direct publisher lines and partners on the ground across the Middle East, Asia Pacific, Europe, Africa and the Americas, so the brand we plan in Dubai arrives in every market with the same craft, the same story and the same standard.",
     "stats": [
       {
-        "value": 750,
+        "value": 1500,
         "suffix": "+",
         "label": "Campaigns delivered"
       },
       {
-        "value": 22,
+        "value": 37,
         "suffix": "",
         "label": "Countries"
       },
       {
-        "value": 70,
+        "value": 71,
         "suffix": "",
         "label": "Cities"
       }
@@ -262,7 +361,7 @@
   },
   "roster": {
     "label": "( 05 · The roster )",
-    "heading": "45+ brands. One network.",
+    "heading": "45+ brands.\nOne network.",
     "body": "Banking, crypto, telecom, automotive, retail, FMCG, technology, government. Choose a category to reveal the brands."
   },
   "voices": {
@@ -285,9 +384,9 @@
     "label": "( 07 · Start )",
     "headingLines": [
       "Let's make",
-      "light"
+      "it move"
     ],
-    "body": "Headquartered in Dubai Media City, operating across 22 countries. Tell us what you're launching and where, and we'll bring the network.",
+    "body": "Headquartered in Dubai Media City, operating across 37 countries. Tell us what you're launching and where, and we'll bring the network.",
     "primaryCta": {
       "label": "Start a project",
       "href": "mailto:Enquiry@5thelementmea.com"

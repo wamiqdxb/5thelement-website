@@ -1,0 +1,1536 @@
+{
+  "label": "( 案例研究 )",
+  "heading": "实绩为证！\n不止于承诺",
+  "intro": "三大专业领域，同一实证标准：数字背后，是真实交付的效果投放、媒体霸屏与现场搭建。选择一个类别，探索我们的作品。",
+  "categories": [
+    {
+      "id": "media-products",
+      "name": "媒体产品",
+      "tagline": "效果营销战役,以预定成果论成败。",
+      "description": "覆盖银行、金融科技、加密货币、零售、游戏与电信的效果投放，每一项数据,都是来自资质手册的真实交付成果。",
+      "poster": "/assets/reel/media-products-v4.jpg"
+    },
+    {
+      "id": "ooh-dooh",
+      "name": "OOH / DOOH 户外媒体",
+      "tagline": "街头、屏幕与天际线,以客流量论成效。",
+      "description": "从高端立柱与商场外墙，到天桥霸屏、机场与城市走廊，横跨四国：户外媒体，同样以媒体标准来规划、采买与衡量。",
+      "poster": "/assets/reel/tumi-xl.jpg"
+    },
+    {
+      "id": "brand-activations",
+      "name": "品牌活动",
+      "tagline": "让人一再回味的体验、空间与影片。",
+      "description": "世界舞台、发布霸屏、零售剧场、节庆目的地与品牌影片：由我们自有制作团队创意、制作与交付。",
+      "poster": "/assets/reel/g20-xl.jpg"
+    }
+  ],
+  "sectors": [
+    "银行",
+    "金融科技",
+    "加密货币与交易",
+    "零售与快餐",
+    "游戏",
+    "电信与出行"
+  ],
+  "items": [
+    {
+      "slug": "scb-priority-cashback",
+      "client": "Standard Chartered Bank",
+      "category": "media-products",
+      "sector": "银行",
+      "title": "交叉销售返现权益,按线索计费。",
+      "description": "渣打银行(SCB)Priority Cashback 权益需要通过单一账户交叉销售信用卡、保险与房贷产品,严格以线索质量作为衡量标准。",
+      "objective": "CPL",
+      "market": "阿联酋",
+      "duration": "6周",
+      "results": [
+        {
+          "value": "160",
+          "label": "已交付线索"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/scb-priority-cashback.jpg"
+      }
+    },
+    {
+      "slug": "scb-priority-cashback-phase2",
+      "client": "Standard Chartered Bank",
+      "category": "media-products",
+      "sector": "银行",
+      "title": "Priority Cashback,第二阶段。",
+      "description": "Priority Cashback 交叉销售的第二轮投放,延续同样严格的单线索成本(CPL)标准,覆盖信用卡、保险与房贷产品。",
+      "objective": "CPL",
+      "market": "阿联酋",
+      "duration": "6周",
+      "results": [
+        {
+          "value": "165",
+          "label": "已交付线索"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/scb-priority-cashback-phase2.jpg"
+      }
+    },
+    {
+      "slug": "scb-affluent",
+      "client": "Standard Chartered Bank",
+      "category": "media-products",
+      "sector": "银行",
+      "title": "从一次开户开始,拓展高端账户。",
+      "description": "渣打银行希望直接通过往来账户开户,为 Priority Cashback 引入客户，这是一场为期一周、以实际开户量为衡量标准的冲刺战役。",
+      "objective": "开户",
+      "market": "阿联酋",
+      "duration": "1周",
+      "results": [
+        {
+          "value": "165",
+          "label": "已交付线索"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/scb-affluent.jpg"
+      }
+    },
+    {
+      "slug": "al-hilal-ahlan-onboarding",
+      "client": "Al Hilal Bank",
+      "category": "media-products",
+      "sector": "银行",
+      "title": "伊斯兰银行,一周内即可开户。",
+      "description": "Al Hilal Bank 旗下 Ahlan 承诺几分钟内即可开户，本次活动需要在短短七天内,以实际量级验证这一承诺。",
+      "objective": "开户",
+      "market": "阿联酋",
+      "duration": "1周",
+      "results": [
+        {
+          "value": "250K+",
+          "label": "安装量"
+        },
+        {
+          "value": "15K+",
+          "label": "已开立账户"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/al-hilal-ahlan-onboarding.jpg"
+      },
+      "logo": "/assets/work-logos/al-hilal.png"
+    },
+    {
+      "slug": "fab-mega-campaign",
+      "client": "FAB",
+      "category": "media-products",
+      "sector": "银行",
+      "title": "规模化交付,按合格线索成本计费。",
+      "description": "低至3.99%的个人贷款利率,需要一套不仅能带来曝光、更能以合格线索成本(CPQL)证明实效的效果营销引擎。",
+      "objective": "CPQL",
+      "market": "阿联酋",
+      "duration": "6周",
+      "results": [
+        {
+          "value": "190K+",
+          "label": "曝光量"
+        },
+        {
+          "value": "2K+",
+          "label": "点击量"
+        },
+        {
+          "value": "0.3%",
+          "label": "转化率"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-mega-campaign.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "fab-e11-launch",
+      "client": "FAB",
+      "category": "media-products",
+      "sector": "银行",
+      "title": "一张标志性的电子迪拉姆卡,开启无现金时代。",
+      "description": "FAB 旗下 e11 卡承诺无需现金、无需实体卡即可支付，发布活动需要证明其转化率显著高于银行以往的基准水平。",
+      "objective": "CPQL",
+      "market": "阿联酋",
+      "duration": "6周",
+      "results": [
+        {
+          "value": "804.5K+",
+          "label": "曝光量"
+        },
+        {
+          "value": "2.2K+",
+          "label": "点击量"
+        },
+        {
+          "value": "4.9%",
+          "label": "转化率"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-e11-launch.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "samba-back-to-school",
+      "client": "Samba Bank",
+      "category": "media-products",
+      "sector": "银行",
+      "title": "开学季个人贷款优惠,覆盖全国。",
+      "description": "Samba 银行的开学季个人贷款促销,需要在同一场活动中兼顾覆盖面与线索质量，数百万次曝光转化为真实的申请。",
+      "objective": "CPL",
+      "market": "沙特阿拉伯",
+      "duration": "6周",
+      "results": [
+        {
+          "value": "4M+",
+          "label": "曝光量"
+        },
+        {
+          "value": "30K+",
+          "label": "点击量"
+        },
+        {
+          "value": "0.5%",
+          "label": "转化率"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/samba-back-to-school.jpg"
+      }
+    },
+    {
+      "slug": "hsbc-3-product-offer",
+      "client": "HSBC",
+      "category": "media-products",
+      "sector": "银行",
+      "title": "三款产品,一个优惠,一条转化路径。",
+      "description": "汇丰银行的个人贷款与信用卡返现组合优惠,需要先以超越基准的点击率(CTR)证明自身,才能带来银行期望的线索量。",
+      "objective": "CPL",
+      "market": "卡塔尔",
+      "duration": "6周",
+      "results": [
+        {
+          "value": "2.7M+",
+          "label": "曝光量"
+        },
+        {
+          "value": "0.42%",
+          "label": "点击率"
+        },
+        {
+          "value": "2.38%",
+          "label": "转化率"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/hsbc-3-product-offer.jpg"
+      }
+    },
+    {
+      "slug": "hsbc-cashback-credit-card",
+      "client": "HSBC",
+      "category": "media-products",
+      "sector": "银行",
+      "title": "无上限返现,以转化率论成败。",
+      "description": "零年费、无需兑换，汇丰返现信用卡需要一个能够超越银行自身基准的转化率。",
+      "objective": "CPL",
+      "market": "阿联酋",
+      "duration": "6周",
+      "results": [
+        {
+          "value": "395K+",
+          "label": "曝光量"
+        },
+        {
+          "value": "0.14%",
+          "label": "点击率"
+        },
+        {
+          "value": "7.17%",
+          "label": "转化率"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/hsbc-cashback-credit-card.jpg"
+      }
+    },
+    {
+      "slug": "meem-bank-lead-gen",
+      "client": "Meem Bank",
+      "category": "media-products",
+      "sector": "银行",
+      "title": "一项分期计划,线索量超越预期。",
+      "description": "Meem 旗下 As'hal 分期计划,让客户可将消费转换为最长24个月、0%起的分期还款方案，本次获客活动超出预定目标4.73%。",
+      "objective": "CPL",
+      "market": "沙特阿拉伯",
+      "duration": "1个月",
+      "results": [
+        {
+          "value": "391,371",
+          "label": "曝光量"
+        },
+        {
+          "value": "7,188",
+          "label": "点击量"
+        },
+        {
+          "value": "155",
+          "label": "已交付线索"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/meem-bank-lead-gen.jpg"
+      }
+    },
+    {
+      "slug": "al-hilal-digital",
+      "client": "Al Hilal Bank",
+      "category": "media-products",
+      "sector": "银行",
+      "title": "一款生活方式超级应用,规模化开户。",
+      "description": "Al Hilal 重新定位为生活方式超级应用，活动需要带动注册与真实开户,而不仅仅是下载量。",
+      "objective": "注册与开户",
+      "market": "阿联酋",
+      "duration": "持续进行",
+      "results": [
+        {
+          "value": "70K+",
+          "label": "注册量"
+        },
+        {
+          "value": "25K+",
+          "label": "已开立账户"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/al-hilal-digital.jpg"
+      },
+      "logo": "/assets/work-logos/al-hilal.png"
+    },
+    {
+      "slug": "mashreq-neo",
+      "client": "Mashreq Neo",
+      "category": "media-products",
+      "sector": "银行",
+      "title": "阿联酋首家无网点银行,手机端即可开户。",
+      "description": "MashreqNeo 的纯手机银行服务,需要证明完全无网点的账户依然能够实现真实量级的开户。",
+      "objective": "开户",
+      "market": "阿联酋",
+      "duration": "2个月",
+      "results": [
+        {
+          "value": "7K+",
+          "label": "注册量"
+        },
+        {
+          "value": "500+",
+          "label": "已开立账户"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/mashreq-neo.jpg"
+      },
+      "logo": "/assets/clients/mashreq.png"
+    },
+    {
+      "slug": "fab-app",
+      "client": "FAB",
+      "category": "media-products",
+      "sector": "银行",
+      "title": "银行,尽在掌握。",
+      "description": "FAB Mobile 应用需要的安装量,不仅要达标,更要超越客户自身设定的预定目标。",
+      "objective": "安装量",
+      "market": "阿联酋",
+      "duration": "持续进行",
+      "results": [
+        {
+          "value": "30K+",
+          "label": "安装量"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-app.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "fab-dubai-first",
+      "client": "FAB · Dubai First",
+      "category": "media-products",
+      "sector": "银行",
+      "title": "一家移动优先的银行,无缝完成开户引导。",
+      "description": "Dubai First 的移动优先体验，消费、奖励与账单一站式管理，需要一段流畅的数字化引导流程,以安装量证明自身价值。",
+      "objective": "安装量",
+      "market": "阿联酋",
+      "duration": "持续进行",
+      "results": [
+        {
+          "value": "15K+",
+          "label": "安装量"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-dubai-first.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "adcb-hayyak",
+      "client": "ADCB Hayyak",
+      "category": "media-products",
+      "sector": "银行",
+      "title": "银行服务,数分钟开户,规模化实现。",
+      "description": "无论是受薪人士、自雇人士还是全职主妇，ADCB Hayyak 承诺数分钟内即可建立银行关系。活动需要证明安装量能够真正转化为开户。",
+      "objective": "安装量",
+      "market": "阿联酋",
+      "duration": "持续进行",
+      "results": [
+        {
+          "value": "30K+",
+          "label": "安装量"
+        },
+        {
+          "value": "5K+",
+          "label": "已开立账户"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/adcb-hayyak.jpg"
+      }
+    },
+    {
+      "slug": "yap-digital",
+      "client": "YAP",
+      "category": "media-products",
+      "sector": "银行",
+      "title": "数字银行,30秒完成注册。",
+      "description": "YAP 的承诺，无隐藏费用、无最低余额、30秒完成注册，需要一条能够贯穿至完成 KYC 验证的完整转化路径。",
+      "objective": "安装量与KYC",
+      "market": "阿联酋",
+      "duration": "，",
+      "results": [
+        {
+          "value": "95K+",
+          "label": "安装量"
+        },
+        {
+          "value": "10K+",
+          "label": "注册量"
+        },
+        {
+          "value": "4K+",
+          "label": "KYC完成量"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/yap-digital.jpg"
+      }
+    },
+    {
+      "slug": "stc-pay",
+      "client": "STC Pay",
+      "category": "media-products",
+      "sector": "金融科技",
+      "title": "一款数字钱包,驱动百万级交易。",
+      "description": "STC Pay 的安全一体化钱包,需要在本地与国际转账场景中,超越百万级应用内事件的预测目标。",
+      "objective": "100万+应用内事件",
+      "market": "沙特阿拉伯",
+      "duration": "持续进行",
+      "results": [
+        {
+          "value": "250K+",
+          "label": "安装量"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/stc-pay.jpg"
+      },
+      "logo": "/assets/clients/stc.png"
+    },
+    {
+      "slug": "mobily-pay",
+      "client": "Mobily Pay",
+      "category": "media-products",
+      "sector": "金融科技",
+      "title": "日常支付,一个应用全部搞定。",
+      "description": "Mobily Pay 将自己定位为日常交易与国际转账的首选应用，活动纯粹以应用安装量作为衡量标准。",
+      "objective": "应用安装量",
+      "market": "沙特阿拉伯",
+      "duration": "持续进行",
+      "results": [
+        {
+          "value": "55K+",
+          "label": "安装量"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/mobily-pay.jpg"
+      }
+    },
+    {
+      "slug": "e-money-etisalat",
+      "client": "e& money",
+      "category": "media-products",
+      "sector": "金融科技",
+      "title": "阿联酋首个持牌数字钱包,规模化增长。",
+      "description": "e& money 作为 e& life 的金融科技板块,需要以转化为导向优化安装量，作为阿联酋中央银行首个持牌数字钱包,它有一个必须超越的转化基准。",
+      "objective": "应用安装量,以转化为导向优化",
+      "market": "阿联酋",
+      "duration": "持续进行",
+      "results": [
+        {
+          "value": "100K+",
+          "label": "安装量"
+        },
+        {
+          "value": "35%",
+          "label": "转化率提升"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/e-money-etisalat.jpg"
+      }
+    },
+    {
+      "slug": "urpay",
+      "client": "Urpay",
+      "category": "media-products",
+      "sector": "金融科技",
+      "title": "一款数字钱包,为日常生活而生。",
+      "description": "Urpay 提供多样化的金融服务与支付方式,需要的是能够转化的安装量,而不仅仅是下载量。",
+      "objective": "应用安装量,以转化为导向优化",
+      "market": "沙特阿拉伯",
+      "duration": "3个月",
+      "results": [
+        {
+          "value": "50K+",
+          "label": "安装量"
+        },
+        {
+          "value": "30%",
+          "label": "转化率提升"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/urpay.jpg"
+      }
+    },
+    {
+      "slug": "western-union-registrations",
+      "client": "Western Union",
+      "category": "media-products",
+      "sector": "银行",
+      "title": "更优汇率,同步覆盖四大市场。",
+      "description": "Western Union 应用承诺比银行转账更优的汇率与费用，本次注册获客活动同步覆盖四个市场。",
+      "objective": "CPL",
+      "market": "科威特、卡塔尔、沙特阿拉伯与阿联酋",
+      "duration": "6周",
+      "results": [
+        {
+          "value": "440",
+          "label": "已交付线索"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/western-union-registrations.jpg"
+      }
+    },
+    {
+      "slug": "western-union-fintech",
+      "client": "Western Union",
+      "category": "media-products",
+      "sector": "金融科技",
+      "title": "注册量,超越基准。",
+      "description": "延续 Western Union 更优汇率的承诺,本轮投放以单次注册成本(CPR)衡量,并成功超越约定基准。",
+      "objective": "CPR",
+      "market": "科威特、卡塔尔、沙特阿拉伯与阿联酋",
+      "duration": "持续进行",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "注册量"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/western-union-fintech.jpg"
+      }
+    },
+    {
+      "slug": "tamam",
+      "client": "Tamam",
+      "category": "media-products",
+      "sector": "金融科技",
+      "title": "符合伊斯兰教法的小额信贷,专为注册增长而生。",
+      "description": "Tamam 符合 Tawarruq 规范的小额信贷产品,需要的注册量能够真正转化为贷款申请,而不仅仅是打开应用。",
+      "objective": "注册量",
+      "market": "沙特阿拉伯",
+      "duration": "持续进行",
+      "results": [
+        {
+          "value": "40K+",
+          "label": "注册量"
+        },
+        {
+          "value": "15%",
+          "label": "贷款转化率"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/tamam.jpg"
+      }
+    },
+    {
+      "slug": "amana-capital-demo",
+      "client": "Amana Capital",
+      "category": "media-products",
+      "sector": "加密货币与交易",
+      "title": "一个试用账户,变成真实的线索管道。",
+      "description": "Amana Capital 的模拟账户优惠,需要先验证获客效果,客户才会为实盘账户活动追加预算。",
+      "objective": "表单注册",
+      "market": "海湾地区",
+      "duration": "4个月",
+      "results": [
+        {
+          "value": "350+",
+          "label": "线索量"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/amana-capital-demo.jpg"
+      }
+    },
+    {
+      "slug": "amana-capital-real",
+      "client": "Amana Capital",
+      "category": "media-products",
+      "sector": "加密货币与交易",
+      "title": "从试用账户到真实交易账户。",
+      "description": "Amana Capital 实盘交易平台的后续活动，覆盖外汇、加密货币、大宗商品与股指，延续了模拟账户阶段积累的线索量。",
+      "objective": "表单注册",
+      "market": "海湾地区",
+      "duration": "4个月",
+      "results": [
+        {
+          "value": "400+",
+          "label": "线索量"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/amana-capital-real.jpg"
+      }
+    },
+    {
+      "slug": "alvexo",
+      "client": "Alvexo",
+      "category": "media-products",
+      "sector": "加密货币与交易",
+      "title": "无缝交易体验,以注册量论成败。",
+      "description": "Alvexo 交易平台需要同时在三个市场获取表单注册,纯粹以线索量作为衡量标准。",
+      "objective": "表单注册",
+      "market": "阿联酋、科威特、卡塔尔",
+      "duration": "2个月",
+      "results": [
+        {
+          "value": "150+",
+          "label": "线索量"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/alvexo.jpg"
+      }
+    },
+    {
+      "slug": "gulf-trader",
+      "client": "Gulf Trader",
+      "category": "media-products",
+      "sector": "加密货币与交易",
+      "title": "每日赚取机会,以注册量论成败。",
+      "description": "Gulf Trader 每日赚取潜力的承诺,需要一场能在单一市场证明真实注册量的获客活动。",
+      "objective": "表单注册",
+      "market": "卡塔尔",
+      "duration": "1个月",
+      "results": [
+        {
+          "value": "100+",
+          "label": "线索量"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/gulf-trader.jpg"
+      }
+    },
+    {
+      "slug": "cfi",
+      "client": "CFI",
+      "category": "media-products",
+      "sector": "加密货币与交易",
+      "title": "零佣金交易所,以信任赢得市场。",
+      "description": "CFI 零佣金平台背靠业内知名机构,需要在一个月内于两大区域实现注册量增长。",
+      "objective": "表单注册",
+      "market": "海湾地区、中东与北非",
+      "duration": "1个月",
+      "results": [
+        {
+          "value": "400+",
+          "label": "线索量"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/cfi.jpg"
+      }
+    },
+    {
+      "slug": "evest",
+      "client": "Evest",
+      "category": "media-products",
+      "sector": "加密货币与交易",
+      "title": "首次入金,快速交付。",
+      "description": "Evest 交易平台需要的是真实的首次入金,而不仅仅是注册量,并要在六周内覆盖两个市场。",
+      "objective": "首次入金",
+      "market": "阿联酋与沙特阿拉伯",
+      "duration": "6周",
+      "results": [
+        {
+          "value": "100+",
+          "label": "首次入金"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/evest.jpg"
+      }
+    },
+    {
+      "slug": "m2-crypto-installs",
+      "client": "M2",
+      "category": "media-products",
+      "sector": "加密货币与交易",
+      "title": "全球安装量,精细化打通至KYC。",
+      "description": "M2 加密货币交易平台需要的不仅是安装量，转化路径必须在全球范围内贯穿注册与首次入金。",
+      "objective": "应用安装量 + 首次入金",
+      "market": "全球",
+      "duration": "1个月",
+      "results": [
+        {
+          "value": "22K",
+          "label": "应用安装量"
+        },
+        {
+          "value": "7K+",
+          "label": "注册量"
+        },
+        {
+          "value": "357",
+          "label": "首次入金"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/m2-crypto-installs.jpg"
+      }
+    },
+    {
+      "slug": "coinmena",
+      "client": "CoinMENA",
+      "category": "media-products",
+      "sector": "加密货币与交易",
+      "title": "用本地货币,买卖加密资产。",
+      "description": "CoinMENA 的本地货币加密货币交易所,需要在四个月的投放周期内验证首次入金效果。",
+      "objective": "应用安装量 + 首次入金",
+      "market": "阿联酋",
+      "duration": "4个月",
+      "results": [
+        {
+          "value": "300+",
+          "label": "首次入金"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/coinmena.jpg"
+      }
+    },
+    {
+      "slug": "binance-gcc-installs",
+      "client": "Binance",
+      "category": "media-products",
+      "sector": "加密货币与交易",
+      "title": "全球最大交易所,以信任赢得市场。",
+      "description": "Binance 在海湾地区的推广活动,需要将品牌信任，买卖与存储比特币、以太坊等资产，快速转化为真实的安装量。",
+      "objective": "应用安装量",
+      "market": "海湾地区",
+      "duration": "1个月",
+      "results": [
+        {
+          "value": "25K+",
+          "label": "安装量"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/binance-gcc-installs.jpg"
+      },
+      "logo": "/assets/clients/binance.png"
+    },
+    {
+      "slug": "redtag-footfall",
+      "client": "RedTag",
+      "category": "media-products",
+      "sector": "零售与快餐",
+      "title": "到店客流,借助地理定位精准驱动。",
+      "description": "RedTag 的到店客流活动利用地理位置人群定位,精准捕获竞争对手的客群,在短短十天内带来真实到店量。",
+      "objective": "到店客流",
+      "market": "阿联酋",
+      "duration": "10天",
+      "results": [
+        {
+          "value": "58K+",
+          "label": "到店人次"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/redtag-footfall.jpg"
+      }
+    },
+    {
+      "slug": "carrefour-footfall",
+      "client": "Carrefour",
+      "category": "media-products",
+      "sector": "零售与快餐",
+      "title": "竞对客流,规模化转化。",
+      "description": "Carrefour 在阿治曼与富查伊拉的到店客流活动,沿用同样的地理定位策略,将竞争对手的客群吸引到店。",
+      "objective": "品牌认知,以到店客流为导向优化",
+      "market": "阿联酋:阿治曼，富查伊拉",
+      "duration": "6周",
+      "results": [
+        {
+          "value": "68K+",
+          "label": "到店人次"
+        },
+        {
+          "value": "3.6M+",
+          "label": "曝光量"
+        },
+        {
+          "value": "1.1M+",
+          "label": "触达人数"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/carrefour-footfall.jpg"
+      }
+    },
+    {
+      "slug": "sephora-footfall",
+      "client": "Sephora",
+      "category": "media-products",
+      "sector": "零售与快餐",
+      "title": "美妆到店客流,由地理定位驱动。",
+      "description": "Sephora 在阿治曼与富查伊拉的到店客流活动,验证了地理定位数字人群带来的真实到店量。",
+      "objective": "品牌认知,以到店客流为导向优化",
+      "market": "阿联酋:阿治曼，富查伊拉",
+      "duration": "3周",
+      "results": [
+        {
+          "value": "1.2M+",
+          "label": "覆盖独立设备数"
+        },
+        {
+          "value": "29K+",
+          "label": "点击量"
+        },
+        {
+          "value": "1K+",
+          "label": "到店人次"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/sephora-footfall.jpg"
+      }
+    },
+    {
+      "slug": "hardees-app",
+      "client": "Hardee's",
+      "category": "media-products",
+      "sector": "零售与快餐",
+      "title": "线上点餐,重新变得令人期待。",
+      "description": "Hardee's 需要一场外卖应用活动,既带来量级又带来能创造收入的用户,而非虚荣安装量。",
+      "objective": "安装量",
+      "market": "沙特阿拉伯",
+      "duration": "持续进行",
+      "results": [
+        {
+          "value": "20K+",
+          "label": "订单量"
+        },
+        {
+          "value": "4.2M",
+          "label": "曝光量"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/hardees-app.jpg"
+      },
+      "logo": "/assets/clients/hardees.png"
+    },
+    {
+      "slug": "camel-dash-game",
+      "client": "Camel Dash",
+      "category": "media-products",
+      "sector": "游戏",
+      "title": "一场沙漠竞速,安装量超越基准。",
+      "description": "Camel Dash 的障碍竞速玩法,需要一场安装量活动在整个海湾地区超越注册基准。",
+      "objective": "安装量",
+      "market": "海湾地区",
+      "duration": "2个月",
+      "results": [
+        {
+          "value": "9K+",
+          "label": "安装量"
+        },
+        {
+          "value": "20%",
+          "label": "转化率"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/camel-dash-game.jpg"
+      }
+    },
+    {
+      "slug": "stc-play",
+      "client": "STC Play",
+      "category": "media-products",
+      "sector": "游戏",
+      "title": "一款游戏超级应用,属于每一支战队。",
+      "description": "STC Play 的粉丝与玩家平台,需要的安装量能够转化为真实互动,而不仅仅是下载量。",
+      "objective": "安装量,以转化为导向优化",
+      "market": "沙特阿拉伯",
+      "duration": "2个月",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "安装量"
+        },
+        {
+          "value": "20%",
+          "label": "转化率"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/stc-play.jpg"
+      },
+      "logo": "/assets/clients/stc.png"
+    },
+    {
+      "slug": "vov-gaming",
+      "client": "VOV Gaming",
+      "category": "media-products",
+      "sector": "游戏",
+      "title": "全新游戏项目,驱动应用内购买。",
+      "description": "VOV 面向沙特阿拉伯全境玩家、开发者与追梦人的平台,需要的安装量能够转化为付费用户。",
+      "objective": "安装量,以购买为导向优化",
+      "market": "沙特阿拉伯",
+      "duration": "持续进行",
+      "results": [
+        {
+          "value": "5K+",
+          "label": "安装量"
+        },
+        {
+          "value": "30%",
+          "label": "购买转化率"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/vov-gaming.jpg"
+      }
+    },
+    {
+      "slug": "boomer-fan-engagement",
+      "client": "Boomer",
+      "category": "media-products",
+      "sector": "游戏",
+      "title": "粉丝互动,转化为付费用户。",
+      "description": "Boomer11 高端粉丝互动应用,需要在中东北非与海湾地区范围内,将安装量转化为应用内购买。",
+      "objective": "安装量,以购买为导向优化",
+      "market": "全球",
+      "duration": "2个月",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "安装量"
+        },
+        {
+          "value": "20%",
+          "label": "购买转化率"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/boomer-fan-engagement.jpg"
+      }
+    },
+    {
+      "slug": "my-stc-app",
+      "client": "My STC",
+      "category": "media-products",
+      "sector": "电信与出行",
+      "title": "一款电信应用,超越自身质量标准。",
+      "description": "My STC 账户管理应用,需要达到 STC 自身设定的应用质量指标,而不仅仅是完成安装量目标。",
+      "objective": "安装量",
+      "market": "沙特阿拉伯",
+      "duration": "1个月",
+      "results": [
+        {
+          "value": "5K+",
+          "label": "安装量"
+        },
+        {
+          "value": "34K",
+          "label": "点击量"
+        },
+        {
+          "value": "15%",
+          "label": "转化率"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/my-stc-app.jpg"
+      },
+      "logo": "/assets/clients/stc.png"
+    },
+    {
+      "slug": "mobily-app",
+      "client": "Mobily",
+      "category": "media-products",
+      "sector": "电信与出行",
+      "title": "全面账户管理,转化率达6.5%。",
+      "description": "Mobily 全新应用需要每日优化与像素级追踪,不仅要达到、更要超越预定的安装量目标。",
+      "objective": "安装量",
+      "market": "沙特阿拉伯",
+      "duration": "1个月",
+      "results": [
+        {
+          "value": "4K+",
+          "label": "安装量"
+        },
+        {
+          "value": "65K",
+          "label": "点击量"
+        },
+        {
+          "value": "3%",
+          "label": "点击率"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/mobily-app.jpg"
+      }
+    },
+    {
+      "slug": "etisalat-swyp",
+      "client": "Etisalat · Swyp",
+      "category": "media-products",
+      "sector": "电信与出行",
+      "title": "社交流量与折扣优惠,以点击率论成败。",
+      "description": "Swyp 的社交流量、餐饮代金券与免费 WiFi 组合套餐,需要一场以点击率而非单纯曝光量证明自身的活动。",
+      "objective": "安装量",
+      "market": "阿联酋",
+      "duration": "2个月",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "安装量"
+        },
+        {
+          "value": "10%",
+          "label": "点击率"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/etisalat-swyp.jpg"
+      }
+    },
+    {
+      "slug": "zain-iraq-app",
+      "client": "Zain Iraq",
+      "category": "media-products",
+      "sector": "电信与出行",
+      "title": "一个应用,管理你的整条线路。",
+      "description": "Zain Iraq 账户管理应用，充值、查询账单、话费转账，需要在两个月的投放周期内验证安装量效果。",
+      "objective": "安装量",
+      "market": "伊拉克",
+      "duration": "2个月",
+      "results": [
+        {
+          "value": "70K+",
+          "label": "安装量"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/zain-iraq-app.jpg"
+      }
+    },
+    {
+      "slug": "redbull-mobile",
+      "client": "RedBull Mobile",
+      "category": "media-products",
+      "sector": "电信与出行",
+      "title": "全新移动体验,以注册量论成败。",
+      "description": "RedBull Mobile 进军沙特阿拉伯市场,需要在品牌能量之外,持续验证真实的SIM卡与套餐订单量。",
+      "objective": "SIM卡与套餐订单",
+      "market": "沙特阿拉伯",
+      "duration": "持续进行",
+      "results": [
+        {
+          "value": "25K+",
+          "label": "注册与SIM卡订单"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/redbull-mobile.jpg"
+      }
+    },
+    {
+      "slug": "oodi-app",
+      "client": "Oodi",
+      "category": "media-products",
+      "sector": "电信与出行",
+      "title": "生而数字的网络,以SIM卡订单论成败。",
+      "description": "Oodi 基于 Zain 4.5G+ 网络打造的生活方式服务,需要在伊拉克全境带来真实的SIM卡订单,而不仅仅是打开应用。",
+      "objective": "SIM卡订单",
+      "market": "伊拉克",
+      "duration": "3个月",
+      "results": [
+        {
+          "value": "15K+",
+          "label": "订单量"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/oodi-app.jpg"
+      }
+    },
+    {
+      "slug": "bolt-app",
+      "client": "Bolt",
+      "category": "media-products",
+      "sector": "电信与出行",
+      "title": "网约车服务,以首单出行为导向优化。",
+      "description": "Bolt 平价出行应用,需要的安装量能够一路转化至完成首单出行,而不仅仅是下载。",
+      "objective": "安装量,以首单出行为导向优化",
+      "market": "沙特阿拉伯",
+      "duration": "持续进行",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "安装量"
+        },
+        {
+          "value": "2K+",
+          "label": "首单出行"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/bolt-app.jpg"
+      }
+    },
+    {
+      "slug": "careem-ride-hailing",
+      "client": "Careem",
+      "category": "media-products",
+      "sector": "电信与出行",
+      "title": "首单出行,借助注意力指标精准驱动。",
+      "description": "Careem 需要同时在三个市场提升首单出行量，活动采用基于注意力的定向策略,以达成预定KPI。",
+      "objective": "网约车活动",
+      "market": "伊拉克、约旦、埃及",
+      "duration": "持续进行",
+      "results": [
+        {
+          "value": "50K+",
+          "label": "出行单量"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/careem-ride-hailing.jpg"
+      }
+    },
+    {
+      "slug": "ekar-carshare",
+      "client": "ekar",
+      "category": "media-products",
+      "sector": "电信与出行",
+      "title": "中东增长最快的共享汽车平台,一部手机即可预约。",
+      "description": "ekar 的注册转化路径,必须一路延伸至完成首单预约,而不能止步于安装。",
+      "objective": "注册量,以首单出行为导向优化",
+      "market": "沙特阿拉伯",
+      "duration": "持续进行",
+      "results": [
+        {
+          "value": "150K+",
+          "label": "安装量"
+        },
+        {
+          "value": "4K+",
+          "label": "注册量"
+        },
+        {
+          "value": "1K+",
+          "label": "首单出行"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/ekar-carshare.jpg"
+      }
+    },
+    {
+      "slug": "tumi-dooh-network",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "霸屏行动,逐屏推进。",
+      "description": "Alpha Bravo 发布背后的数字户外投放，高端大幅面点位依序铺排于商场与高停留场景,以媒体标准规划与衡量,而非仅仅作为装饰。",
+      "objective": "DOOH",
+      "market": "阿联酋",
+      "results": [
+        {
+          "value": "高端",
+          "label": "大幅面 DOOH 网络"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/ooh-dooh-v3.mp4",
+        "poster": "/assets/reel/ooh-dooh-v3.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "tumi-dubai-mall",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "迪拜市中心，亮起 TUMI。",
+      "description": "Alpha Bravo 战役登上迪拜购物中心的地标数字外墙：高端大幅面 DOOH 矗立于市中心核心地带，投放时段精准锁定该片区傍晚的客流高峰。",
+      "objective": "DOOH",
+      "market": "阿联酋：迪拜市中心",
+      "media": {
+        "poster": "/assets/case-studies/tumi-dubai-mall.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "tumi-szr-business-bay",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "谢赫扎耶德大道，就此拿下。",
+      "description": "大幅面数字点位沿谢赫扎耶德大道与商业湾一路铺开，在这条全城车流最密集的交通走廊上，让战役规模化地映入每日通勤人群的视野。",
+      "objective": "DOOH",
+      "market": "阿联酋：迪拜",
+      "media": {
+        "poster": "/assets/case-studies/tumi-szr-business-bay.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "tumi-jbr",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "一座海滨天桥，化身广告牌。",
+      "description": "为 TUMI x Bullet Train 联名在 JBR 完成整桥横幅霸屏：双语创意，横跨迪拜最繁忙的滨海休闲长廊之一。",
+      "objective": "OOH 霸屏",
+      "market": "阿联酋：JBR",
+      "media": {
+        "poster": "/assets/case-studies/tumi-jbr.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "samsonite-triple-crown",
+      "client": "Samsonite",
+      "category": "ooh-dooh",
+      "title": "三冠立柱，收入囊中。",
+      "description": "Samsonite 登上谢赫扎耶德大道最顶级的 DOOH：三冠立柱，三面连续的高端版位，雄踞这座城市的标志性主干道。",
+      "objective": "高端 DOOH",
+      "market": "阿联酋：迪拜",
+      "results": [
+        {
+          "value": "三冠立柱",
+          "label": "谢赫扎耶德大道高端点位"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/samsonite-triple-crown.jpg"
+      },
+      "logo": "/assets/clients/samsonite.png"
+    },
+    {
+      "slug": "emirates-munich",
+      "client": "Emirates",
+      "category": "ooh-dooh",
+      "title": "与会代表，落地即见。",
+      "description": "面向出席慕尼黑物流盛会的与会代表建立认知：本轮投放围绕 Cargo Village 及周边核心商场进行地理定位，在商务出行的场景中，实现精准户外触达。",
+      "objective": "地理定位 DOOH",
+      "market": "德国：慕尼黑",
+      "media": {
+        "poster": "/assets/case-studies/emirates-munich.jpg"
+      },
+      "logo": "/assets/clients/emirates.png"
+    },
+    {
+      "slug": "aldar-london",
+      "client": "Aldar Properties",
+      "category": "ooh-dooh",
+      "title": "亚斯岛，在伦敦街头打响。",
+      "description": "为 Aldar 全新的亚斯岛地产项目造势并建立认知：投放与车流密度同步，让每一次曝光都落在可见度与触达的最高点。",
+      "objective": "品牌认知",
+      "market": "英国：伦敦",
+      "media": {
+        "poster": "/assets/case-studies/aldar-london.jpg"
+      }
+    },
+    {
+      "slug": "saudi-tourism-india",
+      "client": "Saudi Tourism",
+      "category": "ooh-dooh",
+      "title": "一个全新目的地，规模化亮相。",
+      "description": "为沙特的全新旅游目的地在新德里与孟买建立认知，覆盖两城的核心主干道与高端住宅区。",
+      "objective": "品牌认知",
+      "market": "印度：德里与孟买",
+      "media": {
+        "poster": "/assets/case-studies/saudi-tourism-india.jpg"
+      }
+    },
+    {
+      "slug": "yas-island-india",
+      "client": "Yas Island · Abu Dhabi",
+      "category": "ooh-dooh",
+      "title": "DOOH，延展数字触达。",
+      "description": "让 DOOH 成为数字视频的触达延伸：在机场与餐酒吧触达高净值与生活方式型旅客，并对已曝光人群在 DOOH 与数字媒体之间进行再定向。",
+      "objective": "触达延伸",
+      "market": "印度",
+      "media": {
+        "poster": "/assets/case-studies/yas-island-india.jpg"
+      }
+    },
+    {
+      "slug": "lufthansa-india",
+      "client": "Lufthansa",
+      "category": "ooh-dooh",
+      "title": "新航线，落地街头。",
+      "description": "面向德里与孟买的旅客，为汉莎航空的新航线建立认知：一轮路侧媒体网络投放，覆盖两城的核心交通走廊。",
+      "objective": "品牌认知",
+      "market": "印度：德里与孟买",
+      "media": {
+        "poster": "/assets/case-studies/lufthansa-india.jpg"
+      }
+    },
+    {
+      "slug": "adnoc-national-stage",
+      "client": "ADNOC",
+      "category": "brand-activations",
+      "title": "一座国家级舞台,为规模而建。",
+      "description": "为区域内要求最严苛的企业舞台之一提供空间设计、制作搭建与演出交付，以国家级规模完成工程设计、搭建与现场运行。",
+      "objective": "现场制作",
+      "results": [
+        {
+          "value": "现场",
+          "label": "大型活动现场制作"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/adnoc-xl.mp4",
+        "poster": "/assets/reel/adnoc-xl.jpg"
+      },
+      "logo": "/assets/work-logos/adnoc.png",
+      "link": "/work/adnoc"
+    },
+    {
+      "slug": "dubai-harbour-christmas",
+      "client": "Dubai Harbour",
+      "category": "brand-activations",
+      "title": "一座港湾,为节日而点亮。",
+      "description": "迪拜港圣诞季,一次完整的节庆目的地打造:氛围美陈、舞台搭建与现场演出编排,让滨水区变身为整座城市的节日地标。",
+      "objective": "目的地",
+      "results": [
+        {
+          "value": "节庆",
+          "label": "节日目的地整体打造"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/christmas-xl.mp4",
+        "poster": "/assets/reel/christmas-xl.jpg"
+      },
+      "link": "/work/dubai-harbour-christmas"
+    },
+    {
+      "slug": "talabat-motb",
+      "client": "Talabat",
+      "category": "brand-activations",
+      "title": "一座让人甘愿排队的展台。",
+      "description": "为 Talabat 在阿联酋购物中心打造的展台创意与设计深化，一场为互动参与而精心构建的零售剧场。",
+      "objective": "体验营销",
+      "market": "阿联酋",
+      "results": [
+        {
+          "value": "商场",
+          "label": "创意、设计与搭建"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/talabat-xl.mp4",
+        "poster": "/assets/reel/talabat-xl.jpg"
+      },
+      "logo": "/assets/work-logos/talabat.png",
+      "link": "/work/talabat-motb"
+    },
+    {
+      "slug": "tumi-alpha-bravo",
+      "client": "TUMI",
+      "category": "brand-activations",
+      "title": "一场发布。每一块屏幕。",
+      "description": "为 Alpha Bravo 系列打造的电影级主打影片,延展为零售剧场、户外媒体与社交短版内容,覆盖整个海湾地区，一场发布,完整登上这一地区目光所及的每一块屏幕。",
+      "objective": "发布霸屏",
+      "market": "海湾地区",
+      "results": [
+        {
+          "value": "全系列",
+          "label": "影院 → 零售 → DOOH → 社交"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/tumi-xl.mp4",
+        "poster": "/assets/reel/tumi-xl.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png",
+      "link": "/work/tumi-alpha-bravo"
+    },
+    {
+      "slug": "five-guys-dxb",
+      "client": "Five Guys",
+      "category": "brand-activations",
+      "title": "一场机场霸屏,恰到火候。",
+      "description": "为 Five Guys 上市对迪拜国际机场进行的小型霸屏，在区域内最繁忙的门户枢纽,布局高停留时长点位。",
+      "objective": "机场霸屏",
+      "market": "阿联酋",
+      "results": [
+        {
+          "value": "迪拜机场",
+          "label": "机场上市霸屏"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/fiveguys-xl.mp4",
+        "poster": "/assets/reel/fiveguys-xl.jpg"
+      },
+      "logo": "/assets/work-logos/five-guys.png",
+      "link": "/work/five-guys-dxb"
+    },
+    {
+      "slug": "g20-summit",
+      "client": "G-20 Summit",
+      "category": "brand-activations",
+      "title": "全世界都在注视。而会场,由我们打造。",
+      "description": "为全球最受瞩目的外交舞台之一提供空间设计、制作搭建与影片摄制，在新德里与果阿,如期完美交付。",
+      "objective": "世界舞台",
+      "market": "印度",
+      "results": [
+        {
+          "value": "世界舞台",
+          "label": "空间与媒体制作"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/g20-xl.mp4",
+        "poster": "/assets/reel/g20-xl.jpg"
+      },
+      "link": "/work/g20-summit"
+    },
+    {
+      "slug": "icc-kris-fade",
+      "client": "Amazon",
+      "category": "brand-activations",
+      "title": "板球最沸腾的球迷时刻。",
+      "description": "为 Amazon 打造、携手 Kris Fade 的赛事活动：为区域内最盛大的体育时刻之一呈现内容、现场报道与球迷体验，由一位坐拥125万粉丝的主持人领衔。",
+      "objective": "球迷体验",
+      "results": [
+        {
+          "value": "1.25M",
+          "label": "粉丝主持人 · 赛事全程包揽"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/icc-xl.mp4",
+        "poster": "/assets/reel/icc-xl.jpg"
+      },
+      "logo": "/assets/clients/amazon.png",
+      "link": "/work/icc-kris-fade"
+    },
+    {
+      "slug": "mastercard-brand-film",
+      "client": "Mastercard",
+      "category": "brand-activations",
+      "title": "一部品牌影片,踩着节拍剪成。",
+      "description": "为 Mastercard 打造的品牌活动影片，战役的关键瞬间以一段连贯剪辑一气呵成,与音乐节拍精准同步。",
+      "objective": "品牌影片",
+      "media": {
+        "video": "/assets/reel/mastercard-xl.mp4",
+        "poster": "/assets/reel/mastercard-xl.jpg"
+      },
+      "logo": "/assets/work-logos/mastercard.png",
+      "link": "/work/mastercard"
+    },
+    {
+      "slug": "bose-sound-staged",
+      "client": "Bose",
+      "category": "brand-activations",
+      "title": "声音,登台。",
+      "description": "为 Bose 打造的演出影片，从母版剪辑中撷取九个节拍,重新剪辑为一段让声音仿佛触手可及的连续影像。",
+      "objective": "品牌影片",
+      "media": {
+        "video": "/assets/reel/bose-xl.mp4",
+        "poster": "/assets/reel/bose-xl.jpg"
+      },
+      "logo": "/assets/work-logos/bose.png",
+      "link": "/work/bose"
+    },
+    {
+      "slug": "dubai-fdi-film",
+      "client": "Dubai FDI",
+      "category": "brand-activations",
+      "title": "向世界推介迪拜。",
+      "description": "为迪拜投资发展局(Dubai FDI)打造的宣传影片，以明快节奏,向全球观众讲述这座城市的投资故事。",
+      "objective": "宣传影片",
+      "media": {
+        "video": "/assets/reel/fdi-xl.mp4",
+        "poster": "/assets/reel/fdi-xl.jpg"
+      },
+      "link": "/work/dubai-fdi"
+    },
+    {
+      "slug": "kia-carens-clavis",
+      "client": "Kia",
+      "category": "brand-activations",
+      "title": "Carens Clavis EV,为前路而剪。",
+      "description": "起亚2025款 Carens Clavis EV 产品影片,重剪为最凌厉的精华片段。",
+      "objective": "产品影片",
+      "media": {
+        "video": "/assets/reel/kia-xl.mp4",
+        "poster": "/assets/reel/kia-xl.jpg"
+      }
+    },
+    {
+      "slug": "f1-arabic-promo",
+      "client": "F1 · Arabic",
+      "category": "brand-activations",
+      "title": "赛事周,以阿拉伯语呈现。",
+      "description": "面向阿拉伯语观众的一级方程式(Formula 1)宣传影片，十二秒,呈现完整冲刺。",
+      "objective": "宣传影片",
+      "media": {
+        "video": "/assets/reel/f1-xl.mp4",
+        "poster": "/assets/reel/f1-xl.jpg"
+      }
+    }
+  ]
+}

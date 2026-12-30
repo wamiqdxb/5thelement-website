@@ -1,0 +1,1536 @@
+{
+  "label": "( Case studies )",
+  "heading": "Proof!\nNot Just Promises",
+  "intro": "Three disciplines, one standard of proof: the performance flights, takeovers and builds behind the numbers. Pick a category to explore the work.",
+  "categories": [
+    {
+      "id": "media-products",
+      "name": "Media Products",
+      "tagline": "Performance campaigns, measured on booked results.",
+      "description": "Performance flights across banking, fintech, crypto, retail, gaming and telecom, every figure a real, delivered result from the credentials deck.",
+      "poster": "/assets/reel/media-products-v4.jpg"
+    },
+    {
+      "id": "ooh-dooh",
+      "name": "OOH / DOOH",
+      "tagline": "Streets, screens and skylines, measured for footfall.",
+      "description": "From premium unipoles and mall facades to bridge takeovers, airports and city corridors across four countries: out-of-home planned, bought and measured like media.",
+      "poster": "/assets/reel/tumi-xl.jpg"
+    },
+    {
+      "id": "brand-activations",
+      "name": "Brand Activations",
+      "tagline": "Experiences, environments and films people return to.",
+      "description": "World stages, launch takeovers, retail theatre, seasonal destinations and brand films: concepted, fabricated and delivered by our own production teams.",
+      "poster": "/assets/reel/g20-xl.jpg"
+    }
+  ],
+  "sectors": [
+    "Banking",
+    "Finance & Fintech",
+    "Crypto & Trading",
+    "Retail & QSR",
+    "Gaming",
+    "Telecom & Mobility"
+  ],
+  "items": [
+    {
+      "slug": "scb-priority-cashback",
+      "client": "Standard Chartered Bank",
+      "category": "media-products",
+      "sector": "Banking",
+      "title": "Cross-selling cashback, priced on the lead.",
+      "description": "SCB's Priority Cashback benefit needed to cross-sell credit cards, insurance and mortgage loans through one account, measured strictly on lead quality.",
+      "objective": "CPL",
+      "market": "UAE",
+      "duration": "6 weeks",
+      "results": [
+        {
+          "value": "160",
+          "label": "Leads delivered"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/scb-priority-cashback.jpg"
+      }
+    },
+    {
+      "slug": "scb-priority-cashback-phase2",
+      "client": "Standard Chartered Bank",
+      "category": "media-products",
+      "sector": "Banking",
+      "title": "Priority Cashback, phase two.",
+      "description": "A second flight of the Priority Cashback cross-sell, repeating the same CPL discipline across credit cards, insurance and mortgage loans.",
+      "objective": "CPL",
+      "market": "UAE",
+      "duration": "6 weeks",
+      "results": [
+        {
+          "value": "165",
+          "label": "Leads delivered"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/scb-priority-cashback-phase2.jpg"
+      }
+    },
+    {
+      "slug": "scb-affluent",
+      "client": "Standard Chartered Bank",
+      "category": "media-products",
+      "sector": "Banking",
+      "title": "Onboarding affluent accounts, from a single opening.",
+      "description": "SCB set out to onboard Priority Cashback customers directly from current-account openings, a one-week sprint measured on real accounts opened.",
+      "objective": "Account opening",
+      "market": "UAE",
+      "duration": "1 week",
+      "results": [
+        {
+          "value": "165",
+          "label": "Leads delivered"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/scb-affluent.jpg"
+      }
+    },
+    {
+      "slug": "al-hilal-ahlan-onboarding",
+      "client": "Al Hilal Bank",
+      "category": "media-products",
+      "sector": "Banking",
+      "title": "Islamic banking, opened in a week.",
+      "description": "Ahlan by Al Hilal Bank promised an account opened in minutes, the campaign had to prove that promise at volume, in just seven days.",
+      "objective": "Account opening",
+      "market": "UAE",
+      "duration": "1 week",
+      "results": [
+        {
+          "value": "250K+",
+          "label": "Installs"
+        },
+        {
+          "value": "15K+",
+          "label": "Accounts opened"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/al-hilal-ahlan-onboarding.jpg"
+      },
+      "logo": "/assets/work-logos/al-hilal.png"
+    },
+    {
+      "slug": "fab-mega-campaign",
+      "client": "FAB",
+      "category": "media-products",
+      "sector": "Banking",
+      "title": "Cost per qualified lead, delivered at scale.",
+      "description": "Personal loans at rates as low as 3.99% needed a performance engine that could prove itself on cost-per-qualified-lead, not just reach.",
+      "objective": "CPQL",
+      "market": "UAE",
+      "duration": "6 weeks",
+      "results": [
+        {
+          "value": "190K+",
+          "label": "Impressions"
+        },
+        {
+          "value": "2K+",
+          "label": "Clicks"
+        },
+        {
+          "value": "0.3%",
+          "label": "Conversion rate"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-mega-campaign.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "fab-e11-launch",
+      "client": "FAB",
+      "category": "media-products",
+      "sector": "Banking",
+      "title": "A signature e-Dirham card, launched cashless.",
+      "description": "FAB's e11 card promised payments with no cash and no cards, the launch campaign had to prove conversion at a materially higher rate than the bank's usual benchmark.",
+      "objective": "CPQL",
+      "market": "UAE",
+      "duration": "6 weeks",
+      "results": [
+        {
+          "value": "804.5K+",
+          "label": "Impressions"
+        },
+        {
+          "value": "2.2K+",
+          "label": "Clicks"
+        },
+        {
+          "value": "4.9%",
+          "label": "Conversion rate"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-e11-launch.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "samba-back-to-school",
+      "client": "Samba Bank",
+      "category": "media-products",
+      "sector": "Banking",
+      "title": "A back-to-school personal loan offer, at national reach.",
+      "description": "Samba's seasonal personal loan promotion needed reach and lead quality in the same campaign, millions of impressions converting into real applications.",
+      "objective": "CPL",
+      "market": "KSA",
+      "duration": "6 weeks",
+      "results": [
+        {
+          "value": "4M+",
+          "label": "Impressions"
+        },
+        {
+          "value": "30K+",
+          "label": "Clicks"
+        },
+        {
+          "value": "0.5%",
+          "label": "Conversion rate"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/samba-back-to-school.jpg"
+      }
+    },
+    {
+      "slug": "hsbc-3-product-offer",
+      "client": "HSBC",
+      "category": "media-products",
+      "sector": "Banking",
+      "title": "Three products, one offer, one funnel.",
+      "description": "HSBC's personal loan and credit card cashback bundle needed a CTR that beat benchmark before it could earn the lead volume the bank wanted.",
+      "objective": "CPL",
+      "market": "Qatar",
+      "duration": "6 weeks",
+      "results": [
+        {
+          "value": "2.7M+",
+          "label": "Impressions"
+        },
+        {
+          "value": "0.42%",
+          "label": "CTR"
+        },
+        {
+          "value": "2.38%",
+          "label": "Conversion rate"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/hsbc-3-product-offer.jpg"
+      }
+    },
+    {
+      "slug": "hsbc-cashback-credit-card",
+      "client": "HSBC",
+      "category": "media-products",
+      "sector": "Banking",
+      "title": "Unlimited cashback, sold on conversion.",
+      "description": "Zero joining fees and no redemption required, HSBC's cashback credit card needed a conversion rate that cleared the bank's own benchmark.",
+      "objective": "CPL",
+      "market": "UAE",
+      "duration": "6 weeks",
+      "results": [
+        {
+          "value": "395K+",
+          "label": "Impressions"
+        },
+        {
+          "value": "0.14%",
+          "label": "CTR"
+        },
+        {
+          "value": "7.17%",
+          "label": "Conversion rate"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/hsbc-cashback-credit-card.jpg"
+      }
+    },
+    {
+      "slug": "meem-bank-lead-gen",
+      "client": "Meem Bank",
+      "category": "media-products",
+      "sector": "Banking",
+      "title": "An instalment program, generating leads above plan.",
+      "description": "Meem's As'hal instalment program let customers convert purchases into 0%-start repayment plans up to 24 months, the lead-gen campaign beat its booked target by 4.73%.",
+      "objective": "CPL",
+      "market": "KSA",
+      "duration": "1 month",
+      "results": [
+        {
+          "value": "391,371",
+          "label": "Impressions"
+        },
+        {
+          "value": "7,188",
+          "label": "Clicks"
+        },
+        {
+          "value": "155",
+          "label": "Leads delivered"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/meem-bank-lead-gen.jpg"
+      }
+    },
+    {
+      "slug": "al-hilal-digital",
+      "client": "Al Hilal Bank",
+      "category": "media-products",
+      "sector": "Banking",
+      "title": "A lifestyle super app, opened at scale.",
+      "description": "Al Hilal reimagined as a lifestyle super app, the campaign had to drive sign-ups and real account openings, not just downloads.",
+      "objective": "Sign-ups & account opening",
+      "market": "UAE",
+      "duration": "Ongoing",
+      "results": [
+        {
+          "value": "70K+",
+          "label": "Signups"
+        },
+        {
+          "value": "25K+",
+          "label": "Accounts opened"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/al-hilal-digital.jpg"
+      },
+      "logo": "/assets/work-logos/al-hilal.png"
+    },
+    {
+      "slug": "mashreq-neo",
+      "client": "Mashreq Neo",
+      "category": "media-products",
+      "sector": "Banking",
+      "title": "The UAE's first branchless bank, opened on mobile.",
+      "description": "MashreqNeo's smartphone-only banking needed to prove that a fully branchless account could still be opened at real volume.",
+      "objective": "Account openings",
+      "market": "UAE",
+      "duration": "2 months",
+      "results": [
+        {
+          "value": "7K+",
+          "label": "Signups"
+        },
+        {
+          "value": "500+",
+          "label": "Accounts opened"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/mashreq-neo.jpg"
+      },
+      "logo": "/assets/clients/mashreq.png"
+    },
+    {
+      "slug": "fab-app",
+      "client": "FAB",
+      "category": "media-products",
+      "sector": "Banking",
+      "title": "The bank, in your hand.",
+      "description": "The FAB Mobile app needed installs that exceeded the client's own booked target, not just met it.",
+      "objective": "Installs",
+      "market": "UAE",
+      "duration": "Ongoing",
+      "results": [
+        {
+          "value": "30K+",
+          "label": "Installs"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-app.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "fab-dubai-first",
+      "client": "FAB · Dubai First",
+      "category": "media-products",
+      "sector": "Banking",
+      "title": "A mobile-first bank, onboarded seamlessly.",
+      "description": "Dubai First's mobile-first experience, spending, rewards and statements in one app, needed a seamless digital onboarding journey to prove itself on installs.",
+      "objective": "Installs",
+      "market": "UAE",
+      "duration": "Ongoing",
+      "results": [
+        {
+          "value": "15K+",
+          "label": "Installs"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-dubai-first.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "adcb-hayyak",
+      "client": "ADCB Hayyak",
+      "category": "media-products",
+      "sector": "Banking",
+      "title": "Banking, opened in minutes, at volume.",
+      "description": "Salaried, self-employed or a homemaker, ADCB Hayyak promised a banking relationship that starts in minutes. The campaign had to prove installs converted into real accounts.",
+      "objective": "Installs",
+      "market": "UAE",
+      "duration": "Ongoing",
+      "results": [
+        {
+          "value": "30K+",
+          "label": "Installs"
+        },
+        {
+          "value": "5K+",
+          "label": "Accounts opened"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/adcb-hayyak.jpg"
+      }
+    },
+    {
+      "slug": "yap-digital",
+      "client": "YAP",
+      "category": "media-products",
+      "sector": "Banking",
+      "title": "Digital banking, signed up in 30 seconds.",
+      "description": "YAP's promise, no hidden fees, no minimum balance, a 30-second sign-up, needed a funnel that carried all the way through to verified KYC.",
+      "objective": "Installs & KYC",
+      "market": "UAE",
+      "duration": ", ",
+      "results": [
+        {
+          "value": "95K+",
+          "label": "Installs"
+        },
+        {
+          "value": "10K+",
+          "label": "Sign-ups"
+        },
+        {
+          "value": "4K+",
+          "label": "KYC completions"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/yap-digital.jpg"
+      }
+    },
+    {
+      "slug": "stc-pay",
+      "client": "STC Pay",
+      "category": "media-products",
+      "sector": "Finance & Fintech",
+      "title": "A digital wallet, driving a million transactions.",
+      "description": "STC Pay's secure integrated wallet needed to exceed a forecast of over a million in-app events across local and international transfers.",
+      "objective": "1M+ in-app events",
+      "market": "KSA",
+      "duration": "Ongoing",
+      "results": [
+        {
+          "value": "250K+",
+          "label": "Installs"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/stc-pay.jpg"
+      },
+      "logo": "/assets/clients/stc.png"
+    },
+    {
+      "slug": "mobily-pay",
+      "client": "Mobily Pay",
+      "category": "media-products",
+      "sector": "Finance & Fintech",
+      "title": "Daily payments, made from one app.",
+      "description": "Mobily Pay positioned itself as the go-to for daily transactions and international transfers, the campaign was measured purely on app installs.",
+      "objective": "App installs",
+      "market": "KSA",
+      "duration": "Ongoing",
+      "results": [
+        {
+          "value": "55K+",
+          "label": "Installs"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/mobily-pay.jpg"
+      }
+    },
+    {
+      "slug": "e-money-etisalat",
+      "client": "e& money",
+      "category": "media-products",
+      "sector": "Finance & Fintech",
+      "title": "The UAE's first licensed digital wallet, at scale.",
+      "description": "e& money, the fintech arm of e& life, needed installs optimised to convert, the first digital wallet licensed by the UAE Central Bank had a conversion benchmark to beat.",
+      "objective": "App installs, optimised to conversion",
+      "market": "UAE",
+      "duration": "Ongoing",
+      "results": [
+        {
+          "value": "100K+",
+          "label": "Installs"
+        },
+        {
+          "value": "35%",
+          "label": "Conversion uplift"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/e-money-etisalat.jpg"
+      }
+    },
+    {
+      "slug": "urpay",
+      "client": "Urpay",
+      "category": "media-products",
+      "sector": "Finance & Fintech",
+      "title": "A digital wallet, built for everyday life.",
+      "description": "Urpay's variety of financial services and payment methods needed installs that converted, not just downloaded.",
+      "objective": "App installs, optimised to conversion",
+      "market": "KSA",
+      "duration": "3 months",
+      "results": [
+        {
+          "value": "50K+",
+          "label": "Installs"
+        },
+        {
+          "value": "30%",
+          "label": "Conversion uplift"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/urpay.jpg"
+      }
+    },
+    {
+      "slug": "western-union-registrations",
+      "client": "Western Union",
+      "category": "media-products",
+      "sector": "Banking",
+      "title": "Better rates, sold across four markets at once.",
+      "description": "Western Union's app promised better exchange rates and fees than sending money through a bank, a registrations campaign run simultaneously across four markets.",
+      "objective": "CPL",
+      "market": "Kuwait, Qatar, KSA & UAE",
+      "duration": "6 weeks",
+      "results": [
+        {
+          "value": "440",
+          "label": "Leads delivered"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/western-union-registrations.jpg"
+      }
+    },
+    {
+      "slug": "western-union-fintech",
+      "client": "Western Union",
+      "category": "media-products",
+      "sector": "Finance & Fintech",
+      "title": "Registrations, exceeding benchmark.",
+      "description": "A continuation of Western Union's better-rates promise, this flight was measured on cost-per-registration and cleared the agreed benchmark.",
+      "objective": "CPR",
+      "market": "Kuwait, Qatar, KSA & UAE",
+      "duration": "Ongoing",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "Registrations"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/western-union-fintech.jpg"
+      }
+    },
+    {
+      "slug": "tamam",
+      "client": "Tamam",
+      "category": "media-products",
+      "sector": "Finance & Fintech",
+      "title": "Shari'a-compliant microfinance, built for registrations.",
+      "description": "Tamam's Tawarruq-compliant microfinance product needed registration volume that converted into real loan applications, not just app opens.",
+      "objective": "Registrations",
+      "market": "KSA",
+      "duration": "Ongoing",
+      "results": [
+        {
+          "value": "40K+",
+          "label": "Registrations"
+        },
+        {
+          "value": "15%",
+          "label": "Conversion to loans"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/tamam.jpg"
+      }
+    },
+    {
+      "slug": "amana-capital-demo",
+      "client": "Amana Capital",
+      "category": "media-products",
+      "sector": "Crypto & Trading",
+      "title": "A trial account, turned into a real lead pipeline.",
+      "description": "Amana Capital's demo-account offer needed to prove out lead generation before the client committed further budget to the live-account campaign.",
+      "objective": "Form registration",
+      "market": "GCC",
+      "duration": "4 months",
+      "results": [
+        {
+          "value": "350+",
+          "label": "Leads"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/amana-capital-demo.jpg"
+      }
+    },
+    {
+      "slug": "amana-capital-real",
+      "client": "Amana Capital",
+      "category": "media-products",
+      "sector": "Crypto & Trading",
+      "title": "From trial to real trading accounts.",
+      "description": "The follow-on campaign for Amana Capital's live trading platform, forex, crypto, commodities and stock indices, built on the demo flight's lead volume.",
+      "objective": "Form registration",
+      "market": "GCC",
+      "duration": "4 months",
+      "results": [
+        {
+          "value": "400+",
+          "label": "Leads"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/amana-capital-real.jpg"
+      }
+    },
+    {
+      "slug": "alvexo",
+      "client": "Alvexo",
+      "category": "media-products",
+      "sector": "Crypto & Trading",
+      "title": "Seamless execution, sold on registrations.",
+      "description": "Alvexo's trading platform needed form registrations across three markets at once, measured on lead volume alone.",
+      "objective": "Form registration",
+      "market": "UAE, Kuwait, Qatar",
+      "duration": "2 months",
+      "results": [
+        {
+          "value": "150+",
+          "label": "Leads"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/alvexo.jpg"
+      }
+    },
+    {
+      "slug": "gulf-trader",
+      "client": "Gulf Trader",
+      "category": "media-products",
+      "sector": "Crypto & Trading",
+      "title": "A daily earning opportunity, sold on registrations.",
+      "description": "Gulf Trader's promise of daily earning potential needed a lead-generation campaign that could prove real registration volume in a single market.",
+      "objective": "Form registration",
+      "market": "Qatar",
+      "duration": "1 month",
+      "results": [
+        {
+          "value": "100+",
+          "label": "Leads"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/gulf-trader.jpg"
+      }
+    },
+    {
+      "slug": "cfi",
+      "client": "CFI",
+      "category": "media-products",
+      "sector": "Crypto & Trading",
+      "title": "A commission-free exchange, sold on trust.",
+      "description": "CFI's no-commission platform, backed by well-known industry names, needed registrations across two regions in a single month.",
+      "objective": "Form registration",
+      "market": "GCC, MENA",
+      "duration": "1 month",
+      "results": [
+        {
+          "value": "400+",
+          "label": "Leads"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/cfi.jpg"
+      }
+    },
+    {
+      "slug": "evest",
+      "client": "Evest",
+      "category": "media-products",
+      "sector": "Crypto & Trading",
+      "title": "First-time deposits, delivered fast.",
+      "description": "Evest's trading platform needed real first-time deposits, not just sign-ups, across two markets in six weeks.",
+      "objective": "First-time deposits",
+      "market": "UAE & KSA",
+      "duration": "6 weeks",
+      "results": [
+        {
+          "value": "100+",
+          "label": "First-time deposits"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/evest.jpg"
+      }
+    },
+    {
+      "slug": "m2-crypto-installs",
+      "client": "M2",
+      "category": "media-products",
+      "sector": "Crypto & Trading",
+      "title": "Global installs, engineered down to KYC.",
+      "description": "M2's crypto trading platform needed more than installs, the funnel had to carry through registration and first-time deposit, globally.",
+      "objective": "App installs + first-time deposits",
+      "market": "Global",
+      "duration": "1 month",
+      "results": [
+        {
+          "value": "22K",
+          "label": "App installs"
+        },
+        {
+          "value": "7K+",
+          "label": "Registrations"
+        },
+        {
+          "value": "357",
+          "label": "First-time deposits"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/m2-crypto-installs.jpg"
+      }
+    },
+    {
+      "slug": "coinmena",
+      "client": "CoinMENA",
+      "category": "media-products",
+      "sector": "Crypto & Trading",
+      "title": "Buy and sell crypto, in your own currency.",
+      "description": "CoinMENA's local-currency crypto exchange needed first-time deposits proven out over a four-month flight.",
+      "objective": "App installs + first-time deposits",
+      "market": "UAE",
+      "duration": "4 months",
+      "results": [
+        {
+          "value": "300+",
+          "label": "First-time deposits"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/coinmena.jpg"
+      }
+    },
+    {
+      "slug": "binance-gcc-installs",
+      "client": "Binance",
+      "category": "media-products",
+      "sector": "Crypto & Trading",
+      "title": "The world's largest exchange, sold on trust.",
+      "description": "Binance's GCC push needed to convert brand trust, buy, sell and store Bitcoin, Ethereum and more, into real installs at pace.",
+      "objective": "App installs",
+      "market": "GCC",
+      "duration": "1 month",
+      "results": [
+        {
+          "value": "25K+",
+          "label": "Installs"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/binance-gcc-installs.jpg"
+      },
+      "logo": "/assets/clients/binance.png"
+    },
+    {
+      "slug": "redtag-footfall",
+      "client": "RedTag",
+      "category": "media-products",
+      "sector": "Retail & QSR",
+      "title": "In-store traffic, engineered with geo-targeting.",
+      "description": "RedTag's footfall campaign used geo audience targeting to capture competitors' customer segments and drive real store visits, in just ten days.",
+      "objective": "Footfall",
+      "market": "UAE",
+      "duration": "10 days",
+      "results": [
+        {
+          "value": "58K+",
+          "label": "In-store visits"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/redtag-footfall.jpg"
+      }
+    },
+    {
+      "slug": "carrefour-footfall",
+      "client": "Carrefour",
+      "category": "media-products",
+      "sector": "Retail & QSR",
+      "title": "Competitor footfall, converted at scale.",
+      "description": "Carrefour's footfall campaign across Ajman and Fujairah used the same geo-targeting playbook to pull competitors' customer segments in-store.",
+      "objective": "Awareness, optimised to footfall",
+      "market": "UAE: Ajman–Fujairah",
+      "duration": "6 weeks",
+      "results": [
+        {
+          "value": "68K+",
+          "label": "In-store visits"
+        },
+        {
+          "value": "3.6M+",
+          "label": "Impressions"
+        },
+        {
+          "value": "1.1M+",
+          "label": "Reach"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/carrefour-footfall.jpg"
+      }
+    },
+    {
+      "slug": "sephora-footfall",
+      "client": "Sephora",
+      "category": "media-products",
+      "sector": "Retail & QSR",
+      "title": "Beauty footfall, driven by geo-targeting.",
+      "description": "Sephora's footfall campaign across Ajman and Fujairah proved out real store visits from a geo-targeted digital audience.",
+      "objective": "Awareness, optimised to footfall",
+      "market": "UAE: Ajman–Fujairah",
+      "duration": "3 weeks",
+      "results": [
+        {
+          "value": "1.2M+",
+          "label": "Unique devices reached"
+        },
+        {
+          "value": "29K+",
+          "label": "Clicks"
+        },
+        {
+          "value": "1K+",
+          "label": "In-store visits"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/sephora-footfall.jpg"
+      }
+    },
+    {
+      "slug": "hardees-app",
+      "client": "Hardee's",
+      "category": "media-products",
+      "sector": "Retail & QSR",
+      "title": "Ordering food online, made exciting again.",
+      "description": "Hardee's needed a delivery-app campaign that moved both volume and revenue-generating users, not vanity installs.",
+      "objective": "Installs",
+      "market": "KSA",
+      "duration": "Ongoing",
+      "results": [
+        {
+          "value": "20K+",
+          "label": "Orders"
+        },
+        {
+          "value": "4.2M",
+          "label": "Impressions"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/hardees-app.jpg"
+      },
+      "logo": "/assets/clients/hardees.png"
+    },
+    {
+      "slug": "camel-dash-game",
+      "client": "Camel Dash",
+      "category": "media-products",
+      "sector": "Gaming",
+      "title": "A desert dash, driving installs above benchmark.",
+      "description": "Camel Dash's obstacle-race gameplay needed an install campaign that beat registration benchmarks across the GCC.",
+      "objective": "Installs",
+      "market": "GCC",
+      "duration": "2 months",
+      "results": [
+        {
+          "value": "9K+",
+          "label": "Installs"
+        },
+        {
+          "value": "20%",
+          "label": "Conversion rate"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/camel-dash-game.jpg"
+      }
+    },
+    {
+      "slug": "stc-play",
+      "client": "STC Play",
+      "category": "media-products",
+      "sector": "Gaming",
+      "title": "A gaming super app, for every team.",
+      "description": "STC Play's fan and gamer platform needed installs that converted into real engagement, not just downloads.",
+      "objective": "Installs, optimised to conversion",
+      "market": "KSA",
+      "duration": "2 months",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "Installs"
+        },
+        {
+          "value": "20%",
+          "label": "Conversion rate"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/stc-play.jpg"
+      },
+      "logo": "/assets/clients/stc.png"
+    },
+    {
+      "slug": "vov-gaming",
+      "client": "VOV Gaming",
+      "category": "media-products",
+      "sector": "Gaming",
+      "title": "A new gaming initiative, driving in-app purchases.",
+      "description": "VOV's platform for gamers, developers and dreamers across Saudi Arabia needed installs that converted into paying users.",
+      "objective": "Installs, optimised to purchase",
+      "market": "KSA",
+      "duration": "Ongoing",
+      "results": [
+        {
+          "value": "5K+",
+          "label": "Installs"
+        },
+        {
+          "value": "30%",
+          "label": "Purchase conversion"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/vov-gaming.jpg"
+      }
+    },
+    {
+      "slug": "boomer-fan-engagement",
+      "client": "Boomer",
+      "category": "media-products",
+      "sector": "Gaming",
+      "title": "Fan engagement, turned into paying users.",
+      "description": "Boomer11's premium fan-engagement app needed installs that converted into in-app purchases, across the MENA and GCC region.",
+      "objective": "Installs, optimised to purchase",
+      "market": "Global",
+      "duration": "2 months",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "Installs"
+        },
+        {
+          "value": "20%",
+          "label": "Purchase conversion"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/boomer-fan-engagement.jpg"
+      }
+    },
+    {
+      "slug": "my-stc-app",
+      "client": "My STC",
+      "category": "media-products",
+      "sector": "Telecom & Mobility",
+      "title": "A telecom app, exceeding its own quality bar.",
+      "description": "My STC's control-your-account app needed to clear STC's own app-quality indicators, not just hit an install number.",
+      "objective": "Installs",
+      "market": "KSA",
+      "duration": "1 month",
+      "results": [
+        {
+          "value": "5K+",
+          "label": "Installs"
+        },
+        {
+          "value": "34K",
+          "label": "Clicks"
+        },
+        {
+          "value": "15%",
+          "label": "Conversion rate"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/my-stc-app.jpg"
+      },
+      "logo": "/assets/clients/stc.png"
+    },
+    {
+      "slug": "mobily-app",
+      "client": "Mobily",
+      "category": "media-products",
+      "sector": "Telecom & Mobility",
+      "title": "Full account control, at a 6.5% conversion rate.",
+      "description": "Mobily's all-new app needed daily optimisation and pixel-level tracking to not just meet but exceed its booked installs.",
+      "objective": "Installs",
+      "market": "KSA",
+      "duration": "1 month",
+      "results": [
+        {
+          "value": "4K+",
+          "label": "Installs"
+        },
+        {
+          "value": "65K",
+          "label": "Clicks"
+        },
+        {
+          "value": "3%",
+          "label": "CTR"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/mobily-app.jpg"
+      }
+    },
+    {
+      "slug": "etisalat-swyp",
+      "client": "Etisalat · Swyp",
+      "category": "media-products",
+      "sector": "Telecom & Mobility",
+      "title": "Social data and discounts, sold on CTR.",
+      "description": "Swyp's bundle of social data, dining vouchers and free WiFi needed a campaign that proved itself on click-through, not just impressions.",
+      "objective": "Installs",
+      "market": "UAE",
+      "duration": "2 months",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "Installs"
+        },
+        {
+          "value": "10%",
+          "label": "CTR"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/etisalat-swyp.jpg"
+      }
+    },
+    {
+      "slug": "zain-iraq-app",
+      "client": "Zain Iraq",
+      "category": "media-products",
+      "sector": "Telecom & Mobility",
+      "title": "Manage your whole line, from one app.",
+      "description": "Zain Iraq's account-management app, recharge, view your bill, transfer credit, needed installs proven out over a two-month flight.",
+      "objective": "Installs",
+      "market": "Iraq",
+      "duration": "2 months",
+      "results": [
+        {
+          "value": "70K+",
+          "label": "Installs"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/zain-iraq-app.jpg"
+      }
+    },
+    {
+      "slug": "redbull-mobile",
+      "client": "RedBull Mobile",
+      "category": "media-products",
+      "sector": "Telecom & Mobility",
+      "title": "A new mobile experience, sold on sign-ups.",
+      "description": "RedBull Mobile's launch into KSA needed real SIM and package orders behind the brand energy, measured continuously.",
+      "objective": "SIM & package orders",
+      "market": "KSA",
+      "duration": "Ongoing",
+      "results": [
+        {
+          "value": "25K+",
+          "label": "Sign-ups & SIM orders"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/redbull-mobile.jpg"
+      }
+    },
+    {
+      "slug": "oodi-app",
+      "client": "Oodi",
+      "category": "media-products",
+      "sector": "Telecom & Mobility",
+      "title": "A digital-born network, sold on SIM orders.",
+      "description": "Oodi's lifestyle service, built on Zain's 4.5G+ network, needed real SIM card orders across Iraq, not just app opens.",
+      "objective": "SIM card orders",
+      "market": "Iraq",
+      "duration": "3 months",
+      "results": [
+        {
+          "value": "15K+",
+          "label": "Orders"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/oodi-app.jpg"
+      }
+    },
+    {
+      "slug": "bolt-app",
+      "client": "Bolt",
+      "category": "media-products",
+      "sector": "Telecom & Mobility",
+      "title": "Ride-hailing, optimised to the first ride.",
+      "description": "Bolt's low-cost ride app needed installs that converted all the way through to a booked first ride, not just a download.",
+      "objective": "Installs, optimised to first ride",
+      "market": "KSA",
+      "duration": "Ongoing",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "Installs"
+        },
+        {
+          "value": "2K+",
+          "label": "First rides"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/bolt-app.jpg"
+      }
+    },
+    {
+      "slug": "careem-ride-hailing",
+      "client": "Careem",
+      "category": "media-products",
+      "sector": "Telecom & Mobility",
+      "title": "First rides, engineered with attention metrics.",
+      "description": "Careem needed to escalate first rides across three markets at once, the campaign used attention-based targeting to hit the booked KPIs.",
+      "objective": "Ride-hailing campaign",
+      "market": "Iraq, Jordan, Egypt",
+      "duration": "Ongoing",
+      "results": [
+        {
+          "value": "50K+",
+          "label": "Rides"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/careem-ride-hailing.jpg"
+      }
+    },
+    {
+      "slug": "ekar-carshare",
+      "client": "ekar",
+      "category": "media-products",
+      "sector": "Telecom & Mobility",
+      "title": "The Middle East's fastest-growing carshare, booked from a phone.",
+      "description": "ekar's registration funnel had to carry all the way through to a booked first ride, not stop at the install.",
+      "objective": "Registrations, optimised to first ride",
+      "market": "KSA",
+      "duration": "Ongoing",
+      "results": [
+        {
+          "value": "150K+",
+          "label": "Installs"
+        },
+        {
+          "value": "4K+",
+          "label": "Registrations"
+        },
+        {
+          "value": "1K+",
+          "label": "First rides"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/ekar-carshare.jpg"
+      }
+    },
+    {
+      "slug": "tumi-dooh-network",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "The takeover, screen by screen.",
+      "description": "The digital out-of-home flight behind the Alpha Bravo launch, premium large-format placements sequenced across malls and high-dwell environments, planned and measured like media, not decoration.",
+      "objective": "DOOH",
+      "market": "UAE",
+      "results": [
+        {
+          "value": "Premium",
+          "label": "large-format DOOH network"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/ooh-dooh-v3.mp4",
+        "poster": "/assets/reel/ooh-dooh-v3.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "tumi-dubai-mall",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "Downtown, lit in TUMI.",
+      "description": "The Alpha Bravo campaign on Dubai Mall's landmark digital facade: premium large-format DOOH at the heart of Downtown, timed to the district's heaviest evening footfall.",
+      "objective": "DOOH",
+      "market": "UAE: Downtown Dubai",
+      "media": {
+        "poster": "/assets/case-studies/tumi-dubai-mall.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "tumi-szr-business-bay",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "Sheikh Zayed Road, claimed.",
+      "description": "Large-format digital placements along Sheikh Zayed Road and Business Bay, the city's densest traffic corridor, carrying the campaign past commuters at scale.",
+      "objective": "DOOH",
+      "market": "UAE: Dubai",
+      "media": {
+        "poster": "/assets/case-studies/tumi-szr-business-bay.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "tumi-jbr",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "A beachfront bridge, turned billboard.",
+      "description": "A full bridge banner takeover at JBR for TUMI x Bullet Train: bilingual creative over one of Dubai's busiest leisure promenades.",
+      "objective": "OOH takeover",
+      "market": "UAE: JBR",
+      "media": {
+        "poster": "/assets/case-studies/tumi-jbr.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "samsonite-triple-crown",
+      "client": "Samsonite",
+      "category": "ooh-dooh",
+      "title": "The Triple Crown, taken.",
+      "description": "Samsonite on the most premium DOOH on Sheikh Zayed Road: the Triple Crown unipoles, three consecutive premium faces on the city's signature artery.",
+      "objective": "Premium DOOH",
+      "market": "UAE: Dubai",
+      "results": [
+        {
+          "value": "Triple Crown",
+          "label": "SZR premium unipoles"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/samsonite-triple-crown.jpg"
+      },
+      "logo": "/assets/clients/samsonite.png"
+    },
+    {
+      "slug": "emirates-munich",
+      "client": "Emirates",
+      "category": "ooh-dooh",
+      "title": "Delegates, met on landing.",
+      "description": "Awareness among delegates attending Munich's logistics event: the flight was geo-targeted around Cargo Village and the key malls in its vicinity, precision out-of-home in a business-travel moment.",
+      "objective": "Geo-targeted DOOH",
+      "market": "Germany: Munich",
+      "media": {
+        "poster": "/assets/case-studies/emirates-munich.jpg"
+      },
+      "logo": "/assets/clients/emirates.png"
+    },
+    {
+      "slug": "aldar-london",
+      "client": "Aldar Properties",
+      "category": "ooh-dooh",
+      "title": "Yas Island, sold on London's roads.",
+      "description": "Hype and awareness for Aldar's new Yas Island properties, synched with vehicular density so every exposure landed at maximum visibility and reach.",
+      "objective": "Awareness",
+      "market": "UK: London",
+      "media": {
+        "poster": "/assets/case-studies/aldar-london.jpg"
+      }
+    },
+    {
+      "slug": "saudi-tourism-india",
+      "client": "Saudi Tourism",
+      "category": "ooh-dooh",
+      "title": "A new destination, announced at scale.",
+      "description": "Awareness for Saudi's new tourist destinations across New Delhi and Mumbai, covering the key arterial routes and premium residential areas.",
+      "objective": "Awareness",
+      "market": "India: Delhi & Mumbai",
+      "media": {
+        "poster": "/assets/case-studies/saudi-tourism-india.jpg"
+      }
+    },
+    {
+      "slug": "yas-island-india",
+      "client": "Yas Island · Abu Dhabi",
+      "category": "ooh-dooh",
+      "title": "DOOH, extending digital's reach.",
+      "description": "DOOH as a reach extension to digital video: affluent and lifestyle travellers reached in airports and restobars, with exposed audiences retargeted across DOOH and digital media.",
+      "objective": "Reach extension",
+      "market": "India",
+      "media": {
+        "poster": "/assets/case-studies/yas-island-india.jpg"
+      }
+    },
+    {
+      "slug": "lufthansa-india",
+      "client": "Lufthansa",
+      "category": "ooh-dooh",
+      "title": "New routes, at street level.",
+      "description": "Awareness for Lufthansa's new routes among travellers across Delhi and Mumbai, a roadside network flight covering the cities' key corridors.",
+      "objective": "Awareness",
+      "market": "India: Delhi & Mumbai",
+      "media": {
+        "poster": "/assets/case-studies/lufthansa-india.jpg"
+      }
+    },
+    {
+      "slug": "adnoc-national-stage",
+      "client": "ADNOC",
+      "category": "brand-activations",
+      "title": "A national stage, built to scale.",
+      "description": "Environment design, fabrication and show delivery for one of the region's most demanding corporate stages, engineered, built and run live at national scale.",
+      "objective": "Live production",
+      "results": [
+        {
+          "value": "Live",
+          "label": "large-format event production"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/adnoc-xl.mp4",
+        "poster": "/assets/reel/adnoc-xl.jpg"
+      },
+      "logo": "/assets/work-logos/adnoc.png",
+      "link": "/work/adnoc"
+    },
+    {
+      "slug": "dubai-harbour-christmas",
+      "client": "Dubai Harbour",
+      "category": "brand-activations",
+      "title": "A harbour, lit for the season.",
+      "description": "Christmas at Dubai Harbour, a full seasonal destination build: décor, staging and live programming that turned the waterfront into the city's festive landmark.",
+      "objective": "Destination",
+      "results": [
+        {
+          "value": "Seasonal",
+          "label": "festive destination takeover"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/christmas-xl.mp4",
+        "poster": "/assets/reel/christmas-xl.jpg"
+      },
+      "link": "/work/dubai-harbour-christmas"
+    },
+    {
+      "slug": "talabat-motb",
+      "client": "Talabat",
+      "category": "brand-activations",
+      "title": "A stand people queued for.",
+      "description": "Stand concept and design development for Talabat at Mall of the Emirates, retail theatre engineered for engagement.",
+      "objective": "Experiential",
+      "market": "UAE",
+      "results": [
+        {
+          "value": "MOTB",
+          "label": "concept, design & build"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/talabat-xl.mp4",
+        "poster": "/assets/reel/talabat-xl.jpg"
+      },
+      "logo": "/assets/work-logos/talabat.png",
+      "link": "/work/talabat-motb"
+    },
+    {
+      "slug": "tumi-alpha-bravo",
+      "client": "TUMI",
+      "category": "brand-activations",
+      "title": "One launch. Every screen.",
+      "description": "A cinematic hero film for the Alpha Bravo range, translated into retail theatre, out-of-home and social cutdowns across the Gulf, one launch, carried intact across every screen the region watches.",
+      "objective": "Launch takeover",
+      "market": "Gulf",
+      "results": [
+        {
+          "value": "Full range",
+          "label": "cinema → retail → DOOH → social"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/tumi-xl.mp4",
+        "poster": "/assets/reel/tumi-xl.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png",
+      "link": "/work/tumi-alpha-bravo"
+    },
+    {
+      "slug": "five-guys-dxb",
+      "client": "Five Guys",
+      "category": "brand-activations",
+      "title": "An airport takeover, well done.",
+      "description": "A mini takeover of Dubai International Airport for the Five Guys launch, high-dwell placements at the region's busiest gateway.",
+      "objective": "Airport takeover",
+      "market": "UAE",
+      "results": [
+        {
+          "value": "DXB",
+          "label": "airport launch takeover"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/fiveguys-xl.mp4",
+        "poster": "/assets/reel/fiveguys-xl.jpg"
+      },
+      "logo": "/assets/work-logos/five-guys.png",
+      "link": "/work/five-guys-dxb"
+    },
+    {
+      "slug": "g20-summit",
+      "client": "G-20 Summit",
+      "category": "brand-activations",
+      "title": "The world watched. We built the room.",
+      "description": "Environment design, fabrication and film for one of the highest-profile diplomatic stages on earth, delivered flawlessly, on deadline, in New Delhi and Goa.",
+      "objective": "World stage",
+      "market": "India",
+      "results": [
+        {
+          "value": "World stage",
+          "label": "environments & media production"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/g20-xl.mp4",
+        "poster": "/assets/reel/g20-xl.jpg"
+      },
+      "link": "/work/g20-summit"
+    },
+    {
+      "slug": "icc-kris-fade",
+      "client": "Amazon",
+      "category": "brand-activations",
+      "title": "Cricket's loudest fan moment.",
+      "description": "Tournament activation for Amazon with Kris Fade: content, live coverage and fan experience for one of the region's biggest sporting moments, fronted by a 1.25M-follower host.",
+      "objective": "Fan experience",
+      "results": [
+        {
+          "value": "1.25M",
+          "label": "follower host · tournament takeover"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/icc-xl.mp4",
+        "poster": "/assets/reel/icc-xl.jpg"
+      },
+      "logo": "/assets/clients/amazon.png",
+      "link": "/work/icc-kris-fade"
+    },
+    {
+      "slug": "mastercard-brand-film",
+      "client": "Mastercard",
+      "category": "brand-activations",
+      "title": "A brand film, cut to the beat.",
+      "description": "Brand activation film for Mastercard, the campaign's key moments carried in one continuous cut, timed to the music.",
+      "objective": "Brand film",
+      "media": {
+        "video": "/assets/reel/mastercard-xl.mp4",
+        "poster": "/assets/reel/mastercard-xl.jpg"
+      },
+      "logo": "/assets/work-logos/mastercard.png",
+      "link": "/work/mastercard"
+    },
+    {
+      "slug": "bose-sound-staged",
+      "client": "Bose",
+      "category": "brand-activations",
+      "title": "Sound, staged.",
+      "description": "Performance film for Bose, nine beats from the master edit, recut as one sequence that makes sound feel physical.",
+      "objective": "Brand film",
+      "media": {
+        "video": "/assets/reel/bose-xl.mp4",
+        "poster": "/assets/reel/bose-xl.jpg"
+      },
+      "logo": "/assets/work-logos/bose.png",
+      "link": "/work/bose"
+    },
+    {
+      "slug": "dubai-fdi-film",
+      "client": "Dubai FDI",
+      "category": "brand-activations",
+      "title": "Selling the world on Dubai.",
+      "description": "Promotional film for Dubai FDI, the city's investment story, told at pace for a global audience.",
+      "objective": "Promo film",
+      "media": {
+        "video": "/assets/reel/fdi-xl.mp4",
+        "poster": "/assets/reel/fdi-xl.jpg"
+      },
+      "link": "/work/dubai-fdi"
+    },
+    {
+      "slug": "kia-carens-clavis",
+      "client": "Kia",
+      "category": "brand-activations",
+      "title": "Carens Clavis EV, cut for the road ahead.",
+      "description": "The 2025 Carens Clavis EV product film, re-edited to its sharpest sequences.",
+      "objective": "Product film",
+      "media": {
+        "video": "/assets/reel/kia-xl.mp4",
+        "poster": "/assets/reel/kia-xl.jpg"
+      }
+    },
+    {
+      "slug": "f1-arabic-promo",
+      "client": "F1 · Arabic",
+      "category": "brand-activations",
+      "title": "Race week, in Arabic.",
+      "description": "Formula 1 promotional film for the Arabic-speaking audience, the full sprint in twelve seconds.",
+      "objective": "Promo film",
+      "media": {
+        "video": "/assets/reel/f1-xl.mp4",
+        "poster": "/assets/reel/f1-xl.jpg"
+      }
+    }
+  ]
+}

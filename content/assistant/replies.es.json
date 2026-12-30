@@ -1,0 +1,199 @@
+{
+ "escalate": "Con mucho gusto le pondré en contacto con la persona adecuada de nuestro equipo para que pueda ayudarle. También puede escribirnos a Enquiry@5thelementmea.com.",
+ "answers": {
+  "greeting": "Buenos días y bienvenido a 5th Element. Puedo hablarle de nuestros servicios de medios, publicidad exterior y activaciones de marca, compartir resultados de campañas o recoger un brief para nuestro equipo. ¿En qué está trabajando ahora?",
+  "thanks": "Ha sido un placer. Si necesita algo más, estaré encantado de ayudarle.",
+  "goodbye": "Gracias por su tiempo. Cuando quiera continuar, aquí estaré, y siempre puede escribir a nuestro equipo a {email}.",
+  "bot_identity": "Soy el asistente de IA de 5th Element, no una persona, aunque puedo responder a sus preguntas y trasladar su brief a quienes lo atenderán. Si prefiere hablar directamente con un compañero, dígamelo.",
+  "language": "Con mucho gusto. Puedo atenderle en español, inglés, árabe, chino y ruso. Escriba en el idioma que prefiera.",
+  "about_company": "5th Element MEA es una agencia de medios integrada con sede en Dubai Media City. Unimos medios de rendimiento, publicidad exterior y activaciones de marca en una sola práctica, con {campaigns} campañas realizadas en {countries} países y {cities} ciudades.",
+  "services_overview": "Trabajamos en tres disciplinas conectadas:\n• Productos de medios: marketing de rendimiento, DSP, YouTube contextual, retail media y CTV\n• OOH / DOOH: planificación, compra y medición de exterior y pantallas digitales\n• Activaciones de marca: eventos, experiencias, lanzamientos y participación del consumidor\nPueden combinarse para que una misma idea vaya de la pantalla a la calle.",
+  "performance_media": "Planificamos, compramos y optimizamos medios de rendimiento por resultados y no por impresiones, ya sean leads, instalaciones o visitas a tienda. Un ejemplo publicado:\n{proof:installs}",
+  "programmatic": "Sí, la compra programática y las DSP forman parte de nuestros productos de medios, y abarcan también el exterior digital. Para Al Hilal Bank ayudaron a conseguir 250K+ instalaciones y 15K+ cuentas abiertas en una semana: /work/al-hilal-ahlan",
+  "youtube_contextual": "YouTube contextual es uno de nuestros productos de medios: su publicidad aparece junto a contenidos relevantes para su audiencia. Funciona bien dentro de un plan más amplio de vídeo o rendimiento.",
+  "ctv": "La televisión conectada forma parte de nuestros productos de medios. Ofrece la presencia de la televisión con la precisión de la planificación digital, y combina bien con social, exterior y rendimiento.",
+  "retail_media": "Retail media es uno de nuestros productos de medios y sitúa su marca cerca del momento de compra. Funciona especialmente bien con apoyo de campañas de rendimiento o de visitas a tienda.",
+  "media_planning": "La planificación y compra de medios es el centro de lo que hacemos. Partimos del conocimiento de la audiencia y el mercado y construimos un único plan para digital, exterior y experiencias en vivo.",
+  "ooh": "Por supuesto. La publicidad exterior es una de nuestras disciplinas principales, desde aeropuertos hasta pantallas digitales programáticas, planificada y medida como cualquier medio. Algunos ejemplos:\n{proof:ooh}",
+  "dooh": "El exterior digital es una de nuestras disciplinas principales, incluida la compra programática, y lo planificamos junto con exterior, tienda y redes sociales. Por ejemplo:\n{proof:dooh}",
+  "measurement": "Acordamos el criterio de éxito antes de empezar y después informamos y optimizamos cada semana en función de él. En digital pueden ser leads, instalaciones o cuentas abiertas; en exterior, las visitas reales. Un ejemplo publicado:\n{proof:installs}",
+  "activations": "Nuestro equipo de activaciones concibe, fabrica y ejecuta experiencias con producción propia, desde escenarios de cumbres hasta stands en tiendas. Algunos ejemplos:\n{proof:activations}",
+  "product_launch": "Nos gustan especialmente los lanzamientos. Podemos combinar un momento en vivo, impacto en exterior y medios digitales en un lanzamiento coordinado. Por ejemplo:\n{proof:launch}",
+  "film_production": "Sí, producimos films de marca, de producto y de campaña. Entre los trabajos publicados hay films para TUMI, ADNOC, Kia, Mastercard, Bose y Dubai FDI. El lanzamiento de TUMI está aquí: /work/tumi-alpha-bravo",
+  "influencer": "Sí, el marketing de influencers es una de nuestras áreas de especialización. Un ejemplo publicado:\n{proof:influencer}",
+  "unlisted_service": "Ese servicio no figura entre los que publicamos, centrados en medios, OOH / DOOH y activaciones de marca, así que prefiero no suponer. {escalate}",
+  "recommendation": "Con gusto le sugiero una dirección. Como guía, los medios de rendimiento convienen para leads, instalaciones y visitas a tienda; OOH y DOOH construyen prestigio y notoriedad; las activaciones crean momentos de los que se habla. La combinación adecuada depende de su objetivo.",
+  "recommendation_sector": "Con gusto le sugiero una dirección para su sector. Estos son algunos de nuestros resultados en él:\n{sectorProof}\nLa combinación adecuada depende de su objetivo.",
+  "case_studies": "Tenemos {caseCount} casos destacados en nuestra web:\n{proof:highlights}",
+  "case_sector": "Este es nuestro trabajo publicado en ese sector:\n{sectorProof}",
+  "case_sector_roster": "Entre nuestros clientes de ese sector figuran {sectorClients}. No hemos publicado resultados detallados, por lo que nuestro equipo podrá compartir ejemplos adecuados.",
+  "case_sector_none": "Le seré sincero: no tengo trabajos publicados en ese sector concreto para mostrarle. {escalate}",
+  "client_known_case": "Sí, {client} figura entre nuestros trabajos publicados:\n{clientProof}",
+  "client_known": "Sí, {client} figura en nuestra lista de clientes. No hemos publicado un caso detallado, por lo que nuestro equipo podrá contarle más.",
+  "client_unknown": "No veo esa marca en nuestra lista publicada de clientes, así que no puedo confirmarlo. {escalate}",
+  "clients_list": "Trabajamos con marcas como {notable}, en sectores que van de la banca y las telecomunicaciones al retail, la automoción y el sector público. La lista completa está en la sección de Clientes de la portada.",
+  "pricing": "La inversión depende del alcance: canales, mercados, formatos y duración. No quisiera darle una cifra que no refleje su necesidad; nuestro equipo prepara cada presupuesto de forma individual. Unos pocos datos les permitirán ser precisos.",
+  "proposal": "Por supuesto. Nuestro equipo estará encantado de preparar una propuesta. Unos pocos datos ayudarán a que esté bien adaptada.",
+  "start_campaign": "Estupendo, gracias por pensar en nosotros. Permítame recoger lo esencial para que nuestro equipo llegue bien preparado.",
+  "meeting": "Será un placer. Tomaré unos datos para que la persona adecuada acuerde una hora con usted.",
+  "callback": "La vía más directa es {email}. Si prefiere una llamada, puedo pedir que un compañero le telefonee.",
+  "human": "{escalate} Si lo desea, puedo tomar sus datos ahora para que le contacte la persona adecuada.",
+  "contact": "Nuestra oficina está en {address}, y también estamos en {locations}. La mejor forma de contactar con el equipo es {email}.",
+  "markets": "Operamos como una sola red en {countries} países y {cities} ciudades, en Oriente Medio, Asia Pacífico, Europa, África y América. Las campañas se planifican una sola vez y se ejecutan con el mismo estándar en cada mercado.",
+  "market_yes": "Sí, {place} forma parte de nuestra red publicada. Las campañas se planifican una sola vez y se ejecutan con el mismo estándar en cada mercado.",
+  "market_no": "{place} no figura en la lista publicada de mercados que cubrimos, así que no puedo confirmarlo. {escalate}",
+  "process": "Trabajamos en tres etapas: descubrimiento, donde estudiamos audiencia, mercado y competencia; interacción, donde creatividad y medios avanzan juntos; y conversión, donde optimizamos e informamos cada semana. Los plazos de su campaña se acordarían con nuestro equipo.",
+  "why_us": "Nuestra fortaleza es que un solo equipo planifica medios, exterior y experiencias en vivo, de modo que una idea recorre todos los canales. Hemos realizado {campaigns} campañas en {countries} países. Un ejemplo:\n{proof:installs}",
+  "certifications": "Estamos certificados y verificados por {certs}.",
+  "team": "No publicamos nombres ni datos del equipo en la web. {escalate}",
+  "guarantee": "No quisiera prometer un resultado antes de entender su brief; ninguna agencia responsable debería hacerlo. Lo que hacemos es acordar KPI claros desde el principio y optimizar e informar cada semana.",
+  "commercial_terms": "Los contratos y pagos se acuerdan directamente con nuestro equipo, así que prefiero no hablar en su nombre. {escalate}",
+  "partnership": "Gracias por pensar en nosotros. {escalate} Puedo tomar sus datos ahora para que su propuesta llegue a la persona adecuada.",
+  "supplier": "Gracias por ponerse en contacto. {escalate} Puedo tomar sus datos ahora para que su oferta llegue a la persona adecuada.",
+  "careers": "Gracias por su interés en unirse a nosotros. No dispongo de información sobre vacantes actuales. {escalate}",
+  "press": "Gracias por ponerse en contacto. {escalate}",
+  "complaint": "Lamento oír eso y le agradezco que nos lo diga. Merece la atención de una persona. {escalate} Si me deja sus datos, lo trasladaré.",
+  "existing_client": "Gracias por ser cliente. No tengo acceso a información de campañas en curso ni de cuentas. {escalate} Si me deja sus datos, trasladaré su consulta.",
+  "privacy": "Los datos que comparte aquí se usan solo para que nuestro equipo responda a su consulta, y no se les envía nada hasta que usted lo confirme. Nuestro proveedor de IA puede procesar los mensajes para responderle. Para consultar o eliminar sus datos, escriba a {email}.",
+  "off_topic": "Donde mejor puedo ayudarle es con los servicios de medios, exterior y activaciones de 5th Element. {escalate}",
+  "fallback": "{escalate}",
+  "branding": "Sí, el branding es una de nuestras áreas de especialización, junto con digital, programática y activaciones de marca. Nuestro equipo confirmará el alcance exacto para su proyecto, por ejemplo un logotipo o una identidad completa."
+ },
+ "insight": {
+  "leads": "Para captar leads, los medios de rendimiento suelen ser el mejor punto de partida. Una de nuestras campañas publicadas generó 440 leads.",
+  "installs": "Para hacer crecer una app, optimizamos más allá de la instalación, hacia registros y cuentas activas:\n{proof:installs}",
+  "footfall": "Para visitas a tienda, planificaríamos exterior y digital juntos y mediríamos las visitas reales.",
+  "awareness": "Para notoriedad, es difícil superar el OOH y DOOH premium, idealmente con apoyo de vídeo:\n{proof:awareness}",
+  "launch": "Para un lanzamiento, valoraríamos combinar un momento en vivo con exterior y digital:\n{proof:launch}",
+  "sales": "Para ventas, planificamos los medios por conversiones y no por impresiones, y optimizamos cada semana."
+ },
+ "ask": {
+  "offer": "¿Le gustaría que nuestro equipo sugiera un enfoque para su marca?",
+  "services": "¿Qué área le interesa más?",
+  "objective": "¿Qué le gustaría lograr sobre todo con la campaña?",
+  "market": "¿A qué mercado o ciudad quiere llegar?",
+  "timeline": "¿Cuándo le gustaría empezar?",
+  "budget": "¿Tiene en mente un rango de presupuesto? Basta con una indicación, y puede omitirlo.",
+  "name": "¿Me permite su nombre?",
+  "company": "¿Y a qué empresa pertenece?",
+  "email": "¿Cuál es el mejor correo para que nuestro equipo le escriba?",
+  "phone": "¿Desea dejar también un teléfono? Es opcional.",
+  "phone_required": "¿Cuál es el mejor número para llamarle, con el prefijo del país?",
+  "edit": "Por supuesto. ¿Qué desea cambiar? Puede escribir directamente el dato correcto, por ejemplo un nuevo correo."
+ },
+ "ack": [
+  "Gracias.",
+  "Anotado, gracias.",
+  "Es muy útil, gracias."
+ ],
+ "ackName": "Un placer, {name}.",
+ "invalid": {
+  "email": "Ese correo no parece completo. ¿Podría revisarlo, por favor?",
+  "phone": "Ese número no parece completo. ¿Podría incluir el prefijo del país? También puede omitirlo.",
+  "name": "No he entendido bien su nombre. ¿Cómo puedo dirigirme a usted?"
+ },
+ "summary": {
+  "heading": "Gracias. Esto es lo que compartiré con nuestro equipo:",
+  "consent": "¿Está de acuerdo en que lo envíe para que nuestro equipo le contacte sobre su consulta?",
+  "labels": {
+   "name": "Nombre",
+   "company": "Empresa",
+   "email": "Correo",
+   "phone": "Teléfono",
+   "services": "Interés",
+   "objective": "Objetivo",
+   "market": "Mercado",
+   "timeline": "Plazo",
+   "budget": "Presupuesto",
+   "sector": "Sector"
+  }
+ },
+ "submitted": "Gracias, {name}. Su consulta ya está en manos de nuestro equipo, con referencia {ref}. Le contactarán en {leadEmail}. ¿Puedo ayudarle en algo más?",
+ "savedOnly": "Gracias, {name}. He registrado su consulta con la referencia {ref}. Para que llegue pronto al equipo, envíe también una nota breve a {email} citando esa referencia.",
+ "submitFailed": "Lo siento, no he podido enviar su consulta ahora. Escriba directamente a {email} y nuestro equipo le ayudará.",
+ "declined": "Por supuesto, no se ha enviado nada. Seguiré encantado de responder a sus preguntas, y puede escribir a nuestro equipo a {email} cuando le convenga.",
+ "alreadySent": "Ya tenemos su consulta con la referencia {ref}. Si algo ha cambiado, escriba a {email} citando esa referencia.",
+ "rateLimited": "Gracias por su paciencia. Deme un momento y vuelva a intentarlo.",
+ "serviceNames": {
+  "performance": "Marketing de rendimiento",
+  "programmatic": "Programática / DSP",
+  "youtube": "YouTube contextual",
+  "ctv": "Televisión conectada",
+  "retail_media": "Retail media",
+  "media_planning": "Planificación de medios",
+  "ooh": "Publicidad exterior",
+  "dooh": "Exterior digital",
+  "activations": "Activaciones de marca",
+  "launch": "Lanzamiento de producto",
+  "production": "Producción de films"
+ },
+ "objectiveNames": {
+  "leads": "Captación de leads",
+  "installs": "Instalaciones",
+  "footfall": "Visitas a tienda",
+  "awareness": "Notoriedad de marca",
+  "sales": "Ventas",
+  "launch": "Lanzamiento de producto"
+ },
+ "chips": {
+  "start": [
+   "Compartir mi brief",
+   "Muéstrame casos de éxito",
+   "Hablar con el equipo"
+  ],
+  "offer": [
+   "Sí",
+   "Muéstrame casos de éxito",
+   "Hablar con el equipo"
+  ],
+  "services": [
+   "Productos de medios",
+   "Publicidad exterior",
+   "Activaciones de marca",
+   "No estoy seguro"
+  ],
+  "objective": [
+   "Notoriedad",
+   "Leads",
+   "Instalaciones",
+   "Visitas a tienda",
+   "Lanzamiento"
+  ],
+  "market": [
+   "EAU",
+   "Arabia Saudí"
+  ],
+  "timeline": [
+   "Lo antes posible",
+   "El próximo mes",
+   "Solo explorando"
+  ],
+  "budget": [
+   "Prefiero hablarlo con el equipo"
+  ],
+  "company": [
+   "Omitir"
+  ],
+  "phone": [
+   "Omitir"
+  ],
+  "confirm": [
+   "Sí, enviar",
+   "Cambiar algo",
+   "No, gracias"
+  ],
+  "human": [
+   "Sí",
+   "No, gracias"
+  ]
+ },
+ "ui": {
+  "restart": "Empezar de nuevo",
+  "close": "Cerrar",
+  "status": "Asistente de IA",
+  "online": "en línea",
+  "typing": "Escribiendo",
+  "error": "Lo siento, no he podido conectar. Inténtelo de nuevo o escriba a Enquiry@5thelementmea.com y nuestro equipo le ayudará.",
+  "notice": "Asistente de IA. Sus datos se envían al equipo solo cuando usted lo confirma."
+ }
+}

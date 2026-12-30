@@ -21,7 +21,7 @@ Extracted from the three credential decks supplied:
 
 **Verified agency facts (for copy):** 25+ years combined experience · offices in 10+ countries · 600+ publishers, 95% direct · 45+ clients · 1B data points · 65 documented campaigns across UAE, KSA, Qatar, Kuwait, Oman, Iraq · certified across Google, Meta, TikTok, Snapchat, Amazon, HubSpot, Shopify · results verified by Neurons, Nielsen, Meta, Google, MRC-accredited measurement.
 
-**Contact:** Enquiry@5thelementmea.com · +971 50 552 96020 · Dubai Media City, UAE.
+**Contact:** Enquiry@5thelementmea.com · Dubai Media City, UAE.
 
 **Positioning note honoured:** Travel & Real Estate case studies will appear in the Work library but never lead any page; hero verticals are Government, Banking, Automotive, Retail, Healthcare, Beauty, FMCG, Technology, Education, Enterprise.
 

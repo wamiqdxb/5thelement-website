@@ -5,11 +5,12 @@
 ## Current state (v1.10) — deltas from Phase 1
 
 - **Motion is custom Canvas 2D + CSS, no Framer Motion.** The hero (logo → orbit particle field, `motion/AetherField.tsx`), the realistic Earth globe (`motion/Globe.tsx`, per-pixel NASA Blue Marble texture with country pins), and the scroll-pinned **Work That Moved** reel (`motion/WorkReel.tsx`) are hand-rolled with zero per-frame allocation. Native scrolling is never hijacked — a JS smooth-scroll layer was tried and removed (compositor-thread scrolling beats it on canvas-heavy pages).
-- **Routes**: `/` (homepage), `/news` (editorial newsroom), `/work/[slug]` (6 case pages), `/[locale]` for `ar`, `zh`, `ru`, `es`. `zh` renders the full homepage structure from `content/homepage.zh.json`; other locales use a compact template. Arabic is RTL.
+- **Routes**: `/` (homepage), `/case-studies` (the primary portfolio showcase — three buckets: Media Products, OOH/DOOH, Brand Activations), `/work/[slug]` (deep-dive case pages), `/[locale]` and `/[locale]/case-studies` for `ar`, `zh`, `ru`, `es`. `zh`/`ar`/`es`/`ru` render the full homepage structure from `content/homepage.<code>.json`; a compact template remains as the fallback for future locales without one. Arabic is RTL.
 - **Fonts**: Archivo (wdth axis) + Inter + JetBrains Mono via next/font; Noto Sans Arabic on `/ar`. Chinese deliberately uses platform CJK faces — Google slices Noto Sans SC into 101 files, an unreliable cold-build dependency (see the note in `src/app/[locale]/page.tsx`).
-- **Assistant**: `/api/chat`, grounded exclusively on `/content` facts, per-IP rate limited, graceful fallback without `ANTHROPIC_API_KEY`.
+- **Assistant**: `/api/chat`, grounded exclusively on `/content` facts, per-IP rate limited, graceful fallback without `ANTHROPIC_API_KEY`. Collects enquiries. See `docs/assistant/`.
 - **Media pipeline**: 30 activation films cut to site-spec loops (1600×900, CRF 23, muted, faststart) in `public/assets/reel/` — see `scripts/cut-montage.ps1` heritage and the deploy docs.
 - **Deploy kit**: `scripts/deploy.sh` + `ecosystem.config.js` + `deploy/nginx.conf.example` (see `deployment.md`).
+- **Internal review portal** (`/review`, pre-launch only): password-gated, `noindex`, not linked from navigation. Team browses the real site with a Review Mode toggle and leaves Figma-style comments; a shared dashboard filters/exports them. See `docs/review-portal.md` for the full architecture and how to remove it later.
 
 ## Overview
 

@@ -11,14 +11,14 @@
 | File | Validated by | What it controls | Maps to (WordPress) |
 |---|---|---|---|
 | `content/site.json` | `SiteSchema` | Brand name, legal name, tagline, contact (email / address / locations / **WeChat ID**), social links, footer blurb + copyright + contact heading, assistant labels (EN) | ACF Options page |
-| `content/navigation.json` | `NavigationSchema` | Header links (About Us / Work / Clients / News / Contact Us) and footer columns | WP Menus |
+| `content/navigation.json` | `NavigationSchema` | Header links (About Us / Clients / Case Studies / Contact Us) and footer columns | WP Menus |
 | `content/homepage.json` | `HomepageSchema` | Every homepage act: hero (headline lines, lead, CTA), network stats (750+/22/70), disciplines rows (+ portrait videos), connected system stages, **Work That Moved** items (title, KPI, description, media, count label), global presence heading/stats, roster heading/body, voices quote + certifications, closing action | "Homepage" page + ACF flexible content (one block per section) |
 | `content/homepage.zh.json` | `HomepageSchema` | The **entire Chinese homepage** — same structure, natively written. Any locale can get its own full homepage by adding `homepage.<code>.json` | Same blocks, WPML/Polylang translation set |
 | `content/clients.json` | `ClientsSchema` | The 100+ client roster: name, sector, optional logo path | CPT `client` |
-| `content/news.json` | `NewsSchema` | Newsroom label/heading/intro + every dispatch (category, client, title, summary, optional stat + media + case link) | CPT `news` |
+| `content/case-studies.json` (+ `.ar/.zh/.es`) | `CaseStudiesSchema` | The portfolio: three categories (Media Products / OOH-DOOH / Brand Activations) + every case (client, title, description, optional objective/market/duration/results, media, hover logo, deep link) | CPT `case_study` |
 | `content/markets.json` | `MarketsSchema` | The 70-city global footprint (name, country, lat/lon, region, hub flag) + region labels — drives the Earth globe and city lists | CPT `market` or an ACF repeater |
 | `content/locales.json` | `LocaleSchema` (in `content.ts`) | Per-language: hero lines, localized nav labels, intro, why-us, contact section, WeChat card captions, region/explorer/roster UI strings, SEO title/description, assistant labels | WPML/Polylang string translation |
-| `content/seo/home.json`, `content/seo/news.json` | `SeoSchema` | Page title, meta description, canonical path, OG image | Yoast / Rank Math fields |
+| `content/seo/home.json`, `content/seo/case-studies.json` | `SeoSchema` | Page title, meta description, canonical path, OG image | Yoast / Rank Math fields |
 
 Media referenced by public path: `/assets/reel/*.mp4|jpg` (30 campaign
 montages + posters), `/assets/clients/*.png` (marks), `/assets/logos/5e-mark.png`

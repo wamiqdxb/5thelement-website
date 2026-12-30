@@ -4,7 +4,7 @@ import type { Homepage } from "@/lib/schemas";
 /** ACT VIII a — VOICES. One quote at editorial scale, then the trust strip. */
 export function Voices({ voices }: { voices: Homepage["voices"] }) {
   return (
-    <section className="border-t border-line bg-paper px-5 py-16 md:px-12 md:py-16">
+    <section data-review-section="Voices" className="border-t border-line bg-paper px-5 py-16 md:px-12 md:py-16">
       <div className="mx-auto w-full max-w-[1600px]">
         <p className="label text-mute">{voices.label}</p>
 

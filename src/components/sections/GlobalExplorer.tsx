@@ -37,15 +37,19 @@ export function GlobalExplorer({
   const [active, setActive] = useState<string | null>(null);
 
   const activeList = active ? cities.filter((c) => c.r === active) : cities;
-  const countries = [...new Set(activeList.map((c) => c.c))];
+  // alphabetical, per review feedback — "figure out an order, not random"
+  const listed = [...activeList].sort((a, b) => a.n.localeCompare(b.n));
+  const countries = [...new Set(activeList.map((c) => c.c))].sort((a, b) =>
+    a.localeCompare(b),
+  );
 
   const chip = (on: boolean) =>
-    `display text-left text-[clamp(1.3rem,2.6vw,2rem)] uppercase transition-colors ${
+    `display text-start text-[clamp(1.3rem,2.6vw,2rem)] uppercase transition-colors ${
       on ? "text-copper" : "text-ink/25 hover:text-ink/50"
     }`;
 
   return (
-    <div className="grid gap-10 md:grid-cols-[1fr_minmax(0,560px)] md:items-center md:gap-14">
+    <div className="grid gap-10 md:grid-cols-[1fr_minmax(0,320px)] md:items-center md:gap-14">
       {/* left: region nav + the active selection */}
       <div>
         <nav className="flex flex-wrap gap-x-6 gap-y-2" aria-label="Regions">
@@ -72,16 +76,16 @@ export function GlobalExplorer({
 
         <div className="mt-6 h-px w-full bg-line" />
 
-        {/* the All view leads with the official headline figure; a computed
-            country total here would fight the 22-countries stat above it */}
+        {/* count matches what's listed below it: countries in the All view,
+            cities within a region (review feedback — the old label said
+            "cities" above a list of country names) */}
         <p className="label mt-6 text-mute">
-          {active ? `${countries.length} ${ui.countries} · ` : ""}
-          {activeList.length} {ui.cities}
+          {countries.length} {ui.countries} · {listed.length} {ui.cities}
         </p>
 
         {active ? (
           <ul className="mt-4 grid grid-cols-2 gap-x-8 gap-y-1.5 lg:grid-cols-3">
-            {activeList.map((c) => (
+            {listed.map((c) => (
               <li
                 key={`${c.n}-${c.c}`}
                 className="text-[14px] leading-snug text-mute transition-colors hover:text-ink"
@@ -105,12 +109,13 @@ export function GlobalExplorer({
         )}
       </div>
 
-      {/* right: the Earth on its deep-space panel — decent, not dominating */}
-      <div className="relative overflow-hidden rounded-2xl bg-[radial-gradient(circle_at_50%_32%,#0d1526_0%,#070d1a_62%,#03060d_100%)] p-5 shadow-[0_40px_120px_rgba(8,19,39,0.4)] md:p-7">
+      {/* right: the Earth in daylight, sitting directly on the page — no
+          panel, no dark ground, half the previous footprint */}
+      <div className="relative flex items-center justify-center">
         <Globe
           cities={cities}
           activeRegion={active}
-          className="mx-auto aspect-square w-full max-w-[500px]"
+          className="mx-auto aspect-square w-full max-w-[260px]"
         />
       </div>
     </div>

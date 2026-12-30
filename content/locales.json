@@ -10,8 +10,13 @@
       "بالخوارزمية"
     ],
     "lead": "خبرة إعلامية عالمية. تميّز إبداعي. نمو مدفوع بالتقنية. تنفيذ راقٍ.",
-    "nav": ["من نحن", "أعمالنا", "عملاؤنا", "الأخبار", "تواصل معنا"],
-    "intro": "الخامس (5th Element) وكالة إعلام متكاملة مقرها مدينة دبي للإعلام. نساعد العلامات التجارية على النمو في الخليج والأسواق المجاورة عبر الاستراتيجية، وشراء الإعلام، والإعلان الخارجي، وتفعيل العلامات التجارية. نفّذنا 65 حملة موثّقة في سبع دول لأكثر من 45 علامة تجارية.",
+    "nav": [
+      "من نحن",
+      "عملاؤنا",
+      "دراسات الحالة",
+      "تواصل معنا"
+    ],
+    "intro": "الخامس (5th Element) وكالة إعلام متكاملة مقرها مدينة دبي للإعلام. نساعد العلامات التجارية على النمو في الخليج والأسواق المجاورة عبر الاستراتيجية، وشراء الإعلام، والإعلان الخارجي، وتفعيل العلامات التجارية. نفّذنا أكثر من 1500 حملة في 37 دولة لأكثر من 45 علامة تجارية.",
     "ctaLabel": "ابدأ مشروعك",
     "sections": {
       "why": {
@@ -59,6 +64,20 @@
         "كيف يتم قياس الإعلان الخارجي الرقمي؟",
         "حجز اجتماع"
       ]
+    },
+    "carouselLabel": "العملاء",
+    "rosterAll": "الكل",
+    "regions": {
+      "americas": "الأمريكتان",
+      "europe": "أوروبا",
+      "mena": "الشرق الأوسط وأفريقيا",
+      "asia": "آسيا والمحيط الهادئ"
+    },
+    "explorer": {
+      "all": "الكل",
+      "countries": "دولة",
+      "cities": "مدينة",
+      "hq": "المقر"
     }
   },
   "zh": {
@@ -72,8 +91,13 @@
       "遇见算法"
     ],
     "lead": "全球媒体专长。卓越创意。技术驱动增长。高端执行。",
-    "nav": ["关于我们", "案例", "客户", "新闻", "联系我们"],
-    "carouselLabel": "服务 MENA 及全球客户",
+    "nav": [
+      "关于我们",
+      "客户",
+      "案例研究",
+      "联系我们"
+    ],
+    "carouselLabel": "客户",
     "rosterAll": "全部",
     "regions": {
       "americas": "美洲",
@@ -91,7 +115,7 @@
       "scan": "扫码添加微信",
       "idLabel": "微信号"
     },
-    "intro": "5th Element 总部位于迪拜媒体城，为进入中东市场的品牌提供从策略、媒体投放到线下活动的一体化服务。我们已在 22 个国家、70 座城市交付 750+ 个案例，服务 45 多个品牌。",
+    "intro": "5th Element 总部位于迪拜媒体城，为进入中东市场的品牌提供从策略、媒体投放到线下活动的一体化服务。我们已在 37 个国家、71 座城市交付 1500+ 个案例，服务 45 多个品牌。",
     "ctaLabel": "开始合作",
     "sections": {
       "why": {
@@ -152,8 +176,13 @@
       "встречает алгоритм"
     ],
     "lead": "Глобальная медиаэкспертиза. Креативное совершенство. Рост на технологиях. Премиальное исполнение.",
-    "nav": ["О нас", "Работы", "Клиенты", "Новости", "Контакты"],
-    "intro": "5th Element — интегрированное медиаагентство в Dubai Media City. Мы помогаем международным брендам выходить на рынки Ближнего Востока и расти на них: стратегия, медиа, наружная реклама и бренд-активации. 65 задокументированных кампаний в семи странах для более чем 45 брендов.",
+    "nav": [
+      "О нас",
+      "Клиенты",
+      "Кейсы",
+      "Контакты"
+    ],
+    "intro": "5th Element — интегрированное медиаагентство в Dubai Media City. Мы помогаем международным брендам выходить на рынки Ближнего Востока и расти на них: стратегия, медиа, наружная реклама и бренд-активации. Более 1500 кампаний в 37 странах для более чем 45 брендов.",
     "ctaLabel": "Начать проект",
     "sections": {
       "why": {
@@ -201,6 +230,20 @@
         "Как измеряется DOOH?",
         "Назначить встречу"
       ]
+    },
+    "carouselLabel": "Клиенты",
+    "rosterAll": "Все",
+    "regions": {
+      "americas": "Америка",
+      "europe": "Европа",
+      "mena": "Ближний Восток и Африка",
+      "asia": "Азиатско-Тихоокеанский регион"
+    },
+    "explorer": {
+      "all": "Все",
+      "countries": "стран",
+      "cities": "городов",
+      "hq": "Штаб-квартира"
     }
   },
   "es": {
@@ -214,8 +257,13 @@
       "encuentra al algoritmo"
     ],
     "lead": "Experiencia global en medios. Excelencia creativa. Crecimiento impulsado por tecnología. Ejecución premium.",
-    "nav": ["Nosotros", "Trabajo", "Clientes", "Noticias", "Contacto"],
-    "intro": "5th Element es una agencia de medios integrada con sede en Dubai Media City. Ayudamos a marcas internacionales a entrar y crecer en Oriente Medio: estrategia, medios, exterior y activaciones de marca, con 65 campañas documentadas en siete países.",
+    "nav": [
+      "Nosotros",
+      "Clientes",
+      "Casos de éxito",
+      "Contacto"
+    ],
+    "intro": "5th Element es una agencia de medios integrada con sede en Dubai Media City. Ayudamos a marcas internacionales a entrar y crecer en Oriente Medio: estrategia, medios, exterior y activaciones de marca, con más de 1500 campañas en 37 países.",
     "ctaLabel": "Iniciar un proyecto",
     "sections": {
       "why": {
@@ -263,6 +311,20 @@
         "¿Cómo se mide el DOOH?",
         "Agendar una reunión"
       ]
+    },
+    "carouselLabel": "Clientes",
+    "rosterAll": "Todos",
+    "regions": {
+      "americas": "América",
+      "europe": "Europa",
+      "mena": "Oriente Medio y África",
+      "asia": "Asia-Pacífico"
+    },
+    "explorer": {
+      "all": "Todos",
+      "countries": "países",
+      "cities": "ciudades",
+      "hq": "Sede"
     }
   }
 }

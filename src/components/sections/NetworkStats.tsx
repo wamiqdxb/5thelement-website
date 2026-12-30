@@ -5,12 +5,12 @@ import type { Homepage } from "@/lib/schemas";
 /** ACT II — the field has dawned; the numbers that ride the network. */
 export function NetworkStats({ network }: { network: Homepage["network"] }) {
   return (
-    <section className="bg-paper px-5 pb-16 pt-16 md:px-12 md:pb-20 md:pt-20">
+    <section data-review-section="Network Stats" className="bg-paper px-5 pb-16 pt-16 md:px-12 md:pb-20 md:pt-20">
       <div className="mx-auto w-full max-w-[1600px]">
         <Reveal>
           <p className="label text-mute">{network.label}</p>
           <div className="mt-8 grid gap-8 md:grid-cols-[1.1fr_1fr] md:gap-20">
-            <h2 className="display text-[clamp(2rem,5vw,4.4rem)] text-ink">
+            <h2 className="display whitespace-pre-line text-[clamp(2rem,5vw,4.4rem)] text-ink">
               {network.heading}
             </h2>
             <p className="max-w-md self-end text-[15px] leading-[1.8] text-mute md:text-[17px]">

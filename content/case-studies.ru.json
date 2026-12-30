@@ -1,0 +1,1536 @@
+{
+  "label": "( Кейсы )",
+  "heading": "Результат!\nНе просто обещания",
+  "intro": "Три дисциплины, один стандарт доказательств: перформанс-флайты, тейковеры и застройки, которые стоят за цифрами. Выберите категорию, чтобы изучить проекты.",
+  "categories": [
+    {
+      "id": "media-products",
+      "name": "Медиапродукты",
+      "tagline": "Перформанс-кампании, измеряемые по законтрактованным результатам.",
+      "description": "Перформанс-флайты в банкинге, финтехе, крипте, ритейле, гейминге и телекоме: каждая цифра — реальный, фактически достигнутый результат из креденшелс агентства.",
+      "poster": "/assets/reel/media-products-v4.jpg"
+    },
+    {
+      "id": "ooh-dooh",
+      "name": "OOH / DOOH",
+      "tagline": "Улицы, экраны и скайлайны, измеряемые по трафику.",
+      "description": "От премиальных униполей и фасадов моллов до тейковеров мостов, аэропортов и городских коридоров в четырех странах: наружная реклама, спланированная, закупленная и измеренная как медиа.",
+      "poster": "/assets/reel/tumi-xl.jpg"
+    },
+    {
+      "id": "brand-activations",
+      "name": "Бренд-активации",
+      "tagline": "Впечатления, пространства и фильмы, к которым возвращаются.",
+      "description": "Мировые сцены, тейковеры запусков, ритейл-театр, сезонные дестинации и бренд-фильмы: концепция, производство и реализация силами собственных продакшн-команд.",
+      "poster": "/assets/reel/g20-xl.jpg"
+    }
+  ],
+  "sectors": [
+    "Банки",
+    "Финансы и финтех",
+    "Крипто и трейдинг",
+    "Ритейл и QSR",
+    "Гейминг",
+    "Телеком и мобильность"
+  ],
+  "items": [
+    {
+      "slug": "scb-priority-cashback",
+      "client": "Standard Chartered Bank",
+      "category": "media-products",
+      "sector": "Банки",
+      "title": "Кросс-продажи кешбэка, с оплатой за лид.",
+      "description": "Программе Priority Cashback от SCB нужно было продавать кредитные карты, страховки и ипотечные кредиты через один счет, со строгой оценкой по качеству лидов.",
+      "objective": "CPL",
+      "market": "ОАЭ",
+      "duration": "6 недель",
+      "results": [
+        {
+          "value": "160",
+          "label": "Привлечено лидов"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/scb-priority-cashback.jpg"
+      }
+    },
+    {
+      "slug": "scb-priority-cashback-phase2",
+      "client": "Standard Chartered Bank",
+      "category": "media-products",
+      "sector": "Банки",
+      "title": "Priority Cashback: вторая фаза.",
+      "description": "Второй флайт кросс-продаж Priority Cashback, повторяющий ту же CPL-дисциплину на кредитных картах, страховках и ипотечных кредитах.",
+      "objective": "CPL",
+      "market": "ОАЭ",
+      "duration": "6 недель",
+      "results": [
+        {
+          "value": "165",
+          "label": "Привлечено лидов"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/scb-priority-cashback-phase2.jpg"
+      }
+    },
+    {
+      "slug": "scb-affluent",
+      "client": "Standard Chartered Bank",
+      "category": "media-products",
+      "sector": "Банки",
+      "title": "Онбординг состоятельных клиентов, начиная с открытия счета.",
+      "description": "SCB поставил задачу подключать клиентов Priority Cashback прямо с открытия текущих счетов: спринт длиной в неделю, измеренный по реально открытым счетам.",
+      "objective": "Открытие счета",
+      "market": "ОАЭ",
+      "duration": "1 неделя",
+      "results": [
+        {
+          "value": "165",
+          "label": "Привлечено лидов"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/scb-affluent.jpg"
+      }
+    },
+    {
+      "slug": "al-hilal-ahlan-onboarding",
+      "client": "Al Hilal Bank",
+      "category": "media-products",
+      "sector": "Банки",
+      "title": "Исламский банкинг, открытый за неделю.",
+      "description": "Ahlan от Al Hilal Bank обещал открытие счета за несколько минут, и кампания должна была подтвердить это обещание в объеме, всего за семь дней.",
+      "objective": "Открытие счета",
+      "market": "ОАЭ",
+      "duration": "1 неделя",
+      "results": [
+        {
+          "value": "250K+",
+          "label": "Установки"
+        },
+        {
+          "value": "15K+",
+          "label": "Открыто счетов"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/al-hilal-ahlan-onboarding.jpg"
+      },
+      "logo": "/assets/work-logos/al-hilal.png"
+    },
+    {
+      "slug": "fab-mega-campaign",
+      "client": "FAB",
+      "category": "media-products",
+      "sector": "Банки",
+      "title": "Стоимость квалифицированного лида, доказанная в масштабе.",
+      "description": "Персональным кредитам со ставками от 3,99% нужен был перформанс-движок, способный доказать себя стоимостью квалифицированного лида, а не только охватом.",
+      "objective": "CPQL",
+      "market": "ОАЭ",
+      "duration": "6 недель",
+      "results": [
+        {
+          "value": "190K+",
+          "label": "Показы"
+        },
+        {
+          "value": "2K+",
+          "label": "Клики"
+        },
+        {
+          "value": "0.3%",
+          "label": "Конверсия"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-mega-campaign.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "fab-e11-launch",
+      "client": "FAB",
+      "category": "media-products",
+      "sector": "Банки",
+      "title": "Фирменная карта e-Dirham: запуск без наличных.",
+      "description": "Карта e11 от FAB обещала платежи без наличных и без пластика; запускная кампания должна была показать конверсию заметно выше привычного бенчмарка банка.",
+      "objective": "CPQL",
+      "market": "ОАЭ",
+      "duration": "6 недель",
+      "results": [
+        {
+          "value": "804.5K+",
+          "label": "Показы"
+        },
+        {
+          "value": "2.2K+",
+          "label": "Клики"
+        },
+        {
+          "value": "4.9%",
+          "label": "Конверсия"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-e11-launch.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "samba-back-to-school",
+      "client": "Samba Bank",
+      "category": "media-products",
+      "sector": "Банки",
+      "title": "Кредит к началу учебного года, с национальным охватом.",
+      "description": "Сезонному предложению Samba по персональным кредитам нужны были охват и качество лидов в одной кампании: миллионы показов, превращающиеся в реальные заявки.",
+      "objective": "CPL",
+      "market": "Саудовская Аравия",
+      "duration": "6 недель",
+      "results": [
+        {
+          "value": "4M+",
+          "label": "Показы"
+        },
+        {
+          "value": "30K+",
+          "label": "Клики"
+        },
+        {
+          "value": "0.5%",
+          "label": "Конверсия"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/samba-back-to-school.jpg"
+      }
+    },
+    {
+      "slug": "hsbc-3-product-offer",
+      "client": "HSBC",
+      "category": "media-products",
+      "sector": "Банки",
+      "title": "Три продукта, один оффер, одна воронка.",
+      "description": "Связке из персонального кредита и кешбэк-карты HSBC нужен был CTR выше бенчмарка, прежде чем она могла дать банку нужный объем лидов.",
+      "objective": "CPL",
+      "market": "Катар",
+      "duration": "6 недель",
+      "results": [
+        {
+          "value": "2.7M+",
+          "label": "Показы"
+        },
+        {
+          "value": "0.42%",
+          "label": "CTR"
+        },
+        {
+          "value": "2.38%",
+          "label": "Конверсия"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/hsbc-3-product-offer.jpg"
+      }
+    },
+    {
+      "slug": "hsbc-cashback-credit-card",
+      "client": "HSBC",
+      "category": "media-products",
+      "sector": "Банки",
+      "title": "Безлимитный кешбэк, проданный конверсией.",
+      "description": "Ноль за оформление и кешбэк, который не нужно активировать: карте HSBC нужна была конверсия выше собственного бенчмарка банка.",
+      "objective": "CPL",
+      "market": "ОАЭ",
+      "duration": "6 недель",
+      "results": [
+        {
+          "value": "395K+",
+          "label": "Показы"
+        },
+        {
+          "value": "0.14%",
+          "label": "CTR"
+        },
+        {
+          "value": "7.17%",
+          "label": "Конверсия"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/hsbc-cashback-credit-card.jpg"
+      }
+    },
+    {
+      "slug": "meem-bank-lead-gen",
+      "client": "Meem Bank",
+      "category": "media-products",
+      "sector": "Банки",
+      "title": "Рассрочка, генерирующая лиды сверх плана.",
+      "description": "Программа рассрочки As'hal от Meem позволяла превращать покупки в графики выплат от 0% на срок до 24 месяцев; лидогенерация превысила законтрактованный план на 4,73%.",
+      "objective": "CPL",
+      "market": "Саудовская Аравия",
+      "duration": "1 месяц",
+      "results": [
+        {
+          "value": "391,371",
+          "label": "Показы"
+        },
+        {
+          "value": "7,188",
+          "label": "Клики"
+        },
+        {
+          "value": "155",
+          "label": "Привлечено лидов"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/meem-bank-lead-gen.jpg"
+      }
+    },
+    {
+      "slug": "al-hilal-digital",
+      "client": "Al Hilal Bank",
+      "category": "media-products",
+      "sector": "Банки",
+      "title": "Лайфстайл-суперапп, открытый в масштабе.",
+      "description": "Al Hilal, переосмысленный как лайфстайл-суперапп: кампания должна была приносить регистрации и реальные открытия счетов, а не только загрузки.",
+      "objective": "Регистрации и открытие счетов",
+      "market": "ОАЭ",
+      "duration": "Постоянно",
+      "results": [
+        {
+          "value": "70K+",
+          "label": "Регистрации"
+        },
+        {
+          "value": "25K+",
+          "label": "Открыто счетов"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/al-hilal-digital.jpg"
+      },
+      "logo": "/assets/work-logos/al-hilal.png"
+    },
+    {
+      "slug": "mashreq-neo",
+      "client": "Mashreq Neo",
+      "category": "media-products",
+      "sector": "Банки",
+      "title": "Первый в ОАЭ банк без отделений, открытый с телефона.",
+      "description": "Банкингу MashreqNeo, живущему только в смартфоне, предстояло доказать, что счет в банке без отделений можно открывать в реальном объеме.",
+      "objective": "Открытие счетов",
+      "market": "ОАЭ",
+      "duration": "2 месяца",
+      "results": [
+        {
+          "value": "7K+",
+          "label": "Регистрации"
+        },
+        {
+          "value": "500+",
+          "label": "Открыто счетов"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/mashreq-neo.jpg"
+      },
+      "logo": "/assets/clients/mashreq.png"
+    },
+    {
+      "slug": "fab-app",
+      "client": "FAB",
+      "category": "media-products",
+      "sector": "Банки",
+      "title": "Банк у вас в руке.",
+      "description": "Приложению FAB Mobile нужны были установки, не просто выполняющие законтрактованный план клиента, а превышающие его.",
+      "objective": "Установки",
+      "market": "ОАЭ",
+      "duration": "Постоянно",
+      "results": [
+        {
+          "value": "30K+",
+          "label": "Установки"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-app.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "fab-dubai-first",
+      "client": "FAB · Dubai First",
+      "category": "media-products",
+      "sector": "Банки",
+      "title": "Mobile-first-банк с бесшовным онбордингом.",
+      "description": "Mobile-first-опыту Dubai First — траты, вознаграждения и выписки в одном приложении — нужен был бесшовный цифровой онбординг, чтобы доказать себя установками.",
+      "objective": "Установки",
+      "market": "ОАЭ",
+      "duration": "Постоянно",
+      "results": [
+        {
+          "value": "15K+",
+          "label": "Установки"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/fab-dubai-first.jpg"
+      },
+      "logo": "/assets/clients/fab.png"
+    },
+    {
+      "slug": "adcb-hayyak",
+      "client": "ADCB Hayyak",
+      "category": "media-products",
+      "sector": "Банки",
+      "title": "Банкинг, открытый за минуты, в масштабе.",
+      "description": "Наемный сотрудник, предприниматель или домохозяйка: ADCB Hayyak обещал отношения с банком, которые начинаются за минуты. Кампания должна была доказать, что установки превращаются в реальные счета.",
+      "objective": "Установки",
+      "market": "ОАЭ",
+      "duration": "Постоянно",
+      "results": [
+        {
+          "value": "30K+",
+          "label": "Установки"
+        },
+        {
+          "value": "5K+",
+          "label": "Открыто счетов"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/adcb-hayyak.jpg"
+      }
+    },
+    {
+      "slug": "yap-digital",
+      "client": "YAP",
+      "category": "media-products",
+      "sector": "Банки",
+      "title": "Цифровой банкинг с регистрацией за 30 секунд.",
+      "description": "Обещанию YAP — никаких скрытых комиссий, никакого минимального баланса, регистрация за 30 секунд — нужна была воронка, доходящая до подтвержденного KYC.",
+      "objective": "Установки и KYC",
+      "market": "ОАЭ",
+      "duration": ", ",
+      "results": [
+        {
+          "value": "95K+",
+          "label": "Установки"
+        },
+        {
+          "value": "10K+",
+          "label": "Регистрации"
+        },
+        {
+          "value": "4K+",
+          "label": "KYC-верификации"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/yap-digital.jpg"
+      }
+    },
+    {
+      "slug": "stc-pay",
+      "client": "STC Pay",
+      "category": "media-products",
+      "sector": "Финансы и финтех",
+      "title": "Цифровой кошелек, разогнанный до миллиона транзакций.",
+      "description": "Защищенному интегрированному кошельку STC Pay предстояло превзойти прогноз более чем в миллион событий в приложении на локальных и международных переводах.",
+      "objective": "1M+ событий в приложении",
+      "market": "Саудовская Аравия",
+      "duration": "Постоянно",
+      "results": [
+        {
+          "value": "250K+",
+          "label": "Установки"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/stc-pay.jpg"
+      },
+      "logo": "/assets/clients/stc.png"
+    },
+    {
+      "slug": "mobily-pay",
+      "client": "Mobily Pay",
+      "category": "media-products",
+      "sector": "Финансы и финтех",
+      "title": "Ежедневные платежи, собранные в одном приложении.",
+      "description": "Mobily Pay позиционировал себя как главное приложение для ежедневных операций и международных переводов; кампания измерялась исключительно установками.",
+      "objective": "Установки приложения",
+      "market": "Саудовская Аравия",
+      "duration": "Постоянно",
+      "results": [
+        {
+          "value": "55K+",
+          "label": "Установки"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/mobily-pay.jpg"
+      }
+    },
+    {
+      "slug": "e-money-etisalat",
+      "client": "e& money",
+      "category": "media-products",
+      "sector": "Финансы и финтех",
+      "title": "Первый лицензированный цифровой кошелек ОАЭ, в масштабе.",
+      "description": "e& money, финтех-подразделению e& life, нужны были установки, оптимизированные под конверсию: первому цифровому кошельку, лицензированному Центробанком ОАЭ, предстояло побить бенчмарк по конверсии.",
+      "objective": "Установки приложения с оптимизацией на конверсию",
+      "market": "ОАЭ",
+      "duration": "Постоянно",
+      "results": [
+        {
+          "value": "100K+",
+          "label": "Установки"
+        },
+        {
+          "value": "35%",
+          "label": "Прирост конверсии"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/e-money-etisalat.jpg"
+      }
+    },
+    {
+      "slug": "urpay",
+      "client": "Urpay",
+      "category": "media-products",
+      "sector": "Финансы и финтех",
+      "title": "Цифровой кошелек, созданный для повседневной жизни.",
+      "description": "Разнообразию финансовых сервисов и способов оплаты Urpay нужны были установки, которые конвертируются, а не просто скачиваются.",
+      "objective": "Установки приложения с оптимизацией на конверсию",
+      "market": "Саудовская Аравия",
+      "duration": "3 месяца",
+      "results": [
+        {
+          "value": "50K+",
+          "label": "Установки"
+        },
+        {
+          "value": "30%",
+          "label": "Прирост конверсии"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/urpay.jpg"
+      }
+    },
+    {
+      "slug": "western-union-registrations",
+      "client": "Western Union",
+      "category": "media-products",
+      "sector": "Банки",
+      "title": "Выгодный курс, проданный сразу на четырех рынках.",
+      "description": "Приложение Western Union обещало курсы и комиссии выгоднее, чем перевод через банк; кампания на регистрации шла одновременно на четырех рынках.",
+      "objective": "CPL",
+      "market": "Кувейт, Катар, Саудовская Аравия и ОАЭ",
+      "duration": "6 недель",
+      "results": [
+        {
+          "value": "440",
+          "label": "Привлечено лидов"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/western-union-registrations.jpg"
+      }
+    },
+    {
+      "slug": "western-union-fintech",
+      "client": "Western Union",
+      "category": "media-products",
+      "sector": "Финансы и финтех",
+      "title": "Регистрации выше бенчмарка.",
+      "description": "Продолжение обещания Western Union о выгодных курсах: этот флайт измерялся стоимостью регистрации и прошел согласованный бенчмарк.",
+      "objective": "CPR",
+      "market": "Кувейт, Катар, Саудовская Аравия и ОАЭ",
+      "duration": "Постоянно",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "Регистрации"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/western-union-fintech.jpg"
+      }
+    },
+    {
+      "slug": "tamam",
+      "client": "Tamam",
+      "category": "media-products",
+      "sector": "Финансы и финтех",
+      "title": "Микрофинансы по нормам шариата, настроенные на регистрации.",
+      "description": "Микрофинансовому продукту Tamam, построенному по принципу таваррука, нужен был объем регистраций, конвертирующийся в реальные заявки на займы, а не просто открытия приложения.",
+      "objective": "Регистрации",
+      "market": "Саудовская Аравия",
+      "duration": "Постоянно",
+      "results": [
+        {
+          "value": "40K+",
+          "label": "Регистрации"
+        },
+        {
+          "value": "15%",
+          "label": "Конверсия в займы"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/tamam.jpg"
+      }
+    },
+    {
+      "slug": "amana-capital-demo",
+      "client": "Amana Capital",
+      "category": "media-products",
+      "sector": "Крипто и трейдинг",
+      "title": "Демо-счет, превращенный в реальный поток лидов.",
+      "description": "Предложению демо-счета Amana Capital нужно было доказать лидогенерацию, прежде чем клиент выделит дальнейший бюджет на кампанию с реальными счетами.",
+      "objective": "Регистрация через форму",
+      "market": "Страны Залива",
+      "duration": "4 месяца",
+      "results": [
+        {
+          "value": "350+",
+          "label": "Лиды"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/amana-capital-demo.jpg"
+      }
+    },
+    {
+      "slug": "amana-capital-real",
+      "client": "Amana Capital",
+      "category": "media-products",
+      "sector": "Крипто и трейдинг",
+      "title": "От демо к реальным торговым счетам.",
+      "description": "Продолжение для живой торговой платформы Amana Capital — форекс, крипта, сырьевые товары и фондовые индексы — построенное на объеме лидов демо-флайта.",
+      "objective": "Регистрация через форму",
+      "market": "Страны Залива",
+      "duration": "4 месяца",
+      "results": [
+        {
+          "value": "400+",
+          "label": "Лиды"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/amana-capital-real.jpg"
+      }
+    },
+    {
+      "slug": "alvexo",
+      "client": "Alvexo",
+      "category": "media-products",
+      "sector": "Крипто и трейдинг",
+      "title": "Бесшовное исполнение сделок, проданное регистрациями.",
+      "description": "Торговой платформе Alvexo нужны были регистрации через форму сразу на трех рынках, с оценкой только по объему лидов.",
+      "objective": "Регистрация через форму",
+      "market": "ОАЭ, Кувейт, Катар",
+      "duration": "2 месяца",
+      "results": [
+        {
+          "value": "150+",
+          "label": "Лиды"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/alvexo.jpg"
+      }
+    },
+    {
+      "slug": "gulf-trader",
+      "client": "Gulf Trader",
+      "category": "media-products",
+      "sector": "Крипто и трейдинг",
+      "title": "Возможность зарабатывать ежедневно, проданная регистрациями.",
+      "description": "Обещанию Gulf Trader о ежедневных возможностях заработка нужна была лидогенерация, доказывающая реальный объем регистраций на одном рынке.",
+      "objective": "Регистрация через форму",
+      "market": "Катар",
+      "duration": "1 месяц",
+      "results": [
+        {
+          "value": "100+",
+          "label": "Лиды"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/gulf-trader.jpg"
+      }
+    },
+    {
+      "slug": "cfi",
+      "client": "CFI",
+      "category": "media-products",
+      "sector": "Крипто и трейдинг",
+      "title": "Биржа без комиссий, проданная на доверии.",
+      "description": "Платформе CFI без комиссий, за которой стоят известные имена индустрии, нужны были регистрации в двух регионах за один месяц.",
+      "objective": "Регистрация через форму",
+      "market": "Страны Залива, Ближний Восток и Северная Африка",
+      "duration": "1 месяц",
+      "results": [
+        {
+          "value": "400+",
+          "label": "Лиды"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/cfi.jpg"
+      }
+    },
+    {
+      "slug": "evest",
+      "client": "Evest",
+      "category": "media-products",
+      "sector": "Крипто и трейдинг",
+      "title": "Первые депозиты, полученные быстро.",
+      "description": "Торговой платформе Evest нужны были реальные первые депозиты, а не просто регистрации, на двух рынках за шесть недель.",
+      "objective": "Первые депозиты",
+      "market": "ОАЭ и Саудовская Аравия",
+      "duration": "6 недель",
+      "results": [
+        {
+          "value": "100+",
+          "label": "Первые депозиты"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/evest.jpg"
+      }
+    },
+    {
+      "slug": "m2-crypto-installs",
+      "client": "M2",
+      "category": "media-products",
+      "sector": "Крипто и трейдинг",
+      "title": "Глобальные установки, доведенные до KYC.",
+      "description": "Криптоплатформе M2 нужны были не просто установки: воронка должна была доходить до регистрации и первого депозита, по всему миру.",
+      "objective": "Установки приложения + первые депозиты",
+      "market": "Глобально",
+      "duration": "1 месяц",
+      "results": [
+        {
+          "value": "22K",
+          "label": "Установки приложения"
+        },
+        {
+          "value": "7K+",
+          "label": "Регистрации"
+        },
+        {
+          "value": "357",
+          "label": "Первые депозиты"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/m2-crypto-installs.jpg"
+      }
+    },
+    {
+      "slug": "coinmena",
+      "client": "CoinMENA",
+      "category": "media-products",
+      "sector": "Крипто и трейдинг",
+      "title": "Покупайте и продавайте крипту в своей валюте.",
+      "description": "Криптобирже CoinMENA с торговлей в местной валюте нужно было подтвердить первые депозиты на четырехмесячном флайте.",
+      "objective": "Установки приложения + первые депозиты",
+      "market": "ОАЭ",
+      "duration": "4 месяца",
+      "results": [
+        {
+          "value": "300+",
+          "label": "Первые депозиты"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/coinmena.jpg"
+      }
+    },
+    {
+      "slug": "binance-gcc-installs",
+      "client": "Binance",
+      "category": "media-products",
+      "sector": "Крипто и трейдинг",
+      "title": "Крупнейшая биржа мира, проданная на доверии.",
+      "description": "Наступлению Binance на страны Залива предстояло превратить доверие к бренду — покупайте, продавайте и храните Bitcoin, Ethereum и не только — в реальные установки, в высоком темпе.",
+      "objective": "Установки приложения",
+      "market": "Страны Залива",
+      "duration": "1 месяц",
+      "results": [
+        {
+          "value": "25K+",
+          "label": "Установки"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/binance-gcc-installs.jpg"
+      },
+      "logo": "/assets/clients/binance.png"
+    },
+    {
+      "slug": "redtag-footfall",
+      "client": "RedTag",
+      "category": "media-products",
+      "sector": "Ритейл и QSR",
+      "title": "Трафик в магазины, выстроенный геотаргетингом.",
+      "description": "Кампания RedTag на посещаемость использовала геотаргетинг аудиторий, чтобы перехватить сегменты покупателей конкурентов и привести реальные визиты в магазины, всего за десять дней.",
+      "objective": "Посещаемость",
+      "market": "ОАЭ",
+      "duration": "10 дней",
+      "results": [
+        {
+          "value": "58K+",
+          "label": "Визиты в магазины"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/redtag-footfall.jpg"
+      }
+    },
+    {
+      "slug": "carrefour-footfall",
+      "client": "Carrefour",
+      "category": "media-products",
+      "sector": "Ритейл и QSR",
+      "title": "Трафик конкурентов, конвертированный в масштабе.",
+      "description": "Кампания Carrefour в Аджмане и Фуджейре использовала тот же геотаргетинговый плейбук, чтобы привести сегменты покупателей конкурентов в магазины.",
+      "objective": "Узнаваемость с оптимизацией на посещаемость",
+      "market": "ОАЭ: Аджман и Фуджейра",
+      "duration": "6 недель",
+      "results": [
+        {
+          "value": "68K+",
+          "label": "Визиты в магазины"
+        },
+        {
+          "value": "3.6M+",
+          "label": "Показы"
+        },
+        {
+          "value": "1.1M+",
+          "label": "Охват"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/carrefour-footfall.jpg"
+      }
+    },
+    {
+      "slug": "sephora-footfall",
+      "client": "Sephora",
+      "category": "media-products",
+      "sector": "Ритейл и QSR",
+      "title": "Бьюти-трафик, приведенный геотаргетингом.",
+      "description": "Кампания Sephora в Аджмане и Фуджейре подтвердила реальные визиты в магазины от геотаргетированной цифровой аудитории.",
+      "objective": "Узнаваемость с оптимизацией на посещаемость",
+      "market": "ОАЭ: Аджман и Фуджейра",
+      "duration": "3 недели",
+      "results": [
+        {
+          "value": "1.2M+",
+          "label": "Охвачено уникальных устройств"
+        },
+        {
+          "value": "29K+",
+          "label": "Клики"
+        },
+        {
+          "value": "1K+",
+          "label": "Визиты в магазины"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/sephora-footfall.jpg"
+      }
+    },
+    {
+      "slug": "hardees-app",
+      "client": "Hardee's",
+      "category": "media-products",
+      "sector": "Ритейл и QSR",
+      "title": "Онлайн-заказ еды, который снова захватывает.",
+      "description": "Hardee's нужна была кампания для приложения доставки, двигающая и объемы, и приносящих выручку пользователей, а не установки ради красивой статистики.",
+      "objective": "Установки",
+      "market": "Саудовская Аравия",
+      "duration": "Постоянно",
+      "results": [
+        {
+          "value": "20K+",
+          "label": "Заказы"
+        },
+        {
+          "value": "4.2M",
+          "label": "Показы"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/hardees-app.jpg"
+      },
+      "logo": "/assets/clients/hardees.png"
+    },
+    {
+      "slug": "camel-dash-game",
+      "client": "Camel Dash",
+      "category": "media-products",
+      "sector": "Гейминг",
+      "title": "Гонка по пустыне, разогнавшая установки выше бенчмарка.",
+      "description": "Гонке с препятствиями Camel Dash нужна была кампания установок, бьющая бенчмарки регистраций по странам Залива.",
+      "objective": "Установки",
+      "market": "Страны Залива",
+      "duration": "2 месяца",
+      "results": [
+        {
+          "value": "9K+",
+          "label": "Установки"
+        },
+        {
+          "value": "20%",
+          "label": "Конверсия"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/camel-dash-game.jpg"
+      }
+    },
+    {
+      "slug": "stc-play",
+      "client": "STC Play",
+      "category": "media-products",
+      "sector": "Гейминг",
+      "title": "Гейминговый суперапп, для каждой команды.",
+      "description": "Платформе STC Play для фанатов и геймеров нужны были установки, конвертирующиеся в реальную вовлеченность, а не просто загрузки.",
+      "objective": "Установки с оптимизацией на конверсию",
+      "market": "Саудовская Аравия",
+      "duration": "2 месяца",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "Установки"
+        },
+        {
+          "value": "20%",
+          "label": "Конверсия"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/stc-play.jpg"
+      },
+      "logo": "/assets/clients/stc.png"
+    },
+    {
+      "slug": "vov-gaming",
+      "client": "VOV Gaming",
+      "category": "media-products",
+      "sector": "Гейминг",
+      "title": "Новая гейминговая инициатива, разгоняющая внутриигровые покупки.",
+      "description": "Платформе VOV для геймеров, разработчиков и мечтателей по всей Саудовской Аравии нужны были установки, превращающиеся в платящих пользователей.",
+      "objective": "Установки с оптимизацией на покупку",
+      "market": "Саудовская Аравия",
+      "duration": "Постоянно",
+      "results": [
+        {
+          "value": "5K+",
+          "label": "Установки"
+        },
+        {
+          "value": "30%",
+          "label": "Конверсия в покупку"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/vov-gaming.jpg"
+      }
+    },
+    {
+      "slug": "boomer-fan-engagement",
+      "client": "Boomer",
+      "category": "media-products",
+      "sector": "Гейминг",
+      "title": "Вовлеченность фанатов, превращенная в платящих пользователей.",
+      "description": "Премиальному приложению Boomer11 для вовлечения фанатов нужны были установки, конвертирующиеся во внутренние покупки, по всему Ближнему Востоку и странам Залива.",
+      "objective": "Установки с оптимизацией на покупку",
+      "market": "Глобально",
+      "duration": "2 месяца",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "Установки"
+        },
+        {
+          "value": "20%",
+          "label": "Конверсия в покупку"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/boomer-fan-engagement.jpg"
+      }
+    },
+    {
+      "slug": "my-stc-app",
+      "client": "My STC",
+      "category": "media-products",
+      "sector": "Телеком и мобильность",
+      "title": "Телеком-приложение, превзошедшее собственную планку качества.",
+      "description": "Приложению My STC для управления своим счетом предстояло пройти собственные индикаторы качества приложений STC, а не просто выйти на цифру установок.",
+      "objective": "Установки",
+      "market": "Саудовская Аравия",
+      "duration": "1 месяц",
+      "results": [
+        {
+          "value": "5K+",
+          "label": "Установки"
+        },
+        {
+          "value": "34K",
+          "label": "Клики"
+        },
+        {
+          "value": "15%",
+          "label": "Конверсия"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/my-stc-app.jpg"
+      },
+      "logo": "/assets/clients/stc.png"
+    },
+    {
+      "slug": "mobily-app",
+      "client": "Mobily",
+      "category": "media-products",
+      "sector": "Телеком и мобильность",
+      "title": "Полный контроль над счетом, с конверсией 6,5%.",
+      "description": "Новому приложению Mobily нужны были ежедневная оптимизация и трекинг на уровне пикселя, чтобы не просто выполнить, а перевыполнить законтрактованные установки.",
+      "objective": "Установки",
+      "market": "Саудовская Аравия",
+      "duration": "1 месяц",
+      "results": [
+        {
+          "value": "4K+",
+          "label": "Установки"
+        },
+        {
+          "value": "65K",
+          "label": "Клики"
+        },
+        {
+          "value": "3%",
+          "label": "CTR"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/mobily-app.jpg"
+      }
+    },
+    {
+      "slug": "etisalat-swyp",
+      "client": "Etisalat · Swyp",
+      "category": "media-products",
+      "sector": "Телеком и мобильность",
+      "title": "Данные для соцсетей и скидки, проданные через CTR.",
+      "description": "Пакету Swyp — трафик для соцсетей, ваучеры в рестораны и бесплатный WiFi — нужна была кампания, доказывающая себя кликабельностью, а не только показами.",
+      "objective": "Установки",
+      "market": "ОАЭ",
+      "duration": "2 месяца",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "Установки"
+        },
+        {
+          "value": "10%",
+          "label": "CTR"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/etisalat-swyp.jpg"
+      }
+    },
+    {
+      "slug": "zain-iraq-app",
+      "client": "Zain Iraq",
+      "category": "media-products",
+      "sector": "Телеком и мобильность",
+      "title": "Управляйте всей связью из одного приложения.",
+      "description": "Приложению Zain Iraq для управления номером — пополнить баланс, посмотреть счет, перевести средства — нужны были установки, подтвержденные за двухмесячный флайт.",
+      "objective": "Установки",
+      "market": "Ирак",
+      "duration": "2 месяца",
+      "results": [
+        {
+          "value": "70K+",
+          "label": "Установки"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/zain-iraq-app.jpg"
+      }
+    },
+    {
+      "slug": "redbull-mobile",
+      "client": "RedBull Mobile",
+      "category": "media-products",
+      "sector": "Телеком и мобильность",
+      "title": "Новый мобильный опыт, проданный регистрациями.",
+      "description": "Запуску RedBull Mobile в Саудовской Аравии нужны были реальные заказы SIM-карт и пакетов, стоящие за энергией бренда, и непрерывное измерение.",
+      "objective": "Заказы SIM-карт и пакетов",
+      "market": "Саудовская Аравия",
+      "duration": "Постоянно",
+      "results": [
+        {
+          "value": "25K+",
+          "label": "Регистрации и заказы SIM-карт"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/redbull-mobile.jpg"
+      }
+    },
+    {
+      "slug": "oodi-app",
+      "client": "Oodi",
+      "category": "media-products",
+      "sector": "Телеком и мобильность",
+      "title": "Рожденный цифровым оператор, проданный заказами SIM-карт.",
+      "description": "Лайфстайл-сервису Oodi, построенному на сети Zain 4.5G+, нужны были реальные заказы SIM-карт по всему Ираку, а не просто открытия приложения.",
+      "objective": "Заказы SIM-карт",
+      "market": "Ирак",
+      "duration": "3 месяца",
+      "results": [
+        {
+          "value": "15K+",
+          "label": "Заказы"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/oodi-app.jpg"
+      }
+    },
+    {
+      "slug": "bolt-app",
+      "client": "Bolt",
+      "category": "media-products",
+      "sector": "Телеком и мобильность",
+      "title": "Райд-хейлинг, оптимизированный до первой поездки.",
+      "description": "Бюджетному райд-сервису Bolt нужны были установки, доходящие до заказанной первой поездки, а не заканчивающиеся загрузкой.",
+      "objective": "Установки с оптимизацией на первую поездку",
+      "market": "Саудовская Аравия",
+      "duration": "Постоянно",
+      "results": [
+        {
+          "value": "10K+",
+          "label": "Установки"
+        },
+        {
+          "value": "2K+",
+          "label": "Первые поездки"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/bolt-app.jpg"
+      }
+    },
+    {
+      "slug": "careem-ride-hailing",
+      "client": "Careem",
+      "category": "media-products",
+      "sector": "Телеком и мобильность",
+      "title": "Первые поездки, выстроенные на метриках внимания.",
+      "description": "Careem нужно было нарастить первые поездки сразу на трех рынках; кампания использовала таргетинг на основе внимания, чтобы выйти на законтрактованные KPI.",
+      "objective": "Кампания райд-хейлинга",
+      "market": "Ирак, Иордания, Египет",
+      "duration": "Постоянно",
+      "results": [
+        {
+          "value": "50K+",
+          "label": "Поездки"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/careem-ride-hailing.jpg"
+      }
+    },
+    {
+      "slug": "ekar-carshare",
+      "client": "ekar",
+      "category": "media-products",
+      "sector": "Телеком и мобильность",
+      "title": "Самый быстрорастущий каршеринг Ближнего Востока, забронированный с телефона.",
+      "description": "Воронка регистраций ekar должна была доводить до забронированной первой поездки, а не останавливаться на установке.",
+      "objective": "Регистрации с оптимизацией на первую поездку",
+      "market": "Саудовская Аравия",
+      "duration": "Постоянно",
+      "results": [
+        {
+          "value": "150K+",
+          "label": "Установки"
+        },
+        {
+          "value": "4K+",
+          "label": "Регистрации"
+        },
+        {
+          "value": "1K+",
+          "label": "Первые поездки"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/ekar-carshare.jpg"
+      }
+    },
+    {
+      "slug": "tumi-dooh-network",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "Тейковер, экран за экраном.",
+      "description": "DOOH-флайт, стоящий за запуском Alpha Bravo: премиальные крупноформатные размещения, выстроенные в последовательность по моллам и локациям с долгим пребыванием, спланированные и измеренные как медиа, а не как декорация.",
+      "objective": "DOOH",
+      "market": "ОАЭ",
+      "results": [
+        {
+          "value": "Премиум",
+          "label": "крупноформатная DOOH-сеть"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/ooh-dooh-v3.mp4",
+        "poster": "/assets/reel/ooh-dooh-v3.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "tumi-dubai-mall",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "Даунтаун, подсвеченный TUMI.",
+      "description": "Кампания Alpha Bravo на знаковом цифровом фасаде Dubai Mall: премиальный крупноформатный DOOH в сердце Даунтауна, синхронизированный с самым плотным вечерним трафиком района.",
+      "objective": "DOOH",
+      "market": "ОАЭ: Даунтаун Дубай",
+      "media": {
+        "poster": "/assets/case-studies/tumi-dubai-mall.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "tumi-szr-business-bay",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "Шейх-Зайед-роуд, взятая целиком.",
+      "description": "Крупноформатные цифровые размещения вдоль Шейх-Зайед-роуд и Business Bay, самого плотного транспортного коридора города, — кампания в масштабе на пути ежедневных потоков.",
+      "objective": "DOOH",
+      "market": "ОАЭ: Дубай",
+      "media": {
+        "poster": "/assets/case-studies/tumi-szr-business-bay.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "tumi-jbr",
+      "client": "TUMI",
+      "category": "ooh-dooh",
+      "title": "Мост у пляжа, ставший билбордом.",
+      "description": "Полный баннерный тейковер моста в JBR для TUMI x Bullet Train: двуязычный креатив над одной из самых оживленных прогулочных набережных Дубая.",
+      "objective": "OOH-тейковер",
+      "market": "ОАЭ: JBR",
+      "media": {
+        "poster": "/assets/case-studies/tumi-jbr.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png"
+    },
+    {
+      "slug": "samsonite-triple-crown",
+      "client": "Samsonite",
+      "category": "ooh-dooh",
+      "title": "Тройная корона взята.",
+      "description": "Samsonite на самом премиальном DOOH Шейх-Зайед-роуд: униполи «Тройная корона», три подряд премиальные поверхности на знаковой артерии города.",
+      "objective": "Премиальный DOOH",
+      "market": "ОАЭ: Дубай",
+      "results": [
+        {
+          "value": "Тройная корона",
+          "label": "премиальные униполи SZR"
+        }
+      ],
+      "media": {
+        "poster": "/assets/case-studies/samsonite-triple-crown.jpg"
+      },
+      "logo": "/assets/clients/samsonite.png"
+    },
+    {
+      "slug": "emirates-munich",
+      "client": "Emirates",
+      "category": "ooh-dooh",
+      "title": "Делегаты, встреченные по прилете.",
+      "description": "Узнаваемость среди делегатов логистического события в Мюнхене: флайт был геотаргетирован вокруг Cargo Village и ключевых моллов рядом, точечная наружная реклама в момент деловой поездки.",
+      "objective": "DOOH с геотаргетингом",
+      "market": "Германия: Мюнхен",
+      "media": {
+        "poster": "/assets/case-studies/emirates-munich.jpg"
+      },
+      "logo": "/assets/clients/emirates.png"
+    },
+    {
+      "slug": "aldar-london",
+      "client": "Aldar Properties",
+      "category": "ooh-dooh",
+      "title": "Остров Яс, проданный на дорогах Лондона.",
+      "description": "Хайп и узнаваемость для новых проектов Aldar на острове Яс, синхронизированные с плотностью автомобильного потока, чтобы каждый показ приходился на максимум видимости и охвата.",
+      "objective": "Узнаваемость",
+      "market": "Великобритания: Лондон",
+      "media": {
+        "poster": "/assets/case-studies/aldar-london.jpg"
+      }
+    },
+    {
+      "slug": "saudi-tourism-india",
+      "client": "Saudi Tourism",
+      "category": "ooh-dooh",
+      "title": "Новая дестинация, заявленная в масштабе.",
+      "description": "Узнаваемость новых туристических направлений Саудовской Аравии в Нью-Дели и Мумбаи, с покрытием ключевых магистралей и премиальных жилых районов.",
+      "objective": "Узнаваемость",
+      "market": "Индия: Дели и Мумбаи",
+      "media": {
+        "poster": "/assets/case-studies/saudi-tourism-india.jpg"
+      }
+    },
+    {
+      "slug": "yas-island-india",
+      "client": "Yas Island · Abu Dhabi",
+      "category": "ooh-dooh",
+      "title": "DOOH, расширяющий охват диджитала.",
+      "description": "DOOH как расширение охвата цифрового видео: состоятельные и лайфстайл-путешественники, охваченные в аэропортах и рестобарах, с ретаргетингом увидевшей аудитории в DOOH и цифровых медиа.",
+      "objective": "Расширение охвата",
+      "market": "Индия",
+      "media": {
+        "poster": "/assets/case-studies/yas-island-india.jpg"
+      }
+    },
+    {
+      "slug": "lufthansa-india",
+      "client": "Lufthansa",
+      "category": "ooh-dooh",
+      "title": "Новые маршруты, на уровне улицы.",
+      "description": "Узнаваемость новых маршрутов Lufthansa среди путешественников Дели и Мумбаи: флайт в сети придорожных конструкций, покрывающий ключевые коридоры обоих городов.",
+      "objective": "Узнаваемость",
+      "market": "Индия: Дели и Мумбаи",
+      "media": {
+        "poster": "/assets/case-studies/lufthansa-india.jpg"
+      }
+    },
+    {
+      "slug": "adnoc-national-stage",
+      "client": "ADNOC",
+      "category": "brand-activations",
+      "title": "Национальная сцена, построенная с размахом.",
+      "description": "Дизайн пространства, производство и проведение шоу для одной из самых требовательных корпоративных сцен региона: спроектировано, построено и отыграно вживую в национальном масштабе.",
+      "objective": "Шоу-продакшн",
+      "results": [
+        {
+          "value": "Вживую",
+          "label": "масштабный ивент-продакшн"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/adnoc-xl.mp4",
+        "poster": "/assets/reel/adnoc-xl.jpg"
+      },
+      "logo": "/assets/work-logos/adnoc.png",
+      "link": "/work/adnoc"
+    },
+    {
+      "slug": "dubai-harbour-christmas",
+      "client": "Dubai Harbour",
+      "category": "brand-activations",
+      "title": "Гавань, зажженная к празднику.",
+      "description": "Рождество в Dubai Harbour, полноценная сезонная застройка дестинации: декор, сценография и живая программа, превратившие набережную в праздничную достопримечательность города.",
+      "objective": "Дестинация",
+      "results": [
+        {
+          "value": "Сезонный",
+          "label": "праздничный тейковер дестинации"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/christmas-xl.mp4",
+        "poster": "/assets/reel/christmas-xl.jpg"
+      },
+      "link": "/work/dubai-harbour-christmas"
+    },
+    {
+      "slug": "talabat-motb",
+      "client": "Talabat",
+      "category": "brand-activations",
+      "title": "Стенд, к которому выстраивалась очередь.",
+      "description": "Разработка концепции и дизайна стенда Talabat в Mall of the Emirates: ритейл-театр, выстроенный ради вовлечения.",
+      "objective": "Экспириенс",
+      "market": "ОАЭ",
+      "results": [
+        {
+          "value": "MOTB",
+          "label": "концепция, дизайн и застройка"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/talabat-xl.mp4",
+        "poster": "/assets/reel/talabat-xl.jpg"
+      },
+      "logo": "/assets/work-logos/talabat.png",
+      "link": "/work/talabat-motb"
+    },
+    {
+      "slug": "tumi-alpha-bravo",
+      "client": "TUMI",
+      "category": "brand-activations",
+      "title": "Один запуск. Каждый экран.",
+      "description": "Кинематографичный хиро-фильм для линейки Alpha Bravo, переведенный в ритейл-театр, наружную рекламу и короткие версии для соцсетей по всему Заливу: один запуск, дошедший без потерь до каждого экрана, на который смотрит регион.",
+      "objective": "Тейковер к запуску",
+      "market": "Залив",
+      "results": [
+        {
+          "value": "Вся линейка",
+          "label": "кино → ритейл → DOOH → соцсети"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/tumi-xl.mp4",
+        "poster": "/assets/reel/tumi-xl.jpg"
+      },
+      "logo": "/assets/work-logos/tumi.png",
+      "link": "/work/tumi-alpha-bravo"
+    },
+    {
+      "slug": "five-guys-dxb",
+      "client": "Five Guys",
+      "category": "brand-activations",
+      "title": "Тейковер аэропорта, прожаренный как надо.",
+      "description": "Мини-тейковер Дубайского международного аэропорта к запуску Five Guys: размещения с долгим контактом в самом загруженном воздушном хабе региона.",
+      "objective": "Тейковер аэропорта",
+      "market": "ОАЭ",
+      "results": [
+        {
+          "value": "DXB",
+          "label": "тейковер аэропорта к запуску"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/fiveguys-xl.mp4",
+        "poster": "/assets/reel/fiveguys-xl.jpg"
+      },
+      "logo": "/assets/work-logos/five-guys.png",
+      "link": "/work/five-guys-dxb"
+    },
+    {
+      "slug": "g20-summit",
+      "client": "G-20 Summit",
+      "category": "brand-activations",
+      "title": "Мир смотрел. Мы построили зал.",
+      "description": "Дизайн пространств, производство и фильм для одной из самых статусных дипломатических сцен планеты: сдано безупречно, точно в срок, в Нью-Дели и Гоа.",
+      "objective": "Мировая сцена",
+      "market": "Индия",
+      "results": [
+        {
+          "value": "Мировая сцена",
+          "label": "пространства и медиапродакшн"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/g20-xl.mp4",
+        "poster": "/assets/reel/g20-xl.jpg"
+      },
+      "link": "/work/g20-summit"
+    },
+    {
+      "slug": "icc-kris-fade",
+      "client": "Amazon",
+      "category": "brand-activations",
+      "title": "Самый громкий фан-момент в крикете.",
+      "description": "Турнирная активация для Amazon с Крисом Фейдом: контент, прямые эфиры и фан-экспириенс на одном из крупнейших спортивных событий региона, во главе с ведущим, у которого 1,25 млн подписчиков.",
+      "objective": "Фан-экспириенс",
+      "results": [
+        {
+          "value": "1.25M",
+          "label": "подписчиков у ведущего · тейковер турнира"
+        }
+      ],
+      "media": {
+        "video": "/assets/reel/icc-xl.mp4",
+        "poster": "/assets/reel/icc-xl.jpg"
+      },
+      "logo": "/assets/clients/amazon.png",
+      "link": "/work/icc-kris-fade"
+    },
+    {
+      "slug": "mastercard-brand-film",
+      "client": "Mastercard",
+      "category": "brand-activations",
+      "title": "Бренд-фильм, смонтированный в ритме бита.",
+      "description": "Фильм бренд-активации для Mastercard: ключевые моменты кампании в одном непрерывном монтаже, выверенном по музыке.",
+      "objective": "Бренд-фильм",
+      "media": {
+        "video": "/assets/reel/mastercard-xl.mp4",
+        "poster": "/assets/reel/mastercard-xl.jpg"
+      },
+      "logo": "/assets/work-logos/mastercard.png",
+      "link": "/work/mastercard"
+    },
+    {
+      "slug": "bose-sound-staged",
+      "client": "Bose",
+      "category": "brand-activations",
+      "title": "Звук, поставленный как спектакль.",
+      "description": "Перформанс-фильм для Bose: девять битов из мастер-версии, пересобранные в единую последовательность, в которой звук ощущается физически.",
+      "objective": "Бренд-фильм",
+      "media": {
+        "video": "/assets/reel/bose-xl.mp4",
+        "poster": "/assets/reel/bose-xl.jpg"
+      },
+      "logo": "/assets/work-logos/bose.png",
+      "link": "/work/bose"
+    },
+    {
+      "slug": "dubai-fdi-film",
+      "client": "Dubai FDI",
+      "category": "brand-activations",
+      "title": "Продать миру Дубай.",
+      "description": "Промофильм для Dubai FDI: инвестиционная история города, рассказанная в темпе для глобальной аудитории.",
+      "objective": "Промофильм",
+      "media": {
+        "video": "/assets/reel/fdi-xl.mp4",
+        "poster": "/assets/reel/fdi-xl.jpg"
+      },
+      "link": "/work/dubai-fdi"
+    },
+    {
+      "slug": "kia-carens-clavis",
+      "client": "Kia",
+      "category": "brand-activations",
+      "title": "Carens Clavis EV, смонтированный для дороги впереди.",
+      "description": "Продуктовый фильм Carens Clavis EV 2025 года, пересобранный до самых сильных эпизодов.",
+      "objective": "Продуктовый фильм",
+      "media": {
+        "video": "/assets/reel/kia-xl.mp4",
+        "poster": "/assets/reel/kia-xl.jpg"
+      }
+    },
+    {
+      "slug": "f1-arabic-promo",
+      "client": "F1 · Arabic",
+      "category": "brand-activations",
+      "title": "Гоночный уик-энд, по-арабски.",
+      "description": "Промофильм Формулы-1 для арабоязычной аудитории: весь спринт за двенадцать секунд.",
+      "objective": "Промофильм",
+      "media": {
+        "video": "/assets/reel/f1-xl.mp4",
+        "poster": "/assets/reel/f1-xl.jpg"
+      }
+    }
+  ]
+}

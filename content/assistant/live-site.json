@@ -1,0 +1,929 @@
+{
+ "source": "https://5thelementmea.com",
+ "capturedOn": "2026-12-30",
+ "company": {
+  "legalName": "5th Element MEA",
+  "tagline": "Innovate. Inspire. Influence.",
+  "description": "Integrated marketing built for MENA's most ambitious brands. Performance media, activations, and outdoor, one agency, one system.",
+  "linkedin": "https://www.linkedin.com/company/5th-element-mea",
+  "expertise": [
+   "branding",
+   "digital",
+   "influencer marketing",
+   "programmatic ads",
+   "brand activations"
+  ]
+ },
+ "contact": {
+  "email": "Enquiry@5thelementmea.com",
+  "address": "3rd Floor, 303, Building 6, Dubai Media City, Al Falak St., Dubai 26764, United Arab Emirates",
+  "locations": [
+   "Dubai",
+   "Riyadh",
+   "New Delhi"
+  ]
+ },
+ "stats": {
+  "campaigns": "750+",
+  "countries": "22",
+  "cities": "70"
+ },
+ "highlights": [
+  "250K+ installs, one campaign",
+  "15K+ accounts opened in a week",
+  "440 leads, one flight"
+ ],
+ "network": "We operate as one global media network. Teams and direct publisher relationships across the Gulf, Asia, Europe and Africa let us plan a brand once and execute it faithfully in every market, across every industry, at the same standard.",
+ "services": [
+  {
+   "title": "Media Products",
+   "blurb": "Performance engines across every connected screen, planned, bought and optimised against outcomes, not impressions.",
+   "includes": [
+    "Performance Marketing",
+    "DSP",
+    "YouTube Contextual",
+    "Retail Media",
+    "CTV"
+   ]
+  },
+  {
+   "title": "OOH / DOOH",
+   "blurb": "The region's streets, screens and skylines, from airport takeovers to programmatic digital out-of-home, measured for real footfall.",
+   "includes": [
+    "Media Planning",
+    "OOH",
+    "DOOH",
+    "Measurement"
+   ]
+  },
+  {
+   "title": "Brand Activations",
+   "blurb": "Experiences people photograph, share and remember, concepted, fabricated and run by our own production teams.",
+   "includes": [
+    "Events",
+    "Experiential",
+    "Product Launches",
+    "Consumer Engagement"
+   ]
+  }
+ ],
+ "stages": [
+  {
+   "name": "Discovery",
+   "body": "Audience intelligence, market mapping and competitive positioning. A billion data points decide where your brand shows up, before a single dirham is spent."
+  },
+  {
+   "name": "Engagement",
+   "body": "Creative and media in lockstep across CTV, social, outdoor and live experience. Every screen tells the same story, tuned to its moment."
+  },
+  {
+   "name": "Conversion",
+   "body": "Performance media, retargeting and real-time optimisation turn audiences into customers. Measured, reported, improved, every week."
+  }
+ ],
+ "work": [
+  {
+   "slug": "tumi-alpha-bravo",
+   "client": "TUMI",
+   "description": "A cinematic hero film for the Alpha Bravo range, translated into retail theatre, out-of-home and social cutdowns across the Gulf.",
+   "line": {
+    "en": "One launch across cinema film, retail, DOOH and social",
+    "ar": "إطلاق واحد عبر فيلم سينمائي والتجزئة وDOOH والتواصل الاجتماعي",
+    "zh": "一次发布，贯穿院线影片、零售、数字户外与社交",
+    "ru": "Один запуск: кинофильм, ритейл, DOOH и соцсети",
+    "es": "Un lanzamiento en cine, tienda, DOOH y redes sociales"
+   }
+  },
+  {
+   "slug": "al-hilal-ahlan",
+   "client": "Al Hilal Bank",
+   "description": "The first app of its kind in Islamic banking, driven by precision in-feed and programmatic placements that exceeded every booked target.",
+   "line": {
+    "en": "250K+ installs and 15K+ accounts opened in one week",
+    "ar": "⁦250K+⁩ تثبيت و⁦15K+⁩ حساب مفتوح خلال أسبوع واحد",
+    "zh": "250K+ 应用安装，一周内 15K+ 开户",
+    "ru": "250K+ установок и 15K+ открытых счетов за неделю",
+    "es": "250K+ instalaciones y 15K+ cuentas abiertas en una semana"
+   }
+  },
+  {
+   "slug": "g20-summit",
+   "client": "G-20 Summit",
+   "description": "Environment design, fabrication and film for one of the highest-profile diplomatic stages, delivered flawlessly, on deadline, in New Delhi and Goa.",
+   "line": {
+    "en": "Environments and media production in New Delhi and Goa",
+    "ar": "تصميم البيئات والإنتاج الإعلامي في نيودلهي وغوا",
+    "zh": "新德里与果阿的场景搭建与媒体制作",
+    "ru": "Оформление пространств и медиапроизводство в Нью-Дели и Гоа",
+    "es": "Escenografía y producción audiovisual en Nueva Delhi y Goa"
+   }
+  },
+  {
+   "slug": "five-guys-dxb",
+   "client": "Five Guys",
+   "description": "A mini takeover of Dubai International Airport for the Five Guys launch, high-dwell placements at the region's busiest gateway.",
+   "line": {
+    "en": "Launch takeover at Dubai International Airport",
+    "ar": "حملة إطلاق في مطار دبي الدولي",
+    "zh": "迪拜国际机场发布整体包装",
+    "ru": "Запуск с размещением в международном аэропорту Дубая",
+    "es": "Lanzamiento en el Aeropuerto Internacional de Dubái"
+   }
+  },
+  {
+   "slug": "talabat-motb",
+   "client": "Talabat",
+   "description": "Stand concept and design development for Talabat at Mall of the Emirates, retail theatre engineered for engagement.",
+   "line": {
+    "en": "Stand concept, design and build at Mall of the Emirates",
+    "ar": "فكرة الجناح وتصميمه وبناؤه في مول الإمارات",
+    "zh": "阿联酋购物中心展台的概念、设计与搭建",
+    "ru": "Концепция, дизайн и строительство стенда в Mall of the Emirates",
+    "es": "Concepto, diseño y construcción de stand en Mall of the Emirates"
+   }
+  },
+  {
+   "slug": "icc-kris-fade",
+   "client": "ICC Tournament",
+   "description": "Tournament activation with Kris Fade, content, live coverage and fan experience for one of the region's biggest sporting moments, fronted by a 1.25M-follower host.",
+   "line": {
+    "en": "Tournament activation with Kris Fade, a host with 1.25M followers",
+    "ar": "تفعيل للبطولة مع Kris Fade الذي يتابعه ⁦1.25M⁩",
+    "zh": "与拥有 1.25M 粉丝的主持人 Kris Fade 合作的赛事活动",
+    "ru": "Активация турнира с ведущим Kris Fade, 1.25M подписчиков",
+    "es": "Activación del torneo con Kris Fade, presentador con 1.25M de seguidores"
+   }
+  },
+  {
+   "client": "ADNOC",
+   "description": "Launch film production for ADNOC, cut to its strongest beats, from reveal to full-scale delivery.",
+   "line": {
+    "en": "Launch film production",
+    "ar": "إنتاج فيلم إطلاق",
+    "zh": "发布影片制作",
+    "ru": "Производство фильма к запуску",
+    "es": "Producción de film de lanzamiento"
+   }
+  },
+  {
+   "client": "Kia",
+   "description": "The 2025 Carens Clavis EV product film, re-edited to its sharpest sequences.",
+   "line": {
+    "en": "Carens Clavis EV product film",
+    "ar": "فيلم منتج Carens Clavis EV",
+    "zh": "Carens Clavis EV 产品影片",
+    "ru": "Продуктовый фильм Carens Clavis EV",
+    "es": "Film de producto del Carens Clavis EV"
+   }
+  },
+  {
+   "client": "Mastercard",
+   "description": "Brand activation film for Mastercard, the campaign's key moments in one continuous cut.",
+   "line": {
+    "en": "Brand activation film",
+    "ar": "فيلم تفعيل العلامة التجارية",
+    "zh": "品牌活动影片",
+    "ru": "Фильм о бренд-активации",
+    "es": "Film de activación de marca"
+   }
+  },
+  {
+   "client": "Bose",
+   "description": "Performance film for Bose, nine beats from the master edit, recut as one sequence.",
+   "line": {
+    "en": "Performance film",
+    "ar": "فيلم أداء",
+    "zh": "表现力影片",
+    "ru": "Имиджевый фильм",
+    "es": "Film de performance"
+   }
+  },
+  {
+   "client": "Dubai FDI",
+   "description": "Promotional film for Dubai FDI, the city's investment story, told at pace.",
+   "line": {
+    "en": "Investment promotion film",
+    "ar": "فيلم ترويجي للاستثمار",
+    "zh": "投资推广影片",
+    "ru": "Фильм о продвижении инвестиций",
+    "es": "Film de promoción de inversiones"
+   }
+  },
+  {
+   "client": "Formula 1",
+   "description": "Formula 1 promotional film for the Arabic-speaking audience.",
+   "line": {
+    "en": "Promotional film in Arabic",
+    "ar": "فيلم ترويجي بالعربية",
+    "zh": "阿拉伯语宣传影片",
+    "ru": "Промофильм на арабском языке",
+    "es": "Film promocional en árabe"
+   }
+  }
+ ],
+ "clients": [
+  {
+   "name": "ADNOC",
+   "sector": "Energy & Industry"
+  },
+  {
+   "name": "Modon",
+   "sector": "Travel, Government & Real Estate"
+  },
+  {
+   "name": "ICT RED",
+   "sector": "Technology & Commerce"
+  },
+  {
+   "name": "LLAR",
+   "sector": "Travel, Government & Real Estate"
+  },
+  {
+   "name": "Emirates",
+   "sector": "Travel, Government & Real Estate"
+  },
+  {
+   "name": "McDonald's",
+   "sector": "Retail & QSR"
+  },
+  {
+   "name": "Amazon",
+   "sector": "Technology & Commerce"
+  },
+  {
+   "name": "stc",
+   "sector": "Telecom & Mobility"
+  },
+  {
+   "name": "FAB",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "Talabat",
+   "sector": "Technology & Commerce"
+  },
+  {
+   "name": "Payoneer",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "RAKBANK",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "Sharjah Islamic Bank",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "Bank Aljazira",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "Binance",
+   "sector": "Crypto & Trading"
+  },
+  {
+   "name": "Crypto.com",
+   "sector": "Crypto & Trading"
+  },
+  {
+   "name": "eToro",
+   "sector": "Crypto & Trading"
+  },
+  {
+   "name": "Upstox",
+   "sector": "Crypto & Trading"
+  },
+  {
+   "name": "BitOasis",
+   "sector": "Crypto & Trading"
+  },
+  {
+   "name": "Tamara",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "Samsonite",
+   "sector": "Retail & QSR"
+  },
+  {
+   "name": "Bio-Oil",
+   "sector": "FMCG & Beauty"
+  },
+  {
+   "name": "Johnson's",
+   "sector": "FMCG & Beauty"
+  },
+  {
+   "name": "McVitie's",
+   "sector": "FMCG & Beauty"
+  },
+  {
+   "name": "SMINT",
+   "sector": "FMCG & Beauty"
+  },
+  {
+   "name": "Fruittella",
+   "sector": "FMCG & Beauty"
+  },
+  {
+   "name": "Mentos",
+   "sector": "FMCG & Beauty"
+  },
+  {
+   "name": "Chupa Chups",
+   "sector": "FMCG & Beauty"
+  },
+  {
+   "name": "Alpenliebe",
+   "sector": "FMCG & Beauty"
+  },
+  {
+   "name": "Ülker",
+   "sector": "FMCG & Beauty"
+  },
+  {
+   "name": "High Sierra",
+   "sector": "Retail & QSR"
+  },
+  {
+   "name": "Hardee's",
+   "sector": "Retail & QSR"
+  },
+  {
+   "name": "Pizza Hut",
+   "sector": "Retail & QSR"
+  },
+  {
+   "name": "Redington",
+   "sector": "Technology & Commerce"
+  },
+  {
+   "name": "Al Tayer / Ford",
+   "sector": "Automotive"
+  },
+  {
+   "name": "Al-Futtaim / Toyota",
+   "sector": "Automotive"
+  },
+  {
+   "name": "Al Jazirah Vehicles",
+   "sector": "Automotive"
+  },
+  {
+   "name": "Abdul Latif Jameel",
+   "sector": "Automotive"
+  },
+  {
+   "name": "General Motors",
+   "sector": "Automotive"
+  },
+  {
+   "name": "Standard Chartered Bank",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "HSBC",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "Western Union",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "Al Hilal Bank",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "Mashreq Neo",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "ADCB",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "Samba Bank",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "Meem Bank",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "Banque Saudi Fransi",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "YAP",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "stc Bank",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "stc pay",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "Mobily Pay",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "e& Money",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "urpay",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "Tamam",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "Dubai First",
+   "sector": "Banking & Finance"
+  },
+  {
+   "name": "Amana Capital",
+   "sector": "Crypto & Trading"
+  },
+  {
+   "name": "Alvexo",
+   "sector": "Crypto & Trading"
+  },
+  {
+   "name": "CFI",
+   "sector": "Crypto & Trading"
+  },
+  {
+   "name": "Evest",
+   "sector": "Crypto & Trading"
+  },
+  {
+   "name": "Gulf Trader",
+   "sector": "Crypto & Trading"
+  },
+  {
+   "name": "Coinmena",
+   "sector": "Crypto & Trading"
+  },
+  {
+   "name": "M2",
+   "sector": "Crypto & Trading"
+  },
+  {
+   "name": "Etisalat",
+   "sector": "Telecom & Mobility"
+  },
+  {
+   "name": "Mobily",
+   "sector": "Telecom & Mobility"
+  },
+  {
+   "name": "Zain Iraq",
+   "sector": "Telecom & Mobility"
+  },
+  {
+   "name": "Swyp",
+   "sector": "Telecom & Mobility"
+  },
+  {
+   "name": "Red Bull Mobile",
+   "sector": "Telecom & Mobility"
+  },
+  {
+   "name": "Careem",
+   "sector": "Telecom & Mobility"
+  },
+  {
+   "name": "ekar",
+   "sector": "Telecom & Mobility"
+  },
+  {
+   "name": "BOLT",
+   "sector": "Telecom & Mobility"
+  },
+  {
+   "name": "Oodi",
+   "sector": "Telecom & Mobility"
+  },
+  {
+   "name": "Toyota",
+   "sector": "Automotive"
+  },
+  {
+   "name": "Honda",
+   "sector": "Automotive"
+  },
+  {
+   "name": "Audi",
+   "sector": "Automotive"
+  },
+  {
+   "name": "Jaguar Land Rover",
+   "sector": "Automotive"
+  },
+  {
+   "name": "MG",
+   "sector": "Automotive"
+  },
+  {
+   "name": "Porsche",
+   "sector": "Automotive"
+  },
+  {
+   "name": "TotalEnergies",
+   "sector": "Automotive"
+  },
+  {
+   "name": "Carrefour",
+   "sector": "Retail & QSR"
+  },
+  {
+   "name": "Sephora",
+   "sector": "Retail & QSR"
+  },
+  {
+   "name": "RedTag",
+   "sector": "Retail & QSR"
+  },
+  {
+   "name": "Kudu",
+   "sector": "Retail & QSR"
+  },
+  {
+   "name": "Five Guys",
+   "sector": "Retail & QSR"
+  },
+  {
+   "name": "TUMI",
+   "sector": "Retail & QSR"
+  },
+  {
+   "name": "Van Cleef & Arpels",
+   "sector": "Retail & QSR"
+  },
+  {
+   "name": "Sensodyne",
+   "sector": "FMCG & Beauty"
+  },
+  {
+   "name": "Otrivin",
+   "sector": "FMCG & Beauty"
+  },
+  {
+   "name": "Kinder Bueno",
+   "sector": "FMCG & Beauty"
+  },
+  {
+   "name": "Perfetti Van Melle",
+   "sector": "FMCG & Beauty"
+  },
+  {
+   "name": "Expo 2020 Dubai",
+   "sector": "Travel, Government & Real Estate"
+  },
+  {
+   "name": "G-20 Summit",
+   "sector": "Travel, Government & Real Estate"
+  },
+  {
+   "name": "Saudi Tourism Authority",
+   "sector": "Travel, Government & Real Estate"
+  },
+  {
+   "name": "Abu Dhabi DCT",
+   "sector": "Travel, Government & Real Estate"
+  },
+  {
+   "name": "RTA",
+   "sector": "Travel, Government & Real Estate"
+  },
+  {
+   "name": "Emaar",
+   "sector": "Travel, Government & Real Estate"
+  },
+  {
+   "name": "Dubai Holding Real Estate",
+   "sector": "Travel, Government & Real Estate"
+  },
+  {
+   "name": "Atlantis The Palm",
+   "sector": "Travel, Government & Real Estate"
+  },
+  {
+   "name": "Dubai Harbour",
+   "sector": "Travel, Government & Real Estate"
+  },
+  {
+   "name": "Radio Mirchi",
+   "sector": "Experiential & Events"
+  },
+  {
+   "name": "STC Play",
+   "sector": "Experiential & Events"
+  },
+  {
+   "name": "VOV Gaming",
+   "sector": "Experiential & Events"
+  },
+  {
+   "name": "Boomer",
+   "sector": "Experiential & Events"
+  }
+ ],
+ "cities": [
+  {
+   "n": "Hanover",
+   "c": "Germany"
+  },
+  {
+   "n": "Berlin",
+   "c": "Germany"
+  },
+  {
+   "n": "Frankfurt",
+   "c": "Germany"
+  },
+  {
+   "n": "Las Vegas",
+   "c": "USA"
+  },
+  {
+   "n": "Chicago",
+   "c": "USA"
+  },
+  {
+   "n": "New York",
+   "c": "USA"
+  },
+  {
+   "n": "New Jersey",
+   "c": "USA"
+  },
+  {
+   "n": "Washington D.C.",
+   "c": "USA"
+  },
+  {
+   "n": "Hawaii",
+   "c": "USA"
+  },
+  {
+   "n": "Sacramento",
+   "c": "USA"
+  },
+  {
+   "n": "Los Angeles",
+   "c": "USA"
+  },
+  {
+   "n": "San Francisco",
+   "c": "USA"
+  },
+  {
+   "n": "Atlanta",
+   "c": "USA"
+  },
+  {
+   "n": "Miami",
+   "c": "USA"
+  },
+  {
+   "n": "New Mexico",
+   "c": "USA"
+  },
+  {
+   "n": "Vancouver",
+   "c": "Canada"
+  },
+  {
+   "n": "Abbotsford",
+   "c": "Canada"
+  },
+  {
+   "n": "Brampton",
+   "c": "Canada"
+  },
+  {
+   "n": "Scarborough",
+   "c": "Canada"
+  },
+  {
+   "n": "Toronto",
+   "c": "Canada"
+  },
+  {
+   "n": "Mississauga",
+   "c": "Canada"
+  },
+  {
+   "n": "São Paulo",
+   "c": "Brazil"
+  },
+  {
+   "n": "Riyadh",
+   "c": "Saudi Arabia"
+  },
+  {
+   "n": "Dubai",
+   "c": "UAE"
+  },
+  {
+   "n": "Muscat",
+   "c": "Oman"
+  },
+  {
+   "n": "Kuwait City",
+   "c": "Kuwait"
+  },
+  {
+   "n": "Doha",
+   "c": "Qatar"
+  },
+  {
+   "n": "Manama",
+   "c": "Bahrain"
+  },
+  {
+   "n": "Baghdad",
+   "c": "Iraq"
+  },
+  {
+   "n": "Beirut",
+   "c": "Lebanon"
+  },
+  {
+   "n": "Cairo",
+   "c": "Egypt"
+  },
+  {
+   "n": "Casablanca",
+   "c": "Morocco"
+  },
+  {
+   "n": "Johannesburg",
+   "c": "South Africa"
+  },
+  {
+   "n": "Port Louis",
+   "c": "Mauritius"
+  },
+  {
+   "n": "Istanbul",
+   "c": "Turkey"
+  },
+  {
+   "n": "London",
+   "c": "UK"
+  },
+  {
+   "n": "Manchester",
+   "c": "UK"
+  },
+  {
+   "n": "Paris",
+   "c": "France"
+  },
+  {
+   "n": "Cannes",
+   "c": "France"
+  },
+  {
+   "n": "Nice",
+   "c": "France"
+  },
+  {
+   "n": "Monte Carlo",
+   "c": "Monaco"
+  },
+  {
+   "n": "Barcelona",
+   "c": "Spain"
+  },
+  {
+   "n": "Amsterdam",
+   "c": "Netherlands"
+  },
+  {
+   "n": "Rotterdam",
+   "c": "Netherlands"
+  },
+  {
+   "n": "Vienna",
+   "c": "Austria"
+  },
+  {
+   "n": "Warsaw",
+   "c": "Poland"
+  },
+  {
+   "n": "Rome",
+   "c": "Italy"
+  },
+  {
+   "n": "Florence",
+   "c": "Italy"
+  },
+  {
+   "n": "Venice",
+   "c": "Italy"
+  },
+  {
+   "n": "Bern",
+   "c": "Switzerland"
+  },
+  {
+   "n": "Geneva",
+   "c": "Switzerland"
+  },
+  {
+   "n": "Lucerne",
+   "c": "Switzerland"
+  },
+  {
+   "n": "Interlaken",
+   "c": "Switzerland"
+  },
+  {
+   "n": "Brig",
+   "c": "Switzerland"
+  },
+  {
+   "n": "Moscow",
+   "c": "Russia"
+  },
+  {
+   "n": "Saint Petersburg",
+   "c": "Russia"
+  },
+  {
+   "n": "Delhi",
+   "c": "India"
+  },
+  {
+   "n": "Mumbai",
+   "c": "India"
+  },
+  {
+   "n": "Hyderabad",
+   "c": "India"
+  },
+  {
+   "n": "Bengaluru",
+   "c": "India"
+  },
+  {
+   "n": "Kathmandu",
+   "c": "Nepal"
+  },
+  {
+   "n": "Colombo",
+   "c": "Sri Lanka"
+  },
+  {
+   "n": "Bangkok",
+   "c": "Thailand"
+  },
+  {
+   "n": "Chiang Mai",
+   "c": "Thailand"
+  },
+  {
+   "n": "Singapore",
+   "c": "Singapore"
+  },
+  {
+   "n": "Ho Chi Minh City",
+   "c": "Vietnam"
+  },
+  {
+   "n": "Hanoi",
+   "c": "Vietnam"
+  },
+  {
+   "n": "Hong Kong",
+   "c": "SAR China"
+  },
+  {
+   "n": "Taipei",
+   "c": "Taiwan"
+  },
+  {
+   "n": "Osaka",
+   "c": "Japan"
+  }
+ ],
+ "certifications": [
+  "Google",
+  "Meta",
+  "TikTok",
+  "Snapchat",
+  "Amazon",
+  "Nielsen",
+  "Neurons"
+ ]
+}

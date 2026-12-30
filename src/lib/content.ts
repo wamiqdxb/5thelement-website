@@ -5,10 +5,10 @@ import { cache } from "react";
 import { z } from "zod";
 import {
   AssistantLabelsSchema,
+  CaseStudiesSchema,
   ClientsSchema,
   HomepageSchema,
   NavigationSchema,
-  NewsSchema,
   SeoSchema,
   SiteSchema,
 } from "./schemas";
@@ -38,7 +38,9 @@ export const getSite = cache(() => load("site.json", SiteSchema));
 export const getNavigation = cache(() => load("navigation.json", NavigationSchema));
 export const getClients = cache(() => load("clients.json", ClientsSchema));
 export const getHomepage = cache(() => load("homepage.json", HomepageSchema));
-export const getNews = cache(() => load("news.json", NewsSchema));
+export const getCaseStudies = cache(() =>
+  load("case-studies.json", CaseStudiesSchema),
+);
 export const getSeo = cache((page: string) => load(`seo/${page}.json`, SeoSchema));
 
 /**
@@ -48,11 +50,28 @@ export const getSeo = cache((page: string) => load(`seo/${page}.json`, SeoSchema
  * compact template.
  */
 export const getHomepageFor = cache((code: string) => {
-  if (existsSync(path.join(CONTENT_DIR, `homepage.${code}.json`))) {
+  if (hasLocalHomepage(code)) {
     return load(`homepage.${code}.json`, HomepageSchema);
   }
   return getHomepage();
 });
+
+/** Locales with a fully translated homepage render the complete EN structure. */
+export const hasLocalHomepage = cache((code: string) =>
+  existsSync(path.join(CONTENT_DIR, `homepage.${code}.json`)),
+);
+
+/** Locale-specific Case Studies content: `case-studies.<code>.json` when present, falling back to English. */
+export const getCaseStudiesFor = cache((code: string) => {
+  if (hasLocalCaseStudies(code)) {
+    return load(`case-studies.${code}.json`, CaseStudiesSchema);
+  }
+  return getCaseStudies();
+});
+
+export const hasLocalCaseStudies = cache((code: string) =>
+  existsSync(path.join(CONTENT_DIR, `case-studies.${code}.json`)),
+);
 
 /* ── International pages ─────────────────────────────────────────────── */
 

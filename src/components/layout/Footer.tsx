@@ -20,6 +20,7 @@ export function Footer({
   return (
     <footer
       id={anchorId}
+      data-review-section="Footer"
       className="scroll-mt-24 border-t border-white/10 bg-navy text-white"
     >
       <div className="mx-auto w-full max-w-[1600px] px-5 py-16 md:px-12">

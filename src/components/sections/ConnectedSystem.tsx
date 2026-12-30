@@ -12,7 +12,7 @@ import type { Homepage } from "@/lib/schemas";
  */
 export function ConnectedSystem({ system }: { system: Homepage["system"] }) {
   return (
-    <section className="relative bg-paper px-5 py-16 md:px-12 md:py-16">
+    <section data-review-section="How It Works" className="relative bg-paper px-5 py-16 md:px-12 md:py-16">
       <div className="mx-auto w-full max-w-[1600px]">
         <Reveal>
           <p className="label text-mute">{system.label}</p>

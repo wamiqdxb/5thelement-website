@@ -4,7 +4,9 @@ import { AetherCursor } from "@/components/motion/AetherCursor";
 import { Assistant } from "@/components/assistant/Assistant";
 import { CookieConsent } from "@/components/analytics/CookieConsent";
 import { SkipLink } from "@/components/layout/SkipLink";
+import { ReviewModeProvider } from "@/components/review/ReviewModeProvider";
 import { organizationJsonLd, webSiteJsonLd } from "@/lib/schema-org";
+import { getAssistantUi } from "@/lib/assistant/content";
 import { getAssistantLabels, getSite } from "@/lib/content";
 import { SITE_URL } from "@/lib/seo";
 import "./globals.css";
@@ -68,8 +70,9 @@ export default function RootLayout({
         <SkipLink label="Skip to main content" />
         {children}
         <AetherCursor />
-        <Assistant labels={getAssistantLabels()} />
+        <Assistant labels={getAssistantLabels()} ui={getAssistantUi()} />
         <CookieConsent />
+        <ReviewModeProvider />
       </body>
     </html>
   );

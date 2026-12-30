@@ -11,6 +11,7 @@ export function Action({
 }) {
   return (
     <section
+      data-review-section="Start a Project"
       className="relative scroll-mt-24 overflow-hidden bg-navy px-5 py-16 text-white md:px-12 md:py-16"
     >
       {/* aether flare */}
@@ -52,14 +53,14 @@ export function Action({
               >
                 <span
                   aria-hidden
-                  className="absolute inset-0 origin-left scale-x-0 bg-gradient-to-r from-blue to-copper transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-x-100"
+                  className="absolute inset-0 origin-left rtl:origin-right scale-x-0 bg-gradient-to-r from-blue to-copper transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-x-100"
                 />
                 <span className="relative transition-colors duration-300 group-hover:text-white">
                   {action.primaryCta.label}
                 </span>
                 <span
                   aria-hidden
-                  className="relative text-[20px] transition-all duration-300 group-hover:translate-x-1 group-hover:text-white"
+                  className="relative text-[20px] transition-all duration-300 group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1"
                 >
                   →
                 </span>

@@ -143,6 +143,8 @@ export const HomepageSchema = z.object({
           poster: z.string(),
         }),
         tags: z.array(z.string()),
+        // official brand mark shown in the cursor chip while hovering the film
+        logo: z.string().optional(),
       }),
     ),
   }),
@@ -173,21 +175,46 @@ export const HomepageSchema = z.object({
   }),
 });
 
-export const NewsSchema = z.object({
+export const CaseStudiesSchema = z.object({
   label: z.string(),
   heading: z.string(),
   intro: z.string(),
+  // the three service buckets the portfolio is browsed by
+  categories: z
+    .array(
+      z.object({
+        id: z.string().regex(/^[a-z0-9-]+$/),
+        name: z.string(),
+        tagline: z.string(),
+        description: z.string(),
+        poster: z.string(),
+      }),
+    )
+    .min(1),
+  // sector sub-filter, shown only inside the Media Products bucket
+  sectors: z.array(z.string()),
   items: z.array(
     z.object({
-      category: z.string(),
+      slug: z.string().regex(/^[a-z0-9-]+$/),
       client: z.string(),
+      category: z.string().regex(/^[a-z0-9-]+$/),
+      sector: z.string().optional(),
       title: z.string(),
-      summary: z.string(),
-      stat: z.string().optional(),
-      statLabel: z.string().optional(),
-      media: z
-        .object({ video: z.string().optional(), poster: z.string() })
+      description: z.string(),
+      objective: z.string().optional(),
+      market: z.string().optional(),
+      duration: z.string().optional(),
+      results: z
+        .array(z.object({ value: z.string(), label: z.string() }))
+        .max(4)
         .optional(),
+      media: z.object({
+        video: z.string().optional(),
+        poster: z.string(),
+      }),
+      // official brand mark shown in the cursor chip on hover
+      logo: z.string().optional(),
+      // deep-dive case page, where one exists
       link: z.string().optional(),
     }),
   ),
@@ -206,5 +233,5 @@ export type Navigation = z.infer<typeof NavigationSchema>;
 export type Clients = z.infer<typeof ClientsSchema>;
 export type Homepage = z.infer<typeof HomepageSchema>;
 export type WorkItem = Homepage["work"]["items"][number];
-export type News = z.infer<typeof NewsSchema>;
+export type CaseStudies = z.infer<typeof CaseStudiesSchema>;
 export type Seo = z.infer<typeof SeoSchema>;

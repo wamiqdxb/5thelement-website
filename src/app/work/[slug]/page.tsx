@@ -6,7 +6,7 @@ import { CampaignVideo } from "@/components/motion/CampaignVideo";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { getHomepage, getNavigation, getSite } from "@/lib/content";
-import { localeOptions } from "@/lib/locales";
+import { localeOptions, localizedNavigation } from "@/lib/locales";
 import { SITE_URL } from "@/lib/seo";
 
 /**
@@ -52,7 +52,11 @@ export default async function WorkPage(props: {
   const item = home.work.items.find((w) => w.slug === slug);
   if (!item) notFound();
   const site = getSite();
-  const navigation = getNavigation();
+  // section anchors live on the homepage — resolve them from this route
+  const navigation = localizedNavigation(getNavigation(), {
+    locale: "en",
+    onHomePage: false,
+  });
   const others = home.work.items.filter((w) => w.slug !== slug).slice(0, 3);
 
   return (
@@ -60,7 +64,7 @@ export default async function WorkPage(props: {
       <Header site={site} navigation={navigation} locales={localeOptions()} />
       <main id="main" className="flex-1 bg-paper">
         {/* hero */}
-        <article className="px-5 pt-32 md:px-12 md:pt-40">
+        <article data-review-section="Case Study Hero" className="px-5 pt-32 md:px-12 md:pt-40">
           <div className="mx-auto w-full max-w-[1400px]">
             <p className="label text-mute">( Case study · {item.client} )</p>
             <h1 className="display mt-8 max-w-[18ch] text-[clamp(2.2rem,6.5vw,5.5rem)] text-ink">
@@ -133,7 +137,7 @@ export default async function WorkPage(props: {
         </article>
 
         {/* more work */}
-        <section className="mt-24 border-t border-line px-5 py-20 md:px-12 md:py-28">
+        <section data-review-section="More Work" className="mt-24 border-t border-line px-5 py-20 md:px-12 md:py-28">
           <div className="mx-auto w-full max-w-[1400px]">
             <p className="label text-mute">( More work )</p>
             <div className="mt-10 grid gap-6 md:grid-cols-3">

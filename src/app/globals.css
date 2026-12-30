@@ -87,6 +87,19 @@ body {
     "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
 }
 
+/* Arabic: Archivo/JetBrains carry no Arabic glyphs — route the display and
+   label styles to the loaded Noto Sans Arabic face so RTL headings render
+   with the same intent as the Latin ones. */
+.font-ar,
+.font-ar .display,
+.font-ar .label {
+  font-family: var(--font-arabic), "Segoe UI", Tahoma, sans-serif;
+}
+.font-ar .display {
+  letter-spacing: 0;
+  line-height: 1.15;
+}
+
 /* ── Line-masked text reveals ── */
 .line-mask {
   display: block;
@@ -260,6 +273,45 @@ body {
   width: 100%;
   height: auto;
   display: block;
+}
+
+/* brand chip that rides beside the cursor over work films — a small white
+   pill so every official mark reads cleanly over moving video */
+.cursor-logo {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 391;
+  width: 116px;
+  height: 52px;
+  padding: 9px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(6px);
+  pointer-events: none;
+  opacity: 0;
+  transform: scale(0.9);
+  transition:
+    opacity 0.3s ease,
+    transform 0.4s var(--ease-out-expo);
+  will-change: transform;
+  display: none;
+  box-shadow: 0 14px 40px rgba(8, 19, 39, 0.28);
+}
+@media (pointer: fine) {
+  .cursor-logo {
+    display: block;
+  }
+}
+.cursor-logo.is-active {
+  opacity: 1;
+  transform: scale(1);
+}
+.cursor-logo img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
 }
 
 /* ── Reduced motion: static, readable, no cursor takeover ── */

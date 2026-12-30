@@ -24,7 +24,7 @@ export function GlobalPresence({
   explorerUi?: ExplorerUi;
 }) {
   return (
-    <section className="relative overflow-hidden bg-paper px-5 py-16 md:px-12 md:py-20">
+    <section id="global" data-review-section="Global Presence" className="relative scroll-mt-24 overflow-hidden bg-paper px-5 py-16 md:px-12 md:py-20">
       <div className="mx-auto w-full max-w-[1600px]">
         <Reveal>
           <p className="label text-mute">{global.label}</p>
